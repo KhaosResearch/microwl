@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these artifacts, please cite the paper."
+title: "MicrOWL: artifacts"
+authors:
+  - family-names: "Mussa Almahdi Ghubein"
+    given-names: "Marwan"
+    orcid: "https://orcid.org/0009-0007-1564-4318"
+  - family-names: "Barba-González"
+    given-names: "Cristóbal"
+    orcid: "https://orcid.org/0000-0002-8764-5076"
+  - family-names: "Roldán-García"
+    given-names: "María del Mar"
+    orcid: "https://orcid.org/0000-0002-1470-2017"
+  - family-names: "Nebro"
+    given-names: "Antonio J."
+    orcid: "https://orcid.org/0000-0001-5580-0484"
+license: CC-BY-4.0
+repository-code: "https://github.com/KhaosResearch/microwl"

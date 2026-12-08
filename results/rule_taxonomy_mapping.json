@@ -1,0 +1,23 @@
+{
+ "description": "Post-hoc mapping of the fifteen constraints of MicrOWL (Table 2, column Studies) to three independent empirical studies. ER, UD, VR, PR, RL: defect categories of Zhang et al. (IEEE TSE 52(3), 2026, doi:10.1109/TSE.2026.3659785), named as in their Table 3 (counts of the 719 defects in parentheses). N: misconfiguration types of Bufalino et al. (Proc. ACM Netw. 3(CoNEXT3), 2025, doi:10.1145/3749220), named as in their Table 1 (occurrences in their 287 applications). T: entries of the benchmark of Eom et al. (PACMSE 3(ISSTA), 2026, doi:10.1145/3832297; repository e0mh4/Kubernetes-Misconfiguration-Benchmark, manifest/<category>/<entry>), named after the scanner checks they exercise. The security taxonomy of Rahman et al. (TOSEM 2023) is listed for completeness. '-' means no match.",
+ "constraints": {
+  "S1": {"zhang2026": "Unsatisfied Dependency (105); their example is a ReadWriteOnce claim replaced by ReadWriteMany to scale pods across nodes", "bufalino2025": "-", "eom2026": "-", "rahman2023": "-", "note": "operating/set-VolumeClaimAccessMode-ReadWriteOnce requires ReadWriteOnce in StatefulSet claim templates, which is per-replica storage, the opposite case"},
+  "S2c": {"zhang2026": "Entity Referencing (125)", "bufalino2025": "M5A Service targets an unopened port (11); M5B Service targets an undeclared port (21)", "eom2026": "-", "rahman2023": "-", "note": "operating/invalid-target-ports checks the syntax of port names, not their correspondence with container ports"},
+  "S3": {"zhang2026": "Data Fields / Violation of Restrictions (30)", "bufalino2025": "-", "eom2026": "-", "rahman2023": "-"},
+  "S5": {"zhang2026": "-", "bufalino2025": "-", "eom2026": "-", "rahman2023": "-"},
+  "S7": {"zhang2026": "-", "bufalino2025": "-", "eom2026": "isolation/container-hostPort (flags any hostPort, as a security setting)", "rahman2023": "-"},
+  "S8a/b": {"zhang2026": "Data Fields / Violation of Restrictions (30), for S8a: the API server rejects a NodePort already allocated", "bufalino2025": "-", "eom2026": "-", "rahman2023": "-", "note": "S8b (Compose host ports) rests on the Docker documentation only"},
+  "S9": {"zhang2026": "Unsatisfied Dependency (105), which includes network-related dependencies", "bufalino2025": "-", "eom2026": "-", "rahman2023": "-"},
+  "S10": {"zhang2026": "Entity Referencing (125), referenced entity does not exist; Unsatisfied Dependency (105)", "bufalino2025": "-", "eom2026": "-", "rahman2023": "-"},
+  "S11": {"zhang2026": "-", "bufalino2025": "-", "eom2026": "validation/used-unspecific-image-tags; validation/image-pull-policy-is-not-set-to-always", "rahman2023": "-", "note": "the scanner checks flag every unspecific tag; S11 only those of workloads with more than one replica"},
+  "S12": {"zhang2026": "Entity Referencing (125); their example is an incorrect label", "bufalino2025": "M5D Service without target (0)", "eom2026": "operating/dangling-service", "rahman2023": "-"},
+  "S13": {"zhang2026": "Entity Referencing (125)", "bufalino2025": "-", "eom2026": "operating/dangling-ingress; operating/ingress-targets-service", "rahman2023": "-"},
+  "S14": {"zhang2026": "Probing (22)", "bufalino2025": "-", "eom2026": "operating/liveness-port; operating/readiness-port; operating/startup-port", "rahman2023": "-"},
+  "S15": {"zhang2026": "Unsatisfied Dependency (105), same mechanism as S1", "bufalino2025": "-", "eom2026": "-", "rahman2023": "-"},
+  "S16": {"zhang2026": "Container Provisioning / Resources (9)", "bufalino2025": "-", "eom2026": "operating/resources-memory-limits", "rahman2023": "Absent Resource Limit (69)"}
+ },
+ "categories_not_covered": {
+  "zhang2026": ["Conditional", "Custom Resource", "Data Fields (Base64, data types, URL path types, syntax)", "Incorrect Helming", "Namespaces", "Orphanism", "Pod Scheduling", "Property Annotation", "Security", "Version Incompatibility", "Volume Mounting"],
+  "bufalino2025": ["M1 open ports not declared", "M2 dynamic ports", "M3 declared ports not open (runtime)", "M4 label collisions", "M5C headless Service port", "M6 lack of network policies", "M7 hostNetwork"]
+ }
+}

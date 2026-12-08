@@ -1,38 +1,45 @@
 {
  "summary": {
   "random sample": {
-   "n": 5,
+   "n": 8,
    "outcomes": {
-    "detected": 3,
-    "missed": 2
+    "detected": 7,
+    "missed": 1
    },
-   "reported_on_faulty_version": 3,
+   "reported_on_faulty_version": 7,
    "review": {
-    "not-declared": 2
+    "depends-on": 1
    },
    "by_category": {
     "M2": {
-     "missed": 2
+     "detected": 1
+    },
+    "M8": {
+     "detected": 1
     },
     "M10": {
+     "detected": 1,
+     "missed": 1
+    },
+    "M12": {
      "detected": 1
     },
     "M16": {
-     "detected": 2
+     "detected": 3
     }
    }
   },
   "targeted search": {
-   "n": 60,
+   "n": 59,
    "outcomes": {
     "detected": 48,
-    "missed": 9,
+    "missed": 8,
     "not translated": 1,
     "error": 2
    },
    "reported_on_faulty_version": 51,
    "review": {
-    "named-target": 3,
+    "named-target": 2,
     "service-only": 2,
     "residual": 3,
     "bare-pod": 1,
@@ -44,10 +51,10 @@
     },
     "M2": {
      "detected": 12,
-     "missed": 4,
+     "missed": 3,
      "error": 1
     },
-    "M3": {
+    "M4": {
      "missed": 2,
      "detected": 1
     },
@@ -92,20 +99,6 @@
    "flagged_before": 1,
    "flagged_after": 0,
    "outcome": "detected"
-  },
-  {
-   "repo": "srikanthmatheesh/ReleaseSphere.GitOps",
-   "sha": "1f6724cb3d0ea5c6f6f12ed5e587495bec78b612",
-   "category": "M2",
-   "constraint": "S2c",
-   "platform": "kubernetes",
-   "source": "targeted search",
-   "elements_before": 16,
-   "elements_after": 16,
-   "flagged_before": 0,
-   "flagged_after": 0,
-   "outcome": "missed",
-   "review": "named-target"
   },
   {
    "repo": "hoang-trong-tan/gitops-w9-152",
@@ -158,7 +151,8 @@
    "flagged_before": 0,
    "flagged_after": 0,
    "outcome": "missed",
-   "review": "named-target"
+   "review": "named-target",
+   "kept": "repository deleted after the MicrOWL run; its earlier result is kept"
   },
   {
    "repo": "DorianNiemiecSVRJS/ferron-ingress-poc",
@@ -203,7 +197,7 @@
   {
    "repo": "Aaris-Kazi/Synapse-AI",
    "sha": "fa10b9bf18fdd95c06be28df7eb341643956ac79",
-   "category": "M3",
+   "category": "M4",
    "constraint": "S3",
    "platform": "kubernetes",
    "source": "targeted search",
@@ -217,7 +211,7 @@
   {
    "repo": "alissonmarcs/vde-frei",
    "sha": "d3ee2ff1ca86f70a2498266dbe27916760746050",
-   "category": "M3",
+   "category": "M4",
    "constraint": "S3",
    "platform": "kubernetes",
    "source": "targeted search",
@@ -270,7 +264,7 @@
   {
    "repo": "sonhs99/kube-bootstrap",
    "sha": "cb346c102ba939a613afa602f6efe976f201efc7",
-   "category": "M3",
+   "category": "M4",
    "constraint": "S3",
    "platform": "kubernetes",
    "source": "targeted search",
@@ -500,7 +494,8 @@
    "elements_after": 2,
    "flagged_before": 1,
    "flagged_after": 0,
-   "outcome": "detected"
+   "outcome": "detected",
+   "kept": "repository deleted after the MicrOWL run; its earlier result is kept"
   },
   {
    "repo": "GoormPlay/apigateway-service",
@@ -880,20 +875,6 @@
    "outcome": "detected"
   },
   {
-   "repo": "clivemisiko/Cytonn_Weekly",
-   "sha": "e9a12644df8c24fd4b61eefd294099112b649f6f",
-   "category": "M2",
-   "constraint": "S2c",
-   "platform": "compose",
-   "source": "random sample",
-   "elements_before": 8,
-   "elements_after": 4,
-   "flagged_before": 0,
-   "flagged_after": 0,
-   "outcome": "missed",
-   "review": "not-declared"
-  },
-  {
    "repo": "tigerfsh/dapr-example",
    "sha": "8062a7f0c220fdc769d240b7eb013568754668f0",
    "category": "M16",
@@ -907,20 +888,6 @@
    "outcome": "detected"
   },
   {
-   "repo": "leochales/projet_piscine_G2",
-   "sha": "c782928aa56f772ca00711ee07fbc29dd05af03e",
-   "category": "M2",
-   "constraint": "S2c",
-   "platform": "compose",
-   "source": "random sample",
-   "elements_before": 10,
-   "elements_after": 10,
-   "flagged_before": 0,
-   "flagged_after": 0,
-   "outcome": "missed",
-   "review": "not-declared"
-  },
-  {
    "repo": "khizerkhan-2316/k8s-streaming-lab",
    "sha": "75ebcb752645f6af2fd0bafe4e7342ceb5444d58",
    "category": "M10",
@@ -930,6 +897,72 @@
    "elements_before": 8,
    "elements_after": 8,
    "flagged_before": 1,
+   "flagged_after": 0,
+   "outcome": "detected"
+  },
+  {
+   "repo": "Supriyakondagurugula/week12",
+   "sha": "effd51f4e91e8f9c47683478ef51109e0e903ed5",
+   "category": "M12",
+   "constraint": "S12",
+   "platform": "kubernetes",
+   "source": "random sample",
+   "elements_before": 2,
+   "elements_after": 2,
+   "flagged_before": 1,
+   "flagged_after": 0,
+   "outcome": "detected"
+  },
+  {
+   "repo": "yashaadhav83-arch/secops-gitforge",
+   "sha": "94296dbb3b67da658c9d8bc19fe3449be9e2740a",
+   "category": "M16",
+   "constraint": "S16",
+   "platform": "kubernetes",
+   "source": "random sample",
+   "elements_before": 2,
+   "elements_after": 2,
+   "flagged_before": 1,
+   "flagged_after": 0,
+   "outcome": "detected"
+  },
+  {
+   "repo": "ronakmaheshwari/finsight-ai",
+   "sha": "b9b55d21ac7434a00f71c2dfe5dfce2acdca781a",
+   "category": "M10",
+   "constraint": "S10",
+   "platform": "compose",
+   "source": "random sample",
+   "elements_before": 10,
+   "elements_after": 10,
+   "flagged_before": 0,
+   "flagged_after": 0,
+   "outcome": "missed",
+   "review": "depends-on"
+  },
+  {
+   "repo": "cloudops-squad-2/hackaton-portal-dos-links-gitops",
+   "sha": "fb4474fc66c0d592ea5015423c3cfa649e4a316d",
+   "category": "M2",
+   "constraint": "S2c",
+   "platform": "kubernetes",
+   "source": "random sample",
+   "elements_before": 3,
+   "elements_after": 4,
+   "flagged_before": 1,
+   "flagged_after": 0,
+   "outcome": "detected"
+  },
+  {
+   "repo": "RakeshGummala07/DevMind",
+   "sha": "5faea84bf9a5d17fe526ad0dc0b6c8a5dd527cae",
+   "category": "M8",
+   "constraint": "S8",
+   "platform": "compose",
+   "source": "random sample",
+   "elements_before": 38,
+   "elements_after": 38,
+   "flagged_before": 2,
    "flagged_after": 0,
    "outcome": "detected"
   }

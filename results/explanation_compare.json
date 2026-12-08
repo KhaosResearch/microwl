@@ -1,0 +1,90 @@
+{
+ "S1": {
+  "fault": "F1_rwo_replicas",
+  "microwl": [
+   {
+    "element": "app::Deployment/payment",
+    "constraints": [
+     "S1"
+    ],
+    "engine": "Pellet justification",
+    "text": [
+     "1)   ms_app__Deployment_payment hasStorageSpec st_app__Deployment_payment_0",
+     "st_app__Deployment_payment_0 type SharedStorageSpecification",
+     "ms_app__Deployment_payment hasWorkloadSpec ws_app__Deployment_payment",
+     "st_app__Deployment_payment_0 hasAccessMode \"ReadWriteOnce\"^^string",
+     "ws_app__Deployment_payment hasReplicas 2",
+     "Rule(SharedStorageSpecification(?st), Microservice(?m), hasStorageSpec(?m, ?st), hasWorkloadSpec(?m, ?ws), hasAccessMode(?st, \"ReadWriteOnce\"^^string), hasReplicas(?ws, ?r), greaterThan(?r 1 ) -> InconsistentDeployment(?m), violatesConstraint(?m, \"S1\"^^string))",
+     "ms_app__Deployment_payment type Microservice"
+    ]
+   }
+  ],
+  "rego": [
+   "app::Deployment/payment: S1"
+  ],
+  "kube-score": [],
+  "kube-linter": [],
+  "polaris": []
+ },
+ "S2c": {
+  "fault": "F2_targetport",
+  "microwl": [
+   {
+    "element": "ms_app__Deployment_payment",
+    "engine": "SHACL report",
+    "text": [
+     "S2c: target port 8081 matches none of the container ports"
+    ]
+   }
+  ],
+  "rego": [
+   "app::Deployment/payment: S2c"
+  ],
+  "kube-score": [],
+  "kube-linter": [],
+  "polaris": []
+ },
+ "S10": {
+  "fault": "F10_dependency_name",
+  "microwl": [
+   {
+    "element": "ms_app__Deployment_web",
+    "engine": "SHACL report",
+    "text": [
+     "S10: dependency on paymnet-service.default names no endpoint of the deployment unit"
+    ]
+   }
+  ],
+  "rego": [
+   "app::Deployment/web: S10"
+  ],
+  "kube-score": [],
+  "kube-linter": [],
+  "polaris": []
+ },
+ "S12": {
+  "fault": "F12_dangling_service",
+  "microwl": [
+   {
+    "element": "ep_app__Service_payment_service",
+    "engine": "SHACL report",
+    "text": [
+     "S12: the endpoint selects no microservice"
+    ]
+   }
+  ],
+  "rego": [
+   "app::Service/payment-service: S12"
+  ],
+  "kube-score": [
+   "[SKIPPED] payment apps/v1/Deployment: The pod is not targeted by a service, skipping probe checks.",
+   "[SKIPPED] payment apps/v1/Deployment: Skipped as the Deployment is not targeted by a service",
+   "[SKIPPED] payment apps/v1/Deployment: Skipped as the Deployment is not targeted by service",
+   "[CRITICAL] payment-service v1/Service: The services selector does not match any pods"
+  ],
+  "kube-linter": [
+   "(object: <no namespace>/payment-service /v1, Kind=Service) no pods found matching service labels (map[app:paymnet]) (check: dangling-service, remediation: Confirm that your service's selector correctly matches the labels on one of your deployments.)"
+  ],
+  "polaris": []
+ }
+}

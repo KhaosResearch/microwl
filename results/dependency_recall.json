@@ -1,0 +1,866 @@
+{
+ "summary": {
+  "edges": 119,
+  "units": 21,
+  "clients": 69,
+  "extracted": 17,
+  "recall": 0.143,
+  "missed_named_in_environment": 5,
+  "missed_not_in_environment": 97,
+  "extracted_of_declaring_services": 23,
+  "agreement": 0.739,
+  "by_corpus": {
+   "apps-compose": {
+    "edges": 93,
+    "extracted": 12
+   },
+   "awesome-compose": {
+    "edges": 26,
+    "extracted": 5
+   }
+  }
+ },
+ "edges": [
+  {
+   "unit": "docker_awesome-compose/elasticsearch-logstash-kibana/compose.yaml",
+   "service": "logstash",
+   "depends_on": "elasticsearch",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/elasticsearch-logstash-kibana/compose.yaml",
+   "service": "kibana",
+   "depends_on": "elasticsearch",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/flask-redis/compose.yaml",
+   "service": "web",
+   "depends_on": "redis",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-aspnet-mysql/compose.yaml",
+   "service": "backend",
+   "depends_on": "db",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-aspnet-mysql/compose.yaml",
+   "service": "proxy",
+   "depends_on": "backend",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-flask-mongo/compose.yaml",
+   "service": "web",
+   "depends_on": "backend",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-flask-mongo/compose.yaml",
+   "service": "backend",
+   "depends_on": "mongo",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-flask-mysql/compose.yaml",
+   "service": "backend",
+   "depends_on": "db",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-flask-mysql/compose.yaml",
+   "service": "proxy",
+   "depends_on": "backend",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-golang/compose.yaml",
+   "service": "proxy",
+   "depends_on": "backend",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-golang-mysql/compose.yaml",
+   "service": "backend",
+   "depends_on": "db",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-golang-mysql/compose.yaml",
+   "service": "proxy",
+   "depends_on": "backend",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-golang-postgres/compose.yaml",
+   "service": "backend",
+   "depends_on": "db",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-golang-postgres/compose.yaml",
+   "service": "proxy",
+   "depends_on": "backend",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-nodejs-redis/compose.yaml",
+   "service": "nginx",
+   "depends_on": "web1",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-nodejs-redis/compose.yaml",
+   "service": "nginx",
+   "depends_on": "web2",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/nginx-wsgi-flask/compose.yaml",
+   "service": "nginx-proxy",
+   "depends_on": "flask-app",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "docker_awesome-compose/pihole-cloudflared-DoH/compose.yaml",
+   "service": "pihole",
+   "depends_on": "cloudflared",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/react-express-mongodb/compose.yaml",
+   "service": "frontend",
+   "depends_on": "backend",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/react-express-mongodb/compose.yaml",
+   "service": "backend",
+   "depends_on": "mongo",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/react-express-mysql/compose.yaml",
+   "service": "backend",
+   "depends_on": "db",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "docker_awesome-compose/react-express-mysql/compose.yaml",
+   "service": "frontend",
+   "depends_on": "backend",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/react-java-mysql/compose.yaml",
+   "service": "backend",
+   "depends_on": "db",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "docker_awesome-compose/react-java-mysql/compose.yaml",
+   "service": "frontend",
+   "depends_on": "backend",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "docker_awesome-compose/react-rust-postgres/compose.yaml",
+   "service": "backend",
+   "depends_on": "db",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "docker_awesome-compose/traefik-golang/compose.yaml",
+   "service": "frontend",
+   "depends_on": "backend",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "FudanSELab_train-ticket/deployment/docker-compose-manifests/quickstart-docker-compose.yml",
+   "service": "ts-voucher-service",
+   "depends_on": "ts-voucher-mysql",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "frontend",
+   "depends_on": "consul",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "profile",
+   "depends_on": "consul",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "profile",
+   "depends_on": "mongodb-profile",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "profile",
+   "depends_on": "memcached-profile",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "search",
+   "depends_on": "consul",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "geo",
+   "depends_on": "mongodb-geo",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "geo",
+   "depends_on": "consul",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "rate",
+   "depends_on": "consul",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "rate",
+   "depends_on": "memcached-rate",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "rate",
+   "depends_on": "mongodb-rate",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "review",
+   "depends_on": "consul",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "review",
+   "depends_on": "mongodb-review",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "review",
+   "depends_on": "memcached-review",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "attractions",
+   "depends_on": "consul",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "attractions",
+   "depends_on": "mongodb-attractions",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "recommendation",
+   "depends_on": "mongodb-recommendation",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "recommendation",
+   "depends_on": "consul",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "user",
+   "depends_on": "mongodb-user",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "user",
+   "depends_on": "consul",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "reservation",
+   "depends_on": "consul",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "reservation",
+   "depends_on": "memcached-reserve",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "service": "reservation",
+   "depends_on": "mongodb-reservation",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "social-graph-service",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "social-graph-service",
+   "depends_on": "social-graph-mongodb",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "compose-post-service",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "post-storage-service",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "post-storage-service",
+   "depends_on": "post-storage-mongodb",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "user-timeline-service",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "user-timeline-service",
+   "depends_on": "user-timeline-mongodb",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "url-shorten-service",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "url-shorten-service",
+   "depends_on": "url-shorten-mongodb",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "user-service",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "user-service",
+   "depends_on": "user-mongodb",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "media-service",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "media-service",
+   "depends_on": "media-mongodb",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "text-service",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "unique-id-service",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "user-mention-service",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "home-timeline-service",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "nginx-thrift",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "service": "media-frontend",
+   "depends_on": "jaeger-agent",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "identity-api",
+   "depends_on": "sqldata",
+   "extracted": false,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "basket-api",
+   "depends_on": "basketdata",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "basket-api",
+   "depends_on": "rabbitmq",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "basket-api",
+   "depends_on": "identity-api",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "catalog-api",
+   "depends_on": "sqldata",
+   "extracted": false,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "catalog-api",
+   "depends_on": "rabbitmq",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "ordering-api",
+   "depends_on": "sqldata",
+   "extracted": false,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "ordering-api",
+   "depends_on": "rabbitmq",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "ordering-backgroundtasks",
+   "depends_on": "sqldata",
+   "extracted": false,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "ordering-backgroundtasks",
+   "depends_on": "rabbitmq",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "payment-api",
+   "depends_on": "rabbitmq",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webhooks-api",
+   "depends_on": "sqldata",
+   "extracted": false,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "mobileshoppingagg",
+   "depends_on": "ordering-api",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "mobileshoppingagg",
+   "depends_on": "nosqldata",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "mobileshoppingagg",
+   "depends_on": "sqldata",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "mobileshoppingagg",
+   "depends_on": "basket-api",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "mobileshoppingagg",
+   "depends_on": "identity-api",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "mobileshoppingagg",
+   "depends_on": "catalog-api",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "mobileshoppingagg",
+   "depends_on": "rabbitmq",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webshoppingagg",
+   "depends_on": "ordering-api",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webshoppingagg",
+   "depends_on": "nosqldata",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webshoppingagg",
+   "depends_on": "sqldata",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webshoppingagg",
+   "depends_on": "basket-api",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webshoppingagg",
+   "depends_on": "identity-api",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webshoppingagg",
+   "depends_on": "catalog-api",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webshoppingagg",
+   "depends_on": "rabbitmq",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "ordering-signalrhub",
+   "depends_on": "ordering-api",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "ordering-signalrhub",
+   "depends_on": "nosqldata",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "ordering-signalrhub",
+   "depends_on": "sqldata",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "ordering-signalrhub",
+   "depends_on": "basket-api",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "ordering-signalrhub",
+   "depends_on": "identity-api",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "ordering-signalrhub",
+   "depends_on": "catalog-api",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "ordering-signalrhub",
+   "depends_on": "rabbitmq",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webspa",
+   "depends_on": "webshoppingagg",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webspa",
+   "depends_on": "webshoppingapigw",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webmvc",
+   "depends_on": "webshoppingagg",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webmvc",
+   "depends_on": "webshoppingapigw",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "service": "webhooks-client",
+   "depends_on": "webhooks-api",
+   "extracted": true,
+   "named_in_environment": true
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "discovery-server",
+   "depends_on": "config-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "customers-service",
+   "depends_on": "discovery-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "customers-service",
+   "depends_on": "config-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "visits-service",
+   "depends_on": "discovery-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "visits-service",
+   "depends_on": "config-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "vets-service",
+   "depends_on": "discovery-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "vets-service",
+   "depends_on": "config-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "genai-service",
+   "depends_on": "discovery-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "genai-service",
+   "depends_on": "config-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "api-gateway",
+   "depends_on": "discovery-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "api-gateway",
+   "depends_on": "config-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "admin-server",
+   "depends_on": "discovery-server",
+   "extracted": false,
+   "named_in_environment": false
+  },
+  {
+   "unit": "spring-petclinic_spring-petclinic-microservices/docker-compose.yml",
+   "service": "admin-server",
+   "depends_on": "config-server",
+   "extracted": false,
+   "named_in_environment": false
+  }
+ ],
+ "extracted_not_declared": [
+  "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::mobileshoppingagg::payment-api",
+  "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::ordering-api::identity-api",
+  "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webhooks-api::identity-api",
+  "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webmvc::identity-api",
+  "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webshoppingagg::payment-api",
+  "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webspa::identity-api"
+ ]
+}

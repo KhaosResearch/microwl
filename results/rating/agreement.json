@@ -1,0 +1,75 @@
+{
+ "fix_commits_sample": {
+  "n": 96,
+  "in_scope_agreement": 89,
+  "kappa_in_scope": 0.49549549549549576,
+  "label_agreement": 76,
+  "kappa_label": 0.7538777079861555
+ },
+ "fix_commits_accepted": {
+  "n": 58,
+  "agreement": 54,
+  "kappa": 0.918966119455117,
+  "disagreements": [
+   {
+    "id": "11",
+    "first": "M3",
+    "second": "M4"
+   },
+   {
+    "id": "29",
+    "first": "M2",
+    "second": "none"
+   },
+   {
+    "id": "35",
+    "first": "M3",
+    "second": "M4"
+   },
+   {
+    "id": "47",
+    "first": "M3",
+    "second": "M4"
+   }
+  ]
+ },
+ "corpus_findings": {
+  "n": 12,
+  "agreement": 11,
+  "kappa": 0.8947368421052629,
+  "genuine_second": 3,
+  "disagreements": [
+   {
+    "id": "0",
+    "first": "genuine",
+    "second": "benign"
+   }
+  ]
+ },
+ "cross_platform": {
+  "n": 139,
+  "agreement": 137,
+  "kappa": 0.9782302270947533,
+  "real_first": 129,
+  "real_second": 127,
+  "kappa_real": 0.9013484740951028,
+  "disagreements": [
+   {
+    "id": "37",
+    "first": "architecture",
+    "second": "intentional"
+   },
+   {
+    "id": "73",
+    "first": "version",
+    "second": "translation"
+   }
+  ]
+ },
+ "translation_check": {
+  "workloads": 30,
+  "correct": 114,
+  "incorrect": 0,
+  "missing": 3
+ }
+}

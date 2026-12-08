@@ -1,0 +1,16 @@
+{
+ "configurations": 250,
+ "with_violations": 80,
+ "measured_runs": 750,
+ "verdict_mismatches": [],
+ "pellet_warm": {
+  "mean_ms": 3.74,
+  "median_ms": 3.6,
+  "sd_ms": 0.72,
+  "p95_ms": 4.18
+ },
+ "pellet_cold_mean_ms": 413.26,
+ "hybrid_cold_mean_ms": 460.03,
+ "shacl_part_mean_ms": 46.8,
+ "hybrid_warm_estimate_ms": 50.5
+}

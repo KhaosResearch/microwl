@@ -1,0 +1,1320 @@
+{
+ "total": {
+  "applications": 6,
+  "descriptor_pairs": 7,
+  "workloads_k8s": 217,
+  "workloads_compose": 259,
+  "pairs": 186,
+  "comparable": {
+   "X1": 142,
+   "X2": 142,
+   "X3": 118,
+   "X4": 26,
+   "X5": 0,
+   "X7": 13
+  },
+  "by_outcome": {
+   "X2 version": 41,
+   "X3 declaration": 21,
+   "X6 architecture": 66,
+   "X6 intentional": 3,
+   "X6 linking": 6,
+   "X7 translation": 2
+  },
+  "reasoning_s": 3.77,
+  "shacl_s": 15.73
+ },
+ "applications": [
+  {
+   "application": "TrainTicket (Jaeger)",
+   "kubernetes": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml",
+   "compose": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml",
+   "kubernetes_incomplete": false,
+   "workloads_k8s": 64,
+   "workloads_compose": 74,
+   "pairs": 40,
+   "comparable": {
+    "X1": 40,
+    "X2": 40,
+    "X3": 40,
+    "X4": 4,
+    "X5": 0,
+    "X7": 0
+   },
+   "depends_on": 0,
+   "reasoning_s": 0.74,
+   "shacl_s": 4.52,
+   "findings": [
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::jaeger",
+     "constraint": "X2",
+     "message": "X2: jaegertracing/all-in-one: tag 1.15 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-voucher-mysql",
+     "constraint": "X2",
+     "message": "X2: mysql: tag latest / 5.6.35",
+     "outcome": "version"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/jaeger",
+     "constraint": "X2",
+     "message": "X2: jaegertracing/all-in-one: tag latest / 1.15",
+     "outcome": "version"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-voucher-mysql",
+     "constraint": "X2",
+     "message": "X2: mysql: tag 5.6.35 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 5775 is not a port of FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 9411 is not a port of FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 6831 is not a port of FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 6832 is not a port of FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 5778 is not a port of FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 14267 is not a port of FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 14268 is not a port of FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::redis",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-assurance-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-auth-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-avatar-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-config-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-consign-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-consign-price-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-contacts-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-delivery-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-delivery-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-food-delivery-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-food-delivery-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-food-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-gateway-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-gateway-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-inside-payment-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-news-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-notification-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-order-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-order-other-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-payment-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-price-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-rebook-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-route-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-security-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-station-food-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-station-food-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-station-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-train-food-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-train-food-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-train-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-travel-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-travel2-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/docker-compose-manifests/docker-compose-with-jaeger.yml::ts-user-mysql",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_kubernetes_manifests_k8s_with_jaeger_ts_deployment_part1_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-assurance-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-auth-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-config-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-consign-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-consign-price-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-contacts-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-food-map-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-food-map-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-food-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-inside-payment-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-order-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-order-other-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-payment-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-price-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-route-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-security-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-station-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-ticket-office-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-ticket-office-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-ticketinfo-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-train-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-travel-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-travel2-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/k8s-with-jaeger/ts-deployment-part1.yml::Deployment/ts-user-mongo",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_docker_compose_with_jaeger_yml",
+     "outcome": "architecture"
+    }
+   ],
+   "by_constraint": {
+    "X3": 7,
+    "X2": 4,
+    "X6": 58
+   },
+   "by_outcome": {
+    "X2 version": 2,
+    "X3 declaration": 7,
+    "X6 architecture": 58
+   }
+  },
+  {
+   "application": "TrainTicket (quickstart)",
+   "kubernetes": "FudanSELab_train-ticket/deployment/kubernetes-manifests/quickstart-k8s/yamls/deploy.yaml.sample",
+   "compose": "FudanSELab_train-ticket/deployment/docker-compose-manifests/quickstart-docker-compose.yml",
+   "kubernetes_incomplete": true,
+   "workloads_k8s": 46,
+   "workloads_compose": 73,
+   "pairs": 44,
+   "comparable": {
+    "X1": 0,
+    "X2": 0,
+    "X3": 44,
+    "X4": 3,
+    "X5": 0,
+    "X7": 0
+   },
+   "depends_on": 0,
+   "reasoning_s": 0.73,
+   "shacl_s": 3.9,
+   "findings": [
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/quickstart-k8s/yamls/deploy.yaml.sample::Deployment/ts-ticket-office-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_quickstart_docker_compose_yml",
+     "outcome": "architecture"
+    },
+    {
+     "element": "FudanSELab_train-ticket/deployment/kubernetes-manifests/quickstart-k8s/yamls/deploy.yaml.sample::Deployment/ts-wait-order-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_FudanSELab_train_ticket_deployment_docker_compose_manifests_quickstart_docker_compose_yml",
+     "outcome": "architecture"
+    }
+   ],
+   "by_constraint": {
+    "X6": 2
+   },
+   "by_outcome": {
+    "X6 architecture": 2
+   }
+  },
+  {
+   "application": "Hotel Reservation",
+   "kubernetes": "delimitrou_DeathStarBench/hotelReservation/kubernetes",
+   "compose": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml",
+   "kubernetes_incomplete": false,
+   "workloads_k8s": 19,
+   "workloads_compose": 24,
+   "pairs": 19,
+   "comparable": {
+    "X1": 19,
+    "X2": 19,
+    "X3": 3,
+    "X4": 19,
+    "X5": 0,
+    "X7": 0
+   },
+   "depends_on": 0,
+   "reasoning_s": 0.46,
+   "shacl_s": 1.44,
+   "findings": [
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml::mongodb-geo",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 5.0 / 4.4.6",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml::mongodb-profile",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 5.0 / 4.4.6",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml::mongodb-rate",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 5.0 / 4.4.6",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml::mongodb-recommendation",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 5.0 / 4.4.6",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml::mongodb-reservation",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 5.0 / 4.4.6",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml::mongodb-user",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 5.0 / 4.4.6",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/kubernetes::Deployment/mongodb-geo",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 4.4.6 / 5.0",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/kubernetes::Deployment/mongodb-profile",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 4.4.6 / 5.0",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/kubernetes::Deployment/mongodb-rate",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 4.4.6 / 5.0",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/kubernetes::Deployment/mongodb-recommendation",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 4.4.6 / 5.0",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/kubernetes::Deployment/mongodb-reservation",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 4.4.6 / 5.0",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/kubernetes::Deployment/mongodb-user",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 4.4.6 / 5.0",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml::attractions",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_delimitrou_DeathStarBench_hotelReservation_kubernetes",
+     "outcome": "architecture"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml::memcached-review",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_delimitrou_DeathStarBench_hotelReservation_kubernetes",
+     "outcome": "architecture"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml::mongodb-attractions",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_delimitrou_DeathStarBench_hotelReservation_kubernetes",
+     "outcome": "architecture"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml::mongodb-review",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_delimitrou_DeathStarBench_hotelReservation_kubernetes",
+     "outcome": "architecture"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/hotelReservation/docker-compose.yml::review",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_delimitrou_DeathStarBench_hotelReservation_kubernetes",
+     "outcome": "architecture"
+    }
+   ],
+   "by_constraint": {
+    "X2": 12,
+    "X6": 5
+   },
+   "by_outcome": {
+    "X2 version": 6,
+    "X6 architecture": 5
+   }
+  },
+  {
+   "application": "Social Network",
+   "kubernetes": "rendered/dsb-socialnetwork.yaml",
+   "compose": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml",
+   "kubernetes_incomplete": false,
+   "workloads_k8s": 27,
+   "workloads_compose": 27,
+   "pairs": 27,
+   "comparable": {
+    "X1": 27,
+    "X2": 27,
+    "X3": 4,
+    "X4": 0,
+    "X5": 0,
+    "X7": 0
+   },
+   "depends_on": 0,
+   "reasoning_s": 0.46,
+   "shacl_s": 1.85,
+   "findings": [
+    {
+     "element": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml::home-timeline-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag latest / 6.2.4",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml::media-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag latest / 1.6.7",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml::post-storage-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag latest / 1.6.7",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml::social-graph-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag latest / 6.2.4",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml::url-shorten-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag latest / 1.6.7",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml::user-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag latest / 1.6.7",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/socialNetwork/docker-compose.yml::user-timeline-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag latest / 6.2.4",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/home-timeline-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag 6.2.4 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/media-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag 1.6.7 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/post-storage-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag 1.6.7 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/social-graph-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag 6.2.4 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/url-shorten-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag 1.6.7 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/user-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag 1.6.7 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/user-timeline-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag 6.2.4 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 5778 is not a port of delimitrou_DeathStarBench_socialNetwork_docker_compose_yml__jaeger_agent",
+     "outcome": "declaration"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 5775 is not a port of delimitrou_DeathStarBench_socialNetwork_docker_compose_yml__jaeger_agent",
+     "outcome": "declaration"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 9411 is not a port of delimitrou_DeathStarBench_socialNetwork_docker_compose_yml__jaeger_agent",
+     "outcome": "declaration"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 14268 is not a port of delimitrou_DeathStarBench_socialNetwork_docker_compose_yml__jaeger_agent",
+     "outcome": "declaration"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 6831 is not a port of delimitrou_DeathStarBench_socialNetwork_docker_compose_yml__jaeger_agent",
+     "outcome": "declaration"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 6832 is not a port of delimitrou_DeathStarBench_socialNetwork_docker_compose_yml__jaeger_agent",
+     "outcome": "declaration"
+    },
+    {
+     "element": "rendered/dsb-socialnetwork.yaml::Deployment/media-frontend",
+     "constraint": "X3",
+     "message": "X3: port 8081 is not a port of delimitrou_DeathStarBench_socialNetwork_docker_compose_yml__media_frontend",
+     "outcome": "declaration"
+    }
+   ],
+   "by_constraint": {
+    "X3": 7,
+    "X2": 14
+   },
+   "by_outcome": {
+    "X2 version": 7,
+    "X3 declaration": 7
+   }
+  },
+  {
+   "application": "Media Microservices",
+   "kubernetes": "rendered/dsb-mediamicroservices.yaml",
+   "compose": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml",
+   "kubernetes_incomplete": false,
+   "workloads_k8s": 33,
+   "workloads_compose": 33,
+   "pairs": 32,
+   "comparable": {
+    "X1": 32,
+    "X2": 32,
+    "X3": 3,
+    "X4": 0,
+    "X5": 0,
+    "X7": 0
+   },
+   "depends_on": 0,
+   "reasoning_s": 0.46,
+   "shacl_s": 2.17,
+   "findings": [
+    {
+     "element": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml::cast-info-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag latest / 1.6.7",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml::compose-review-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag latest / 1.6.7",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml::movie-id-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag latest / 1.6.7",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml::movie-info-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag latest / 1.6.7",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml::movie-review-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag latest / 6.2.4",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml::plot-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag latest / 1.6.7",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml::rating-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag latest / 6.2.4",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml::review-storage-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag latest / 1.6.7",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml::user-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag latest / 1.6.7",
+     "outcome": "version"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml::user-review-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag latest / 6.2.4",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/cast-info-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag 1.6.7 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/compose-review-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag 1.6.7 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/movie-id-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag 1.6.7 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/movie-info-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag 1.6.7 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/movie-review-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag 6.2.4 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/plot-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag 1.6.7 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/rating-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag 6.2.4 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/review-storage-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag 1.6.7 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/user-memcached",
+     "constraint": "X2",
+     "message": "X2: memcached: tag 1.6.7 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/user-review-redis",
+     "constraint": "X2",
+     "message": "X2: redis: tag 6.2.4 / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 14268 is not a port of delimitrou_DeathStarBench_mediaMicroservices_docker_compose_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 6831 is not a port of delimitrou_DeathStarBench_mediaMicroservices_docker_compose_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 9411 is not a port of delimitrou_DeathStarBench_mediaMicroservices_docker_compose_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 6832 is not a port of delimitrou_DeathStarBench_mediaMicroservices_docker_compose_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 5778 is not a port of delimitrou_DeathStarBench_mediaMicroservices_docker_compose_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/jaeger",
+     "constraint": "X3",
+     "message": "X3: port 5775 is not a port of delimitrou_DeathStarBench_mediaMicroservices_docker_compose_yml__jaeger",
+     "outcome": "declaration"
+    },
+    {
+     "element": "delimitrou_DeathStarBench/mediaMicroservices/docker-compose.yml::dns-media",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_rendered_dsb_mediamicroservices_yaml",
+     "outcome": "intentional"
+    },
+    {
+     "element": "rendered/dsb-mediamicroservices.yaml::Deployment/page-service",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_delimitrou_DeathStarBench_mediaMicroservices_docker_compose_yml",
+     "outcome": "architecture"
+    }
+   ],
+   "by_constraint": {
+    "X2": 20,
+    "X3": 6,
+    "X6": 2
+   },
+   "by_outcome": {
+    "X2 version": 10,
+    "X3 declaration": 6,
+    "X6 architecture": 1,
+    "X6 intentional": 1
+   }
+  },
+  {
+   "application": "TeaStore",
+   "kubernetes": "DescartesResearch_TeaStore/examples/kubernetes/teastore-clusterip.yaml",
+   "compose": "DescartesResearch_TeaStore/examples/docker/docker-compose_default.yaml",
+   "kubernetes_incomplete": false,
+   "workloads_k8s": 7,
+   "workloads_compose": 7,
+   "pairs": 7,
+   "comparable": {
+    "X1": 7,
+    "X2": 7,
+    "X3": 7,
+    "X4": 0,
+    "X5": 0,
+    "X7": 5
+   },
+   "depends_on": 12,
+   "reasoning_s": 0.41,
+   "shacl_s": 0.46,
+   "findings": [],
+   "by_constraint": {},
+   "by_outcome": {}
+  },
+  {
+   "application": "eShopOnContainers",
+   "kubernetes": "rendered/eshop-k8s.yaml",
+   "compose": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml",
+   "kubernetes_incomplete": false,
+   "workloads_k8s": 21,
+   "workloads_compose": 21,
+   "pairs": 17,
+   "comparable": {
+    "X1": 17,
+    "X2": 17,
+    "X3": 17,
+    "X4": 0,
+    "X5": 0,
+    "X7": 8
+   },
+   "depends_on": 56,
+   "reasoning_s": 0.51,
+   "shacl_s": 1.39,
+   "findings": [
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::basket-api",
+     "constraint": "X2",
+     "message": "X2: eshop/basket.api: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::catalog-api",
+     "constraint": "X2",
+     "message": "X2: eshop/catalog.api: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::identity-api",
+     "constraint": "X2",
+     "message": "X2: eshop/identity.api: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::mobileshoppingagg",
+     "constraint": "X2",
+     "message": "X2: eshop/mobileshoppingagg: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::nosqldata",
+     "constraint": "X2",
+     "message": "X2: mongo: tag latest / 3.6.5-jessie",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::ordering-api",
+     "constraint": "X2",
+     "message": "X2: eshop/ordering.api: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::ordering-backgroundtasks",
+     "constraint": "X2",
+     "message": "X2: eshop/ordering.backgroundtasks: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::ordering-signalrhub",
+     "constraint": "X2",
+     "message": "X2: eshop/ordering.signalrhub: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::payment-api",
+     "constraint": "X2",
+     "message": "X2: eshop/payment.api: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::rabbitmq",
+     "constraint": "X2",
+     "message": "X2: rabbitmq: tag 3-management-alpine / 3-management",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webhooks-api",
+     "constraint": "X2",
+     "message": "X2: eshop/webhooks.api: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webhooks-client",
+     "constraint": "X2",
+     "message": "X2: eshop/webhooks.client: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webmvc",
+     "constraint": "X2",
+     "message": "X2: eshop/webmvc: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webshoppingagg",
+     "constraint": "X2",
+     "message": "X2: eshop/webshoppingagg: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webspa",
+     "constraint": "X2",
+     "message": "X2: eshop/webspa: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webstatus",
+     "constraint": "X2",
+     "message": "X2: eshop/webstatus: tag linux-latest / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-basket-api",
+     "constraint": "X2",
+     "message": "X2: eshop/basket.api: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-catalog-api",
+     "constraint": "X2",
+     "message": "X2: eshop/catalog.api: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-identity-api",
+     "constraint": "X2",
+     "message": "X2: eshop/identity.api: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-mobileshoppingagg",
+     "constraint": "X2",
+     "message": "X2: eshop/mobileshoppingagg: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-nosql-data",
+     "constraint": "X2",
+     "message": "X2: mongo: tag 3.6.5-jessie / latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-ordering-api",
+     "constraint": "X2",
+     "message": "X2: eshop/ordering.api: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-ordering-backgroundtasks",
+     "constraint": "X2",
+     "message": "X2: eshop/ordering.backgroundtasks: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-ordering-signalrhub",
+     "constraint": "X2",
+     "message": "X2: eshop/ordering.signalrhub: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-payment-api",
+     "constraint": "X2",
+     "message": "X2: eshop/payment.api: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-rabbitmq",
+     "constraint": "X2",
+     "message": "X2: rabbitmq: tag 3-management / 3-management-alpine",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-webhooks-api",
+     "constraint": "X2",
+     "message": "X2: eshop/webhooks.api: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-webhooks-web",
+     "constraint": "X2",
+     "message": "X2: eshop/webhooks.client: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-webmvc",
+     "constraint": "X2",
+     "message": "X2: eshop/webmvc: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-webshoppingagg",
+     "constraint": "X2",
+     "message": "X2: eshop/webshoppingagg: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-webspa",
+     "constraint": "X2",
+     "message": "X2: eshop/webspa: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-webstatus",
+     "constraint": "X2",
+     "message": "X2: eshop/webstatus: tag latest / linux-latest",
+     "outcome": "version"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::rabbitmq",
+     "constraint": "X3",
+     "message": "X3: port 15672 is not a port of rendered_eshop_k8s_yaml__Deployment_eshop_rabbitmq",
+     "outcome": "declaration"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::basketdata",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_rendered_eshop_k8s_yaml",
+     "outcome": "linking"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::mobileshoppingapigw",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_rendered_eshop_k8s_yaml",
+     "outcome": "linking"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::seq",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_rendered_eshop_k8s_yaml",
+     "outcome": "intentional"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webshoppingapigw",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_rendered_eshop_k8s_yaml",
+     "outcome": "linking"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-apigwms",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_dotnet_architecture_eShopOnContainers_src_docker_compose_yml",
+     "outcome": "linking"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-apigwws",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_dotnet_architecture_eShopOnContainers_src_docker_compose_yml",
+     "outcome": "linking"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-basket-data",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_dotnet_architecture_eShopOnContainers_src_docker_compose_yml",
+     "outcome": "linking"
+    },
+    {
+     "element": "rendered/eshop-k8s.yaml::Deployment/eshop-keystore-data",
+     "constraint": "X6",
+     "message": "X6: no counterpart in http://www.khaos.uma.es/microwl#du_dotnet_architecture_eShopOnContainers_src_docker_compose_yml",
+     "outcome": "intentional"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webhooks-api",
+     "constraint": "X7",
+     "message": "X7: depends on dotnet_architecture_eShopOnContainers_src_docker_compose_yml__identity_api, but rendered_eshop_k8s_yaml__Deployment_eshop_webhooks_api does not depend on rendered_eshop_k8s_yaml__Deployment_eshop_identity_api",
+     "outcome": "translation"
+    },
+    {
+     "element": "dotnet-architecture_eShopOnContainers/src/docker-compose.yml::webhooks-client",
+     "constraint": "X7",
+     "message": "X7: depends on dotnet_architecture_eShopOnContainers_src_docker_compose_yml__webhooks_api, but rendered_eshop_k8s_yaml__Deployment_eshop_webhooks_web does not depend on rendered_eshop_k8s_yaml__Deployment_eshop_webhooks_api",
+     "outcome": "translation"
+    }
+   ],
+   "by_constraint": {
+    "X2": 32,
+    "X3": 1,
+    "X7": 2,
+    "X6": 8
+   },
+   "by_outcome": {
+    "X2 version": 16,
+    "X3 declaration": 1,
+    "X6 intentional": 2,
+    "X6 linking": 6,
+    "X7 translation": 2
+   }
+  }
+ ]
+}

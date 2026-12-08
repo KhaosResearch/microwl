@@ -1,0 +1,1495 @@
+{
+ "total": {
+  "links": 186,
+  "by_name": 182,
+  "by_image": 4,
+  "precision": 1.0,
+  "recall": 0.984
+ },
+ "review": {
+  "incorrect_links": [],
+  "missed_links": [
+   [
+    "eShopOnContainers",
+    "eshop-apigwms",
+    "mobileshoppingapigw"
+   ],
+   [
+    "eShopOnContainers",
+    "eshop-apigwws",
+    "webshoppingapigw"
+   ],
+   [
+    "eShopOnContainers",
+    "eshop-basket-data",
+    "basketdata"
+   ]
+  ]
+ },
+ "applications": [
+  {
+   "application": "TrainTicket (Jaeger)",
+   "links": [
+    {
+     "kubernetes": "ts-voucher-mysql",
+     "compose": "ts-voucher-mysql",
+     "rule": "name",
+     "image_k8s": "mysql:5.6.35",
+     "image_compose": "mysql"
+    },
+    {
+     "kubernetes": "jaeger",
+     "compose": "jaeger",
+     "rule": "name",
+     "image_k8s": "jaegertracing/all-in-one",
+     "image_compose": "jaegertracing/all-in-one:1.15"
+    },
+    {
+     "kubernetes": "ts-admin-basic-info-service",
+     "compose": "ts-admin-basic-info-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-admin-basic-info-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-admin-basic-info-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-admin-order-service",
+     "compose": "ts-admin-order-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-admin-order-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-admin-order-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-admin-route-service",
+     "compose": "ts-admin-route-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-admin-route-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-admin-route-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-admin-travel-service",
+     "compose": "ts-admin-travel-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-admin-travel-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-admin-travel-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-admin-user-service",
+     "compose": "ts-admin-user-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-admin-user-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-admin-user-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-assurance-service",
+     "compose": "ts-assurance-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-assurance-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-assurance-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-basic-service",
+     "compose": "ts-basic-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-basic-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-basic-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-cancel-service",
+     "compose": "ts-cancel-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-cancel-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-cancel-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-config-service",
+     "compose": "ts-config-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-config-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-config-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-consign-price-service",
+     "compose": "ts-consign-price-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-consign-price-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-consign-price-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-consign-service",
+     "compose": "ts-consign-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-consign-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-consign-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-contacts-service",
+     "compose": "ts-contacts-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-contacts-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-contacts-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-execute-service",
+     "compose": "ts-execute-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-execute-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-execute-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-food-service",
+     "compose": "ts-food-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-food-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-food-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-inside-payment-service",
+     "compose": "ts-inside-payment-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-inside-payment-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-inside-payment-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-auth-service",
+     "compose": "ts-auth-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-auth-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-auth-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-news-service",
+     "compose": "ts-news-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-news-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-news-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-notification-service",
+     "compose": "ts-notification-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-notification-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-notification-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-order-other-service",
+     "compose": "ts-order-other-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-order-other-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-order-other-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-order-service",
+     "compose": "ts-order-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-order-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-order-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-payment-service",
+     "compose": "ts-payment-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-payment-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-payment-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-preserve-other-service",
+     "compose": "ts-preserve-other-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-preserve-other-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-preserve-other-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-preserve-service",
+     "compose": "ts-preserve-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-preserve-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-preserve-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-price-service",
+     "compose": "ts-price-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-price-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-price-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-rebook-service",
+     "compose": "ts-rebook-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-rebook-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-rebook-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-route-plan-service",
+     "compose": "ts-route-plan-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-route-plan-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-route-plan-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-route-service",
+     "compose": "ts-route-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-route-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-route-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-seat-service",
+     "compose": "ts-seat-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-seat-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-seat-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-security-service",
+     "compose": "ts-security-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-security-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-security-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-user-service",
+     "compose": "ts-user-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-user-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-user-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-station-service",
+     "compose": "ts-station-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-station-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-station-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-train-service",
+     "compose": "ts-train-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-train-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-train-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-travel2-service",
+     "compose": "ts-travel2-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-travel2-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-travel2-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-travel-plan-service",
+     "compose": "ts-travel-plan-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-travel-plan-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-travel-plan-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-travel-service",
+     "compose": "ts-travel-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-travel-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-travel-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-verification-code-service",
+     "compose": "ts-verification-code-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-verification-code-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-verification-code-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-voucher-service",
+     "compose": "ts-voucher-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-voucher-service-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-voucher-service-with-jaeger:v1"
+    },
+    {
+     "kubernetes": "ts-ui-dashboard",
+     "compose": "ts-ui-dashboard",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-ui-dashboard-with-jaeger:v1",
+     "image_compose": "codewisdom/ts-ui-dashboard-with-jaeger:v1"
+    }
+   ],
+   "unlinked_kubernetes": [
+    "ts-assurance-mongo",
+    "ts-auth-mongo",
+    "ts-config-mongo",
+    "ts-consign-mongo",
+    "ts-consign-price-mongo",
+    "ts-contacts-mongo",
+    "ts-food-map-mongo",
+    "ts-food-map-service",
+    "ts-food-mongo",
+    "ts-inside-payment-mongo",
+    "ts-order-mongo",
+    "ts-order-other-mongo",
+    "ts-payment-mongo",
+    "ts-price-mongo",
+    "ts-route-mongo",
+    "ts-security-mongo",
+    "ts-station-mongo",
+    "ts-ticket-office-mongo",
+    "ts-ticket-office-service",
+    "ts-ticketinfo-service",
+    "ts-train-mongo",
+    "ts-travel-mongo",
+    "ts-travel2-mongo",
+    "ts-user-mongo"
+   ],
+   "unlinked_compose": [
+    "redis",
+    "ts-assurance-mysql",
+    "ts-auth-mysql",
+    "ts-avatar-service",
+    "ts-config-mysql",
+    "ts-consign-mysql",
+    "ts-consign-price-mysql",
+    "ts-contacts-mysql",
+    "ts-delivery-mysql",
+    "ts-delivery-service",
+    "ts-food-delivery-mysql",
+    "ts-food-delivery-service",
+    "ts-food-mysql",
+    "ts-gateway-mysql",
+    "ts-gateway-service",
+    "ts-inside-payment-mysql",
+    "ts-news-mysql",
+    "ts-notification-mysql",
+    "ts-order-mysql",
+    "ts-order-other-mysql",
+    "ts-payment-mysql",
+    "ts-price-mysql",
+    "ts-rebook-mysql",
+    "ts-route-mysql",
+    "ts-security-mysql",
+    "ts-station-food-mysql",
+    "ts-station-food-service",
+    "ts-station-mysql",
+    "ts-train-food-mysql",
+    "ts-train-food-service",
+    "ts-train-mysql",
+    "ts-travel-mysql",
+    "ts-travel2-mysql",
+    "ts-user-mysql"
+   ]
+  },
+  {
+   "application": "TrainTicket (quickstart)",
+   "links": [
+    {
+     "kubernetes": "ts-admin-basic-info-service",
+     "compose": "ts-admin-basic-info-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-admin-basic-info-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-admin-basic-info-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-admin-order-service",
+     "compose": "ts-admin-order-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-admin-order-service:1.0.1",
+     "image_compose": "${NAMESPACE}/ts-admin-order-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-admin-route-service",
+     "compose": "ts-admin-route-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-admin-route-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-admin-route-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-admin-travel-service",
+     "compose": "ts-admin-travel-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-admin-travel-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-admin-travel-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-admin-user-service",
+     "compose": "ts-admin-user-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-admin-user-service:1.0.1",
+     "image_compose": "${NAMESPACE}/ts-admin-user-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-assurance-service",
+     "compose": "ts-assurance-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-assurance-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-assurance-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-auth-service",
+     "compose": "ts-auth-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-auth-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-auth-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-avatar-service",
+     "compose": "ts-avatar-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-avatar-service:0.2.0",
+     "image_compose": "${NAMESPACE}/ts-avatar-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-basic-service",
+     "compose": "ts-basic-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-basic-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-basic-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-cancel-service",
+     "compose": "ts-cancel-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-cancel-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-cancel-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-config-service",
+     "compose": "ts-config-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-config-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-config-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-consign-price-service",
+     "compose": "ts-consign-price-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-consign-price-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-consign-price-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-consign-service",
+     "compose": "ts-consign-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-consign-service:1.0.1",
+     "image_compose": "${NAMESPACE}/ts-consign-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-contacts-service",
+     "compose": "ts-contacts-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-contacts-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-contacts-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-delivery-service",
+     "compose": "ts-delivery-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-delivery-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-delivery-servicee:${TAG}"
+    },
+    {
+     "kubernetes": "ts-execute-service",
+     "compose": "ts-execute-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-execute-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-execute-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-food-service",
+     "compose": "ts-food-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-food-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-food-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-food-delivery-service",
+     "compose": "ts-food-delivery-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-food-delivery-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-food-delivery-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-gateway-service",
+     "compose": "ts-gateway-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-gateway-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-gateway-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-inside-payment-service",
+     "compose": "ts-inside-payment-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-inside-payment-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-inside-payment-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-news-service",
+     "compose": "ts-news-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-news-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-news-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-notification-service",
+     "compose": "ts-notification-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-notification-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-notification-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-order-other-service",
+     "compose": "ts-order-other-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-order-other-service:1.0.1",
+     "image_compose": "${NAMESPACE}/ts-order-other-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-order-service",
+     "compose": "ts-order-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-order-service:1.0.1",
+     "image_compose": "${NAMESPACE}/ts-order-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-payment-service",
+     "compose": "ts-payment-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-payment-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-payment-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-preserve-other-service",
+     "compose": "ts-preserve-other-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-preserve-other-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-preserve-other-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-preserve-service",
+     "compose": "ts-preserve-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-preserve-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-preserve-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-price-service",
+     "compose": "ts-price-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-price-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-price-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-rebook-service",
+     "compose": "ts-rebook-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-rebook-service:1.0.1",
+     "image_compose": "${NAMESPACE}/ts-rebook-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-route-plan-service",
+     "compose": "ts-route-plan-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-route-plan-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-route-plan-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-route-service",
+     "compose": "ts-route-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-route-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-route-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-seat-service",
+     "compose": "ts-seat-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-seat-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-seat-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-security-service",
+     "compose": "ts-security-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-security-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-security-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-station-food-service",
+     "compose": "ts-station-food-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-station-food-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-station-food-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-station-service",
+     "compose": "ts-station-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-station-service:1.0.1",
+     "image_compose": "${NAMESPACE}/ts-station-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-train-food-service",
+     "compose": "ts-train-food-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-train-food-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-train-food-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-train-service",
+     "compose": "ts-train-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-train-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-train-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-travel-plan-service",
+     "compose": "ts-travel-plan-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-travel-plan-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-travel-plan-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-travel-service",
+     "compose": "ts-travel-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-travel-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-travel-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-travel2-service",
+     "compose": "ts-travel2-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-travel2-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-travel2-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-user-service",
+     "compose": "ts-user-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-user-service:1.0.1",
+     "image_compose": "${NAMESPACE}/ts-user-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-verification-code-service",
+     "compose": "ts-verification-code-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-verification-code-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-verification-code-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-voucher-service",
+     "compose": "ts-voucher-service",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-voucher-service:1.0.0",
+     "image_compose": "${NAMESPACE}/ts-voucher-service:${TAG}"
+    },
+    {
+     "kubernetes": "ts-ui-dashboard",
+     "compose": "ts-ui-dashboard",
+     "rule": "name",
+     "image_k8s": "codewisdom/ts-ui-dashboard:1.0.1",
+     "image_compose": "${NAMESPACE}/ts-ui-dashboard:${TAG}"
+    }
+   ],
+   "unlinked_kubernetes": [
+    "ts-ticket-office-service",
+    "ts-wait-order-service"
+   ],
+   "unlinked_compose": [
+    "redis",
+    "ts-assurance-mysql",
+    "ts-auth-mysql",
+    "ts-config-mysql",
+    "ts-consign-mysql",
+    "ts-consign-price-mysql",
+    "ts-contacts-mysql",
+    "ts-delivery-mysql",
+    "ts-food-delivery-mysql",
+    "ts-food-mysql",
+    "ts-gateway-mysql",
+    "ts-inside-payment-mysql",
+    "ts-news-mysql",
+    "ts-notification-mysql",
+    "ts-order-mysql",
+    "ts-order-other-mysql",
+    "ts-payment-mysql",
+    "ts-price-mysql",
+    "ts-rebook-mysql",
+    "ts-route-mysql",
+    "ts-security-mysql",
+    "ts-station-food-mysql",
+    "ts-station-mysql",
+    "ts-train-food-mysql",
+    "ts-train-mysql",
+    "ts-travel-mysql",
+    "ts-travel2-mysql",
+    "ts-user-mysql",
+    "ts-voucher-mysql"
+   ]
+  },
+  {
+   "application": "Hotel Reservation",
+   "links": [
+    {
+     "kubernetes": "consul",
+     "compose": "consul",
+     "rule": "name",
+     "image_k8s": "hashicorp/consul:latest",
+     "image_compose": "hashicorp/consul:latest"
+    },
+    {
+     "kubernetes": "frontend",
+     "compose": "frontend",
+     "rule": "name",
+     "image_k8s": "deathstarbench/hotel-reservation:latest",
+     "image_compose": "deathstarbench/hotel-reservation:latest"
+    },
+    {
+     "kubernetes": "geo",
+     "compose": "geo",
+     "rule": "name",
+     "image_k8s": "deathstarbench/hotel-reservation:latest",
+     "image_compose": "deathstarbench/hotel-reservation:latest"
+    },
+    {
+     "kubernetes": "mongodb-geo",
+     "compose": "mongodb-geo",
+     "rule": "name",
+     "image_k8s": "mongo:4.4.6",
+     "image_compose": "mongo:5.0"
+    },
+    {
+     "kubernetes": "jaeger",
+     "compose": "jaeger",
+     "rule": "name",
+     "image_k8s": "jaegertracing/all-in-one:latest",
+     "image_compose": "jaegertracing/all-in-one:latest"
+    },
+    {
+     "kubernetes": "memcached-profile",
+     "compose": "memcached-profile",
+     "rule": "name",
+     "image_k8s": "memcached",
+     "image_compose": "memcached:latest"
+    },
+    {
+     "kubernetes": "mongodb-profile",
+     "compose": "mongodb-profile",
+     "rule": "name",
+     "image_k8s": "mongo:4.4.6",
+     "image_compose": "mongo:5.0"
+    },
+    {
+     "kubernetes": "profile",
+     "compose": "profile",
+     "rule": "name",
+     "image_k8s": "deathstarbench/hotel-reservation:latest",
+     "image_compose": "deathstarbench/hotel-reservation:latest"
+    },
+    {
+     "kubernetes": "memcached-rate",
+     "compose": "memcached-rate",
+     "rule": "name",
+     "image_k8s": "memcached",
+     "image_compose": "memcached:latest"
+    },
+    {
+     "kubernetes": "mongodb-rate",
+     "compose": "mongodb-rate",
+     "rule": "name",
+     "image_k8s": "mongo:4.4.6",
+     "image_compose": "mongo:5.0"
+    },
+    {
+     "kubernetes": "rate",
+     "compose": "rate",
+     "rule": "name",
+     "image_k8s": "deathstarbench/hotel-reservation:latest",
+     "image_compose": "deathstarbench/hotel-reservation:latest"
+    },
+    {
+     "kubernetes": "mongodb-recommendation",
+     "compose": "mongodb-recommendation",
+     "rule": "name",
+     "image_k8s": "mongo:4.4.6",
+     "image_compose": "mongo:5.0"
+    },
+    {
+     "kubernetes": "recommendation",
+     "compose": "recommendation",
+     "rule": "name",
+     "image_k8s": "deathstarbench/hotel-reservation:latest",
+     "image_compose": "deathstarbench/hotel-reservation:latest"
+    },
+    {
+     "kubernetes": "memcached-reserve",
+     "compose": "memcached-reserve",
+     "rule": "name",
+     "image_k8s": "memcached",
+     "image_compose": "memcached:latest"
+    },
+    {
+     "kubernetes": "mongodb-reservation",
+     "compose": "mongodb-reservation",
+     "rule": "name",
+     "image_k8s": "mongo:4.4.6",
+     "image_compose": "mongo:5.0"
+    },
+    {
+     "kubernetes": "reservation",
+     "compose": "reservation",
+     "rule": "name",
+     "image_k8s": "deathstarbench/hotel-reservation:latest",
+     "image_compose": "deathstarbench/hotel-reservation:latest"
+    },
+    {
+     "kubernetes": "search",
+     "compose": "search",
+     "rule": "name",
+     "image_k8s": "deathstarbench/hotel-reservation:latest",
+     "image_compose": "deathstarbench/hotel-reservation:latest"
+    },
+    {
+     "kubernetes": "mongodb-user",
+     "compose": "mongodb-user",
+     "rule": "name",
+     "image_k8s": "mongo:4.4.6",
+     "image_compose": "mongo:5.0"
+    },
+    {
+     "kubernetes": "user",
+     "compose": "user",
+     "rule": "name",
+     "image_k8s": "deathstarbench/hotel-reservation:latest",
+     "image_compose": "deathstarbench/hotel-reservation:latest"
+    }
+   ],
+   "unlinked_kubernetes": [],
+   "unlinked_compose": [
+    "attractions",
+    "memcached-review",
+    "mongodb-attractions",
+    "mongodb-review",
+    "review"
+   ]
+  },
+  {
+   "application": "Social Network",
+   "links": [
+    {
+     "kubernetes": "compose-post-service",
+     "compose": "compose-post-service",
+     "rule": "name",
+     "image_k8s": "docker.io/deathstarbench/social-network-microservices:latest",
+     "image_compose": "deathstarbench/social-network-microservices:latest"
+    },
+    {
+     "kubernetes": "home-timeline-redis",
+     "compose": "home-timeline-redis",
+     "rule": "name",
+     "image_k8s": "docker.io/library/redis:6.2.4",
+     "image_compose": "redis"
+    },
+    {
+     "kubernetes": "home-timeline-service",
+     "compose": "home-timeline-service",
+     "rule": "name",
+     "image_k8s": "docker.io/deathstarbench/social-network-microservices:latest",
+     "image_compose": "deathstarbench/social-network-microservices:latest"
+    },
+    {
+     "kubernetes": "media-frontend",
+     "compose": "media-frontend",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-frontend:xenial",
+     "image_compose": "yg397/media-frontend:xenial"
+    },
+    {
+     "kubernetes": "media-memcached",
+     "compose": "media-memcached",
+     "rule": "name",
+     "image_k8s": "docker.io/library/memcached:1.6.7",
+     "image_compose": "memcached"
+    },
+    {
+     "kubernetes": "media-mongodb",
+     "compose": "media-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "media-service",
+     "compose": "media-service",
+     "rule": "name",
+     "image_k8s": "docker.io/deathstarbench/social-network-microservices:latest",
+     "image_compose": "deathstarbench/social-network-microservices:latest"
+    },
+    {
+     "kubernetes": "nginx-thrift",
+     "compose": "nginx-thrift",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/openresty-thrift:xenial",
+     "image_compose": "yg397/openresty-thrift:xenial"
+    },
+    {
+     "kubernetes": "post-storage-memcached",
+     "compose": "post-storage-memcached",
+     "rule": "name",
+     "image_k8s": "docker.io/library/memcached:1.6.7",
+     "image_compose": "memcached"
+    },
+    {
+     "kubernetes": "post-storage-mongodb",
+     "compose": "post-storage-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "post-storage-service",
+     "compose": "post-storage-service",
+     "rule": "name",
+     "image_k8s": "docker.io/deathstarbench/social-network-microservices:latest",
+     "image_compose": "deathstarbench/social-network-microservices:latest"
+    },
+    {
+     "kubernetes": "social-graph-mongodb",
+     "compose": "social-graph-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "social-graph-redis",
+     "compose": "social-graph-redis",
+     "rule": "name",
+     "image_k8s": "docker.io/library/redis:6.2.4",
+     "image_compose": "redis"
+    },
+    {
+     "kubernetes": "social-graph-service",
+     "compose": "social-graph-service",
+     "rule": "name",
+     "image_k8s": "docker.io/deathstarbench/social-network-microservices:latest",
+     "image_compose": "deathstarbench/social-network-microservices:latest"
+    },
+    {
+     "kubernetes": "text-service",
+     "compose": "text-service",
+     "rule": "name",
+     "image_k8s": "docker.io/deathstarbench/social-network-microservices:latest",
+     "image_compose": "deathstarbench/social-network-microservices:latest"
+    },
+    {
+     "kubernetes": "unique-id-service",
+     "compose": "unique-id-service",
+     "rule": "name",
+     "image_k8s": "docker.io/deathstarbench/social-network-microservices:latest",
+     "image_compose": "deathstarbench/social-network-microservices:latest"
+    },
+    {
+     "kubernetes": "url-shorten-memcached",
+     "compose": "url-shorten-memcached",
+     "rule": "name",
+     "image_k8s": "docker.io/library/memcached:1.6.7",
+     "image_compose": "memcached"
+    },
+    {
+     "kubernetes": "url-shorten-mongodb",
+     "compose": "url-shorten-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "url-shorten-service",
+     "compose": "url-shorten-service",
+     "rule": "name",
+     "image_k8s": "docker.io/deathstarbench/social-network-microservices:latest",
+     "image_compose": "deathstarbench/social-network-microservices:latest"
+    },
+    {
+     "kubernetes": "user-memcached",
+     "compose": "user-memcached",
+     "rule": "name",
+     "image_k8s": "docker.io/library/memcached:1.6.7",
+     "image_compose": "memcached"
+    },
+    {
+     "kubernetes": "user-mention-service",
+     "compose": "user-mention-service",
+     "rule": "name",
+     "image_k8s": "docker.io/deathstarbench/social-network-microservices:latest",
+     "image_compose": "deathstarbench/social-network-microservices:latest"
+    },
+    {
+     "kubernetes": "user-mongodb",
+     "compose": "user-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "user-service",
+     "compose": "user-service",
+     "rule": "name",
+     "image_k8s": "docker.io/deathstarbench/social-network-microservices:latest",
+     "image_compose": "deathstarbench/social-network-microservices:latest"
+    },
+    {
+     "kubernetes": "user-timeline-mongodb",
+     "compose": "user-timeline-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "user-timeline-redis",
+     "compose": "user-timeline-redis",
+     "rule": "name",
+     "image_k8s": "docker.io/library/redis:6.2.4",
+     "image_compose": "redis"
+    },
+    {
+     "kubernetes": "user-timeline-service",
+     "compose": "user-timeline-service",
+     "rule": "name",
+     "image_k8s": "docker.io/deathstarbench/social-network-microservices:latest",
+     "image_compose": "deathstarbench/social-network-microservices:latest"
+    },
+    {
+     "kubernetes": "jaeger",
+     "compose": "jaeger-agent",
+     "rule": "image",
+     "image_k8s": "docker.io/jaegertracing/all-in-one:latest",
+     "image_compose": "jaegertracing/all-in-one:latest"
+    }
+   ],
+   "unlinked_kubernetes": [],
+   "unlinked_compose": []
+  },
+  {
+   "application": "Media Microservices",
+   "links": [
+    {
+     "kubernetes": "cast-info-memcached",
+     "compose": "cast-info-memcached",
+     "rule": "name",
+     "image_k8s": "docker.io/library/memcached:1.6.7",
+     "image_compose": "memcached"
+    },
+    {
+     "kubernetes": "cast-info-mongodb",
+     "compose": "cast-info-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "cast-info-service",
+     "compose": "cast-info-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    },
+    {
+     "kubernetes": "compose-review-memcached",
+     "compose": "compose-review-memcached",
+     "rule": "name",
+     "image_k8s": "docker.io/library/memcached:1.6.7",
+     "image_compose": "memcached"
+    },
+    {
+     "kubernetes": "compose-review-service",
+     "compose": "compose-review-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    },
+    {
+     "kubernetes": "jaeger",
+     "compose": "jaeger",
+     "rule": "name",
+     "image_k8s": "docker.io/jaegertracing/all-in-one:latest",
+     "image_compose": "jaegertracing/all-in-one:latest"
+    },
+    {
+     "kubernetes": "movie-id-memcached",
+     "compose": "movie-id-memcached",
+     "rule": "name",
+     "image_k8s": "docker.io/library/memcached:1.6.7",
+     "image_compose": "memcached"
+    },
+    {
+     "kubernetes": "movie-id-mongodb",
+     "compose": "movie-id-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "movie-id-service",
+     "compose": "movie-id-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    },
+    {
+     "kubernetes": "movie-info-memcached",
+     "compose": "movie-info-memcached",
+     "rule": "name",
+     "image_k8s": "docker.io/library/memcached:1.6.7",
+     "image_compose": "memcached"
+    },
+    {
+     "kubernetes": "movie-info-mongodb",
+     "compose": "movie-info-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "movie-info-service",
+     "compose": "movie-info-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    },
+    {
+     "kubernetes": "movie-review-mongodb",
+     "compose": "movie-review-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "movie-review-redis",
+     "compose": "movie-review-redis",
+     "rule": "name",
+     "image_k8s": "docker.io/library/redis:6.2.4",
+     "image_compose": "redis"
+    },
+    {
+     "kubernetes": "movie-review-service",
+     "compose": "movie-review-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    },
+    {
+     "kubernetes": "nginx-web-server",
+     "compose": "nginx-web-server",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/openresty-thrift:xenial",
+     "image_compose": "yg397/openresty-thrift:xenial"
+    },
+    {
+     "kubernetes": "plot-memcached",
+     "compose": "plot-memcached",
+     "rule": "name",
+     "image_k8s": "docker.io/library/memcached:1.6.7",
+     "image_compose": "memcached"
+    },
+    {
+     "kubernetes": "plot-mongodb",
+     "compose": "plot-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "plot-service",
+     "compose": "plot-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    },
+    {
+     "kubernetes": "rating-redis",
+     "compose": "rating-redis",
+     "rule": "name",
+     "image_k8s": "docker.io/library/redis:6.2.4",
+     "image_compose": "redis"
+    },
+    {
+     "kubernetes": "rating-service",
+     "compose": "rating-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    },
+    {
+     "kubernetes": "review-storage-memcached",
+     "compose": "review-storage-memcached",
+     "rule": "name",
+     "image_k8s": "docker.io/library/memcached:1.6.7",
+     "image_compose": "memcached"
+    },
+    {
+     "kubernetes": "review-storage-mongodb",
+     "compose": "review-storage-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "review-storage-service",
+     "compose": "review-storage-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    },
+    {
+     "kubernetes": "text-service",
+     "compose": "text-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    },
+    {
+     "kubernetes": "unique-id-service",
+     "compose": "unique-id-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    },
+    {
+     "kubernetes": "user-memcached",
+     "compose": "user-memcached",
+     "rule": "name",
+     "image_k8s": "docker.io/library/memcached:1.6.7",
+     "image_compose": "memcached"
+    },
+    {
+     "kubernetes": "user-mongodb",
+     "compose": "user-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "user-review-mongodb",
+     "compose": "user-review-mongodb",
+     "rule": "name",
+     "image_k8s": "docker.io/library/mongo:4.4.6",
+     "image_compose": "mongo:4.4.6"
+    },
+    {
+     "kubernetes": "user-review-redis",
+     "compose": "user-review-redis",
+     "rule": "name",
+     "image_k8s": "docker.io/library/redis:6.2.4",
+     "image_compose": "redis"
+    },
+    {
+     "kubernetes": "user-review-service",
+     "compose": "user-review-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    },
+    {
+     "kubernetes": "user-service",
+     "compose": "user-service",
+     "rule": "name",
+     "image_k8s": "docker.io/yg397/media-microservices:latest",
+     "image_compose": "yg397/media-microservices"
+    }
+   ],
+   "unlinked_kubernetes": [
+    "page-service"
+   ],
+   "unlinked_compose": [
+    "dns-media"
+   ]
+  },
+  {
+   "application": "TeaStore",
+   "links": [
+    {
+     "kubernetes": "teastore-db",
+     "compose": "db",
+     "rule": "name",
+     "image_k8s": "descartesresearch/teastore-db",
+     "image_compose": "descartesresearch/teastore-db"
+    },
+    {
+     "kubernetes": "teastore-registry",
+     "compose": "registry",
+     "rule": "name",
+     "image_k8s": "descartesresearch/teastore-registry",
+     "image_compose": "descartesresearch/teastore-registry"
+    },
+    {
+     "kubernetes": "teastore-persistence",
+     "compose": "persistence",
+     "rule": "name",
+     "image_k8s": "descartesresearch/teastore-persistence",
+     "image_compose": "descartesresearch/teastore-persistence"
+    },
+    {
+     "kubernetes": "teastore-auth",
+     "compose": "auth",
+     "rule": "name",
+     "image_k8s": "descartesresearch/teastore-auth",
+     "image_compose": "descartesresearch/teastore-auth"
+    },
+    {
+     "kubernetes": "teastore-image",
+     "compose": "image",
+     "rule": "name",
+     "image_k8s": "descartesresearch/teastore-image",
+     "image_compose": "descartesresearch/teastore-image"
+    },
+    {
+     "kubernetes": "teastore-recommender",
+     "compose": "recommender",
+     "rule": "name",
+     "image_k8s": "descartesresearch/teastore-recommender",
+     "image_compose": "descartesresearch/teastore-recommender"
+    },
+    {
+     "kubernetes": "teastore-webui",
+     "compose": "webui",
+     "rule": "name",
+     "image_k8s": "descartesresearch/teastore-webui",
+     "image_compose": "descartesresearch/teastore-webui"
+    }
+   ],
+   "unlinked_kubernetes": [],
+   "unlinked_compose": []
+  },
+  {
+   "application": "eShopOnContainers",
+   "links": [
+    {
+     "kubernetes": "eshop-rabbitmq",
+     "compose": "rabbitmq",
+     "rule": "name",
+     "image_k8s": "rabbitmq:3-management",
+     "image_compose": "rabbitmq:3-management-alpine"
+    },
+    {
+     "kubernetes": "eshop-basket-api",
+     "compose": "basket-api",
+     "rule": "name",
+     "image_k8s": "eshop/basket.api:latest",
+     "image_compose": "eshop/basket.api:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-catalog-api",
+     "compose": "catalog-api",
+     "rule": "name",
+     "image_k8s": "eshop/catalog.api:latest",
+     "image_compose": "eshop/catalog.api:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-identity-api",
+     "compose": "identity-api",
+     "rule": "name",
+     "image_k8s": "eshop/identity.api:latest",
+     "image_compose": "eshop/identity.api:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-mobileshoppingagg",
+     "compose": "mobileshoppingagg",
+     "rule": "name",
+     "image_k8s": "eshop/mobileshoppingagg:latest",
+     "image_compose": "eshop/mobileshoppingagg:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-ordering-api",
+     "compose": "ordering-api",
+     "rule": "name",
+     "image_k8s": "eshop/ordering.api:latest",
+     "image_compose": "eshop/ordering.api:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-ordering-backgroundtasks",
+     "compose": "ordering-backgroundtasks",
+     "rule": "name",
+     "image_k8s": "eshop/ordering.backgroundtasks:latest",
+     "image_compose": "eshop/ordering.backgroundtasks:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-ordering-signalrhub",
+     "compose": "ordering-signalrhub",
+     "rule": "name",
+     "image_k8s": "eshop/ordering.signalrhub:latest",
+     "image_compose": "eshop/ordering.signalrhub:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-payment-api",
+     "compose": "payment-api",
+     "rule": "name",
+     "image_k8s": "eshop/payment.api:latest",
+     "image_compose": "eshop/payment.api:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-webmvc",
+     "compose": "webmvc",
+     "rule": "name",
+     "image_k8s": "eshop/webmvc:latest",
+     "image_compose": "eshop/webmvc:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-webshoppingagg",
+     "compose": "webshoppingagg",
+     "rule": "name",
+     "image_k8s": "eshop/webshoppingagg:latest",
+     "image_compose": "eshop/webshoppingagg:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-webspa",
+     "compose": "webspa",
+     "rule": "name",
+     "image_k8s": "eshop/webspa:latest",
+     "image_compose": "eshop/webspa:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-webstatus",
+     "compose": "webstatus",
+     "rule": "name",
+     "image_k8s": "eshop/webstatus:latest",
+     "image_compose": "eshop/webstatus:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-webhooks-api",
+     "compose": "webhooks-api",
+     "rule": "name",
+     "image_k8s": "eshop/webhooks.api:latest",
+     "image_compose": "eshop/webhooks.api:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-webhooks-web",
+     "compose": "webhooks-client",
+     "rule": "image",
+     "image_k8s": "eshop/webhooks.client:latest",
+     "image_compose": "eshop/webhooks.client:linux-latest"
+    },
+    {
+     "kubernetes": "eshop-sql-data",
+     "compose": "sqldata",
+     "rule": "image",
+     "image_k8s": "mcr.microsoft.com/mssql/server:2019-latest",
+     "image_compose": "mcr.microsoft.com/mssql/server:2019-latest"
+    },
+    {
+     "kubernetes": "eshop-nosql-data",
+     "compose": "nosqldata",
+     "rule": "image",
+     "image_k8s": "mongo:3.6.5-jessie",
+     "image_compose": "mongo"
+    }
+   ],
+   "unlinked_kubernetes": [
+    "eshop-apigwms",
+    "eshop-apigwws",
+    "eshop-basket-data",
+    "eshop-keystore-data"
+   ],
+   "unlinked_compose": [
+    "basketdata",
+    "mobileshoppingapigw",
+    "seq",
+    "webshoppingapigw"
+   ]
+  }
+ ]
+}

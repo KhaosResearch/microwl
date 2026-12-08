@@ -1,0 +1,41 @@
+{
+ "per_constraint": {
+  "S2c": {
+   "microwl": 4,
+   "native": 4,
+   "both": 4
+  },
+  "S10": {
+   "microwl": 1,
+   "native": 1,
+   "both": 1
+  },
+  "S11": {
+   "microwl": 7,
+   "native": 7,
+   "both": 7
+  },
+  "S16": {
+   "microwl": 414,
+   "native": 414,
+   "both": 414
+  }
+ },
+ "all_pairs": {
+  "workloads": 526,
+  "pairs": 2104,
+  "both_positive": 426,
+  "both_negative": 1678,
+  "disagreements": 0,
+  "agreement": 1.0,
+  "cohen_kappa": 1.0
+ },
+ "only_microwl": [],
+ "only_native": [],
+ "lines": {
+  "native_common": 47,
+  "native_kubernetes": 110,
+  "native_compose": 46,
+  "abstract_rego_rules": 28
+ }
+}

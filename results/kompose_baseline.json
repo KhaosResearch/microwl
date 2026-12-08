@@ -1,0 +1,371 @@
+{
+ "kompose": "1.39.0 (HEAD)",
+ "summary": {
+  "baseline": {
+   "B2": 41,
+   "B3": 20,
+   "B6": 104
+  },
+  "microwl": {
+   "B2": 41,
+   "B3": 21,
+   "B6": 75,
+   "X7": 2
+  },
+  "microwl_real": {
+   "B2": 41,
+   "B3": 21,
+   "B6": 66
+  },
+  "recovered": {
+   "B2": 41,
+   "B3": 19,
+   "B6": 75
+  },
+  "recovered_real": {
+   "B2": 41,
+   "B3": 19,
+   "B6": 66
+  },
+  "baseline_only": {
+   "B6": 29,
+   "B3": 1
+  },
+  "names_only": {
+   "linked": 161,
+   "recovered_real": 103,
+   "baseline_only": 80
+  },
+  "linked": 186
+ },
+ "applications": [
+  {
+   "application": "TrainTicket (Jaeger)",
+   "kompose_exit": 0,
+   "kompose_messages": [
+    "WARN Service \"ts-travel2-mysql\" won't be created because 'ports' is not specified ",
+    "WARN Service \"ts-user-mysql\" won't be created because 'ports' is not specified ",
+    "WARN File don't exist or failed to check if the directory is empty: stat :/var/lib/mysql: no such file or directory"
+   ],
+   "workloads_k8s": 64,
+   "workloads_converted": 74,
+   "linked": 40,
+   "baseline": {
+    "B6": 58,
+    "B3": 5,
+    "B2": 2
+   },
+   "microwl": {
+    "B2": 2,
+    "B3": 7,
+    "B6": 58
+   },
+   "microwl_real": {
+    "B3": 7,
+    "B6": 58,
+    "B2": 2
+   },
+   "recovered": {
+    "B2": 2,
+    "B3": 5,
+    "B6": 58
+   },
+   "recovered_real": {
+    "B6": 58,
+    "B3": 5,
+    "B2": 2
+   },
+   "missed": [
+    "B3|k8s|jaeger|14267 (declaration)",
+    "B3|k8s|jaeger|14268 (declaration)"
+   ],
+   "baseline_only": [],
+   "names_only": {
+    "linked": 40,
+    "recovered_real": {
+     "B6": 58,
+     "B3": 5,
+     "B2": 2
+    },
+    "baseline_only": {}
+   }
+  },
+  {
+   "application": "TrainTicket (quickstart)",
+   "kompose_exit": 0,
+   "kompose_messages": [
+    "WARN Service \"ts-travel2-mysql\" won't be created because 'ports' is not specified ",
+    "WARN Service \"ts-user-mysql\" won't be created because 'ports' is not specified ",
+    "WARN File don't exist or failed to check if the directory is empty: stat :/var/lib/mysql: no such file or directory"
+   ],
+   "workloads_k8s": 46,
+   "workloads_converted": 73,
+   "linked": 44,
+   "baseline": {
+    "B6": 31
+   },
+   "microwl": {
+    "B6": 2
+   },
+   "microwl_real": {
+    "B6": 2
+   },
+   "recovered": {
+    "B6": 2
+   },
+   "recovered_real": {
+    "B6": 2
+   },
+   "missed": [],
+   "baseline_only": [
+    "B6|compose|redis|",
+    "B6|compose|ts-assurance-mysql|",
+    "B6|compose|ts-auth-mysql|",
+    "B6|compose|ts-config-mysql|",
+    "B6|compose|ts-consign-mysql|",
+    "B6|compose|ts-consign-price-mysql|",
+    "B6|compose|ts-contacts-mysql|",
+    "B6|compose|ts-delivery-mysql|",
+    "B6|compose|ts-food-delivery-mysql|",
+    "B6|compose|ts-food-mysql|",
+    "B6|compose|ts-gateway-mysql|",
+    "B6|compose|ts-inside-payment-mysql|",
+    "B6|compose|ts-news-mysql|",
+    "B6|compose|ts-notification-mysql|",
+    "B6|compose|ts-order-mysql|",
+    "B6|compose|ts-order-other-mysql|",
+    "B6|compose|ts-payment-mysql|",
+    "B6|compose|ts-price-mysql|",
+    "B6|compose|ts-rebook-mysql|",
+    "B6|compose|ts-route-mysql|",
+    "B6|compose|ts-security-mysql|",
+    "B6|compose|ts-station-food-mysql|",
+    "B6|compose|ts-station-mysql|",
+    "B6|compose|ts-train-food-mysql|",
+    "B6|compose|ts-train-mysql|",
+    "B6|compose|ts-travel-mysql|",
+    "B6|compose|ts-travel2-mysql|",
+    "B6|compose|ts-user-mysql|",
+    "B6|compose|ts-voucher-mysql|"
+   ],
+   "names_only": {
+    "linked": 44,
+    "recovered_real": {
+     "B6": 2
+    },
+    "baseline_only": {
+     "B6": 29
+    }
+   }
+  },
+  {
+   "application": "Hotel Reservation",
+   "kompose_exit": 0,
+   "kompose_messages": [
+    "WARN Service \"review\" won't be created because 'ports' is not specified ",
+    "WARN Service \"search\" won't be created because 'ports' is not specified ",
+    "WARN Service \"user\" won't be created because 'ports' is not specified"
+   ],
+   "workloads_k8s": 19,
+   "workloads_converted": 24,
+   "linked": 19,
+   "baseline": {
+    "B2": 6,
+    "B6": 5
+   },
+   "microwl": {
+    "B2": 6,
+    "B6": 5
+   },
+   "microwl_real": {
+    "B6": 5,
+    "B2": 6
+   },
+   "recovered": {
+    "B2": 6,
+    "B6": 5
+   },
+   "recovered_real": {
+    "B6": 5,
+    "B2": 6
+   },
+   "missed": [],
+   "baseline_only": [],
+   "names_only": {
+    "linked": 19,
+    "recovered_real": {
+     "B6": 5,
+     "B2": 6
+    },
+    "baseline_only": {}
+   }
+  },
+  {
+   "application": "Social Network",
+   "kompose_exit": 0,
+   "kompose_messages": [
+    "WARN Service \"user-timeline-mongodb\" won't be created because 'ports' is not specified ",
+    "WARN Service \"user-timeline-redis\" won't be created because 'ports' is not specified ",
+    "WARN Service \"user-timeline-service\" won't be created because 'ports' is not specified"
+   ],
+   "workloads_k8s": 27,
+   "workloads_converted": 27,
+   "linked": 27,
+   "baseline": {
+    "B3": 8,
+    "B2": 7
+   },
+   "microwl": {
+    "B2": 7,
+    "B3": 7
+   },
+   "microwl_real": {
+    "B3": 7,
+    "B2": 7
+   },
+   "recovered": {
+    "B2": 7,
+    "B3": 7
+   },
+   "recovered_real": {
+    "B3": 7,
+    "B2": 7
+   },
+   "missed": [],
+   "baseline_only": [
+    "B3|compose|media-frontend|8080"
+   ],
+   "names_only": {
+    "linked": 26,
+    "recovered_real": {
+     "B2": 7,
+     "B3": 1
+    },
+    "baseline_only": {
+     "B6": 2,
+     "B3": 1
+    }
+   }
+  },
+  {
+   "application": "Media Microservices",
+   "kompose_exit": 0,
+   "kompose_messages": [
+    "WARN Service \"user-review-redis\" won't be created because 'ports' is not specified ",
+    "WARN Service \"user-review-service\" won't be created because 'ports' is not specified ",
+    "WARN Service \"user-service\" won't be created because 'ports' is not specified"
+   ],
+   "workloads_k8s": 33,
+   "workloads_converted": 33,
+   "linked": 32,
+   "baseline": {
+    "B2": 10,
+    "B3": 6,
+    "B6": 2
+   },
+   "microwl": {
+    "B2": 10,
+    "B3": 6,
+    "B6": 2
+   },
+   "microwl_real": {
+    "B2": 10,
+    "B3": 6,
+    "B6": 1
+   },
+   "recovered": {
+    "B2": 10,
+    "B3": 6,
+    "B6": 2
+   },
+   "recovered_real": {
+    "B2": 10,
+    "B3": 6,
+    "B6": 1
+   },
+   "missed": [],
+   "baseline_only": [],
+   "names_only": {
+    "linked": 32,
+    "recovered_real": {
+     "B2": 10,
+     "B3": 6,
+     "B6": 1
+    },
+    "baseline_only": {}
+   }
+  },
+  {
+   "application": "TeaStore",
+   "kompose_exit": 0,
+   "kompose_messages": [
+    "WARN /private/tmp/claude-501/-Users-cbarba-Documents-research-papers-ESWA---MicrOWL/c4a58b21-5156-4d83-b60a-8af481b6ab17/scratchpad/corpora/DescartesResearch_TeaStore/examples/docker/.kompose-vh7lb66v.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+   ],
+   "workloads_k8s": 7,
+   "workloads_converted": 7,
+   "linked": 7,
+   "baseline": {},
+   "microwl": {},
+   "microwl_real": {},
+   "recovered": {},
+   "recovered_real": {},
+   "missed": [],
+   "baseline_only": [],
+   "names_only": {
+    "linked": 0,
+    "recovered_real": {},
+    "baseline_only": {
+     "B6": 14
+    }
+   }
+  },
+  {
+   "application": "eShopOnContainers",
+   "kompose_exit": 0,
+   "kompose_messages": [
+    "WARN File don't exist or failed to check if the directory is empty: stat :/data: no such file or directory ",
+    "WARN File don't exist or failed to check if the directory is empty: stat :/data/db: no such file or directory ",
+    "WARN File don't exist or failed to check if the directory is empty: stat :/var/opt/mssql: no such file or directory"
+   ],
+   "workloads_k8s": 21,
+   "workloads_converted": 21,
+   "linked": 17,
+   "baseline": {
+    "B2": 16,
+    "B6": 8,
+    "B3": 1
+   },
+   "microwl": {
+    "B2": 16,
+    "B3": 1,
+    "B6": 8,
+    "X7": 2
+   },
+   "microwl_real": {
+    "B2": 16,
+    "B3": 1
+   },
+   "recovered": {
+    "B2": 16,
+    "B3": 1,
+    "B6": 8
+   },
+   "recovered_real": {
+    "B2": 16,
+    "B3": 1
+   },
+   "missed": [
+    "X7|compose|webhooks-api|X7: depends on dotnet_architecture_eShopOnContainers_src_docker_compose_yml__identity_api, but rendered_eshop_k8s_yaml__Deployment_eshop_webhooks_api does not depend on rendered_eshop_k8s_yaml__Deployment_eshop_identity_api (translation)",
+    "X7|compose|webhooks-client|X7: depends on dotnet_architecture_eShopOnContainers_src_docker_compose_yml__webhooks_api, but rendered_eshop_k8s_yaml__Deployment_eshop_webhooks_web does not depend on rendered_eshop_k8s_yaml__Deployment_eshop_webhooks_api (translation)"
+   ],
+   "baseline_only": [],
+   "names_only": {
+    "linked": 0,
+    "recovered_real": {},
+    "baseline_only": {
+     "B6": 34
+    }
+   }
+  }
+ ]
+}

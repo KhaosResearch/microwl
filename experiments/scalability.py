@@ -16,6 +16,9 @@ SHACL_MAX microservices, because pySHACL grows super-linearly with it, mainly
 because of S8) and OPA. Each size is repeated REPS times. Pellet times include
 the Owlready2 export and the JVM start-up, as experienced by a user.
 
+Every series records the mean, standard deviation, minimum, maximum, coefficient of variation, and the
+times of the individual runs.
+
 Usage: python scalability.py
 """
 import copy
@@ -62,6 +65,17 @@ def sample_units(n, seed):
     return out
 
 
+def stats(name, xs):
+    """Mean, population standard deviation, minimum, maximum, and coefficient of variation of the runs."""
+    if not xs:
+        return {f"{name}_mean_s": None}
+    mean = statistics.mean(xs)
+    return {f"{name}_mean_s": round(mean, 3), f"{name}_sd_s": round(statistics.pstdev(xs), 3),
+            f"{name}_min_s": round(min(xs), 3), f"{name}_max_s": round(max(xs), 3),
+            f"{name}_cv": round(statistics.pstdev(xs) / mean, 4) if mean else None,
+            f"{name}_runs_s": [round(x, 3) for x in xs]}
+
+
 def part_b():
     v = PelletValidator(ROOT / "ontology" / "microwl-tbox.owl")
     tmp = Path(tempfile.mkdtemp())
@@ -89,10 +103,10 @@ def part_b():
                 g = rdflib.Graph()
                 g.parse(str(abox), format="xml")
                 triples, elements = len(g), len(cfgs)
-        m = lambda xs: round(statistics.mean(xs), 3) if xs else None
-        row = dict(n=n, elements=elements, abox_triples=triples, pellet_mean_s=m(tp), hybrid_mean_s=m(th),
-                   hybrid_by_unit_mean_s=m(tu), hybrid_asserted_mean_s=m(ta), shacl_mean_s=m(ts),
-                   opa_closed_mean_s=m(to))
+        row = dict(n=n, elements=elements, abox_triples=triples)
+        for name, xs in (("pellet", tp), ("hybrid", th), ("hybrid_by_unit", tu), ("hybrid_asserted", ta),
+                         ("shacl", ts), ("opa_closed", to)):
+            row.update(stats(name, xs))
         rows.append(row)
         print("B", row, flush=True)
     return rows
@@ -120,12 +134,9 @@ def main():
                 g = rdflib.Graph()
                 g.parse(str(abox), format="xml")
                 triples = len(g)
-        row = dict(n=n, abox_triples=triples,
-                   pellet_mean_s=round(statistics.mean(tp), 3), pellet_sd_s=round(statistics.pstdev(tp), 3),
-                   hybrid_mean_s=round(statistics.mean(th), 3), hybrid_sd_s=round(statistics.pstdev(th), 3),
-                   shacl_mean_s=round(statistics.mean(ts), 3) if ts else None,
-                   shacl_sd_s=round(statistics.pstdev(ts), 3) if ts else None,
-                   opa_mean_s=round(statistics.mean(to), 3), opa_sd_s=round(statistics.pstdev(to), 3))
+        row = dict(n=n, abox_triples=triples)
+        for name, xs in (("pellet", tp), ("hybrid", th), ("shacl", ts), ("opa", to)):
+            row.update(stats(name, xs))
         rows.append(row)
         print(row, flush=True)
     with open(ROOT / "results" / "scalability.json", "w") as f:

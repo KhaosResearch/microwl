@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ns1="http://www.khaos.uma.es/microwl/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.khaos.uma.es/microwl/xplat/correspondsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologyOfMicroservicesArchitecture/Microservice"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologyOfMicroservicesArchitecture/Microservice"/>
+    <rdfs:comment xml:lang="en">The two microservices describe the same service of an application on different platforms.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.khaos.uma.es/microwl/xplat/Constraint_X1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.khaos.uma.es/microwl/WarningConstraint"/>
+    <ns1:hasConstraintId>X1</ns1:hasConstraintId>
+    <rdfs:comment xml:lang="en">Corresponding microservices run different images.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.khaos.uma.es/microwl/xplat/Constraint_X5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.khaos.uma.es/microwl/WarningConstraint"/>
+    <ns1:hasConstraintId>X5</ns1:hasConstraintId>
+    <rdfs:comment xml:lang="en">Corresponding microservices declare different memory limits.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.khaos.uma.es/microwl/xplat/correspondsToUnit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:domain rdf:resource="http://www.khaos.uma.es/microwl/DeploymentUnit"/>
+    <rdfs:range rdf:resource="http://www.khaos.uma.es/microwl/DeploymentUnit"/>
+    <rdfs:comment xml:lang="en">The two deployment units describe the same application on different platforms.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.khaos.uma.es/microwl/xplat/Constraint_X4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.khaos.uma.es/microwl/WarningConstraint"/>
+    <ns1:hasConstraintId>X4</ns1:hasConstraintId>
+    <rdfs:comment xml:lang="en">Corresponding microservices declare different numbers of replicas.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.khaos.uma.es/microwl/xplat/Constraint_X7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.khaos.uma.es/microwl/WarningConstraint"/>
+    <ns1:hasConstraintId>X7</ns1:hasConstraintId>
+    <rdfs:comment xml:lang="en">A dependency of a microservice has no counterpart among the dependencies of its counterpart.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.khaos.uma.es/microwl/xplat/Constraint_X2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.khaos.uma.es/microwl/WarningConstraint"/>
+    <ns1:hasConstraintId>X2</ns1:hasConstraintId>
+    <rdfs:comment xml:lang="en">Corresponding microservices run the same image with different tags.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.khaos.uma.es/microwl/xplat/Constraint_X6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.khaos.uma.es/microwl/WarningConstraint"/>
+    <ns1:hasConstraintId>X6</ns1:hasConstraintId>
+    <rdfs:comment xml:lang="en">A microservice has no counterpart in the corresponding deployment unit.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.khaos.uma.es/microwl/xplat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://www.khaos.uma.es/microwl"/>
+    <rdfs:comment xml:lang="en">Cross-platform consistency module of MicrOWL: correspondences between the descriptions of the same application on different platforms.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.khaos.uma.es/microwl/xplat/Constraint_X3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.khaos.uma.es/microwl/WarningConstraint"/>
+    <ns1:hasConstraintId>X3</ns1:hasConstraintId>
+    <rdfs:comment xml:lang="en">A microservice listens on a port on which its counterpart does not.</rdfs:comment>
+  </rdf:Description>
+</rdf:RDF>

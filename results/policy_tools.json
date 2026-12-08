@@ -1,0 +1,2053 @@
+{
+ "versions": {
+  "polaris": "Polaris version:10.2.7",
+  "kubescape": "Your current version is: 4.0.21",
+  "kyverno": "Version: 1.20.0",
+  "gator": "gator version 3.23.1 (Feature State: beta), opa/v1.17.1, frameworks/v0.0.0-20260616163050-e1eaa1bf6d62"
+ },
+ "cases": {
+  "detection": {
+   "polaris": {
+    "F1_rwo_replicas": false,
+    "F2_targetport": false,
+    "F3_nodeport_low": false,
+    "F4_nodeport_high": false,
+    "F5_rwo_zero": true,
+    "F7_hostport_replicas": true,
+    "F8_duplicate_nodeport": false,
+    "F9_dependency_port": false,
+    "F10_dependency_name": false,
+    "F11_latest_tag": true,
+    "F12_dangling_service": false,
+    "F13_ingress_backend": false,
+    "F14_probe_port": false,
+    "F15_rwop_replicas": false,
+    "F16_no_memory_limit": true
+   },
+   "kubescape": {
+    "F1_rwo_replicas": false,
+    "F2_targetport": false,
+    "F3_nodeport_low": false,
+    "F4_nodeport_high": false,
+    "F5_rwo_zero": false,
+    "F7_hostport_replicas": true,
+    "F8_duplicate_nodeport": false,
+    "F9_dependency_port": false,
+    "F10_dependency_name": false,
+    "F11_latest_tag": false,
+    "F12_dangling_service": true,
+    "F13_ingress_backend": false,
+    "F14_probe_port": false,
+    "F15_rwop_replicas": false,
+    "F16_no_memory_limit": true
+   },
+   "kyverno": {
+    "F1_rwo_replicas": false,
+    "F2_targetport": false,
+    "F3_nodeport_low": false,
+    "F4_nodeport_high": false,
+    "F5_rwo_zero": true,
+    "F7_hostport_replicas": false,
+    "F8_duplicate_nodeport": false,
+    "F9_dependency_port": false,
+    "F10_dependency_name": false,
+    "F11_latest_tag": true,
+    "F12_dangling_service": false,
+    "F13_ingress_backend": false,
+    "F14_probe_port": false,
+    "F15_rwop_replicas": false,
+    "F16_no_memory_limit": true
+   },
+   "gatekeeper": {
+    "F1_rwo_replicas": false,
+    "F2_targetport": false,
+    "F3_nodeport_low": false,
+    "F4_nodeport_high": false,
+    "F5_rwo_zero": false,
+    "F7_hostport_replicas": false,
+    "F8_duplicate_nodeport": false,
+    "F9_dependency_port": false,
+    "F10_dependency_name": false,
+    "F11_latest_tag": false,
+    "F12_dangling_service": false,
+    "F13_ingress_backend": false,
+    "F14_probe_port": false,
+    "F15_rwop_replicas": false,
+    "F16_no_memory_limit": true
+   }
+  },
+  "new_findings": {
+   "polaris": {
+    "F1_rwo_replicas": [],
+    "F2_targetport": [],
+    "F3_nodeport_low": [],
+    "F4_nodeport_high": [],
+    "F5_rwo_zero": [
+     "deploymentMissingReplicas"
+    ],
+    "F7_hostport_replicas": [
+     "hostPortSet"
+    ],
+    "F8_duplicate_nodeport": [],
+    "F9_dependency_port": [],
+    "F10_dependency_name": [],
+    "F11_latest_tag": [
+     "tagNotSpecified"
+    ],
+    "F12_dangling_service": [],
+    "F13_ingress_backend": [],
+    "F14_probe_port": [],
+    "F15_rwop_replicas": [],
+    "F16_no_memory_limit": [
+     "memoryLimitsMissing"
+    ]
+   },
+   "kubescape": {
+    "F1_rwo_replicas": [],
+    "F2_targetport": [],
+    "F3_nodeport_low": [],
+    "F4_nodeport_high": [],
+    "F5_rwo_zero": [],
+    "F7_hostport_replicas": [
+     "C-0044"
+    ],
+    "F8_duplicate_nodeport": [],
+    "F9_dependency_port": [],
+    "F10_dependency_name": [],
+    "F11_latest_tag": [],
+    "F12_dangling_service": [
+     "C-0293"
+    ],
+    "F13_ingress_backend": [],
+    "F14_probe_port": [],
+    "F15_rwop_replicas": [],
+    "F16_no_memory_limit": [
+     "C-0004",
+     "C-0009",
+     "C-0271"
+    ]
+   },
+   "kyverno": {
+    "F1_rwo_replicas": [],
+    "F2_targetport": [],
+    "F3_nodeport_low": [],
+    "F4_nodeport_high": [],
+    "F5_rwo_zero": [
+     "deployment-has-multiple-replicas"
+    ],
+    "F7_hostport_replicas": [],
+    "F8_duplicate_nodeport": [],
+    "F9_dependency_port": [],
+    "F10_dependency_name": [],
+    "F11_latest_tag": [
+     "disallow-latest-tag"
+    ],
+    "F12_dangling_service": [],
+    "F13_ingress_backend": [],
+    "F14_probe_port": [],
+    "F15_rwop_replicas": [],
+    "F16_no_memory_limit": [
+     "require-requests-limits"
+    ]
+   },
+   "gatekeeper": {
+    "F1_rwo_replicas": [],
+    "F2_targetport": [],
+    "F3_nodeport_low": [],
+    "F4_nodeport_high": [],
+    "F5_rwo_zero": [],
+    "F7_hostport_replicas": [],
+    "F8_duplicate_nodeport": [],
+    "F9_dependency_port": [],
+    "F10_dependency_name": [],
+    "F11_latest_tag": [],
+    "F12_dangling_service": [],
+    "F13_ingress_backend": [],
+    "F14_probe_port": [],
+    "F15_rwop_replicas": [],
+    "F16_no_memory_limit": [
+     "K8sContainerLimits",
+     "K8sRequiredResources"
+    ]
+   }
+  }
+ },
+ "commits": {
+  "summary": {
+   "random sample": {
+    "n": 6,
+    "microwl_detected": 6,
+    "tools": {
+     "polaris": {
+      "strict": 3,
+      "lenient": 5,
+      "strict_by_category": {
+       "M16": 3
+      }
+     },
+     "kubescape": {
+      "strict": 4,
+      "lenient": 5,
+      "strict_by_category": {
+       "M16": 3,
+       "M12": 1
+      }
+     },
+     "kyverno": {
+      "strict": 3,
+      "lenient": 5,
+      "strict_by_category": {
+       "M16": 3
+      }
+     },
+     "gatekeeper": {
+      "strict": 3,
+      "lenient": 4,
+      "strict_by_category": {
+       "M16": 3
+      }
+     }
+    },
+    "any_tool_strict": 4,
+    "microwl_only": 2,
+    "tools_only": 0
+   },
+   "targeted search": {
+    "n": 45,
+    "microwl_detected": 35,
+    "tools": {
+     "polaris": {
+      "strict": 5,
+      "lenient": 5,
+      "strict_by_category": {
+       "M11": 3,
+       "M16": 2
+      }
+     },
+     "kubescape": {
+      "strict": 12,
+      "lenient": 14,
+      "strict_by_category": {
+       "M16": 2,
+       "M13": 5,
+       "M12": 4,
+       "M11": 1
+      }
+     },
+     "kyverno": {
+      "strict": 5,
+      "lenient": 5,
+      "strict_by_category": {
+       "M11": 3,
+       "M16": 2
+      }
+     },
+     "gatekeeper": {
+      "strict": 2,
+      "lenient": 2,
+      "strict_by_category": {
+       "M16": 2
+      }
+     }
+    },
+    "any_tool_strict": 14,
+    "microwl_only": 21,
+    "tools_only": 0
+   }
+  },
+  "commits": [
+   {
+    "repo": "cristianespinosa9/k8s-tasks-app",
+    "sha": "199eb6efb5aec7a3950ce48423a43662cb36d763",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "hoang-trong-tan/gitops-w9-152",
+    "sha": "dc42aa80fcedde66ae4dd95d47d582e775abbf1c",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "shanthigowd28-sys/Trend",
+    "sha": "ce6b2e3cf06bad6f7c431a59b51e4e4b00af2b61",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "vladagasevic/LeniTECH.K8s.Training",
+    "sha": "e901ef45ab3acebbb1eed68f4d96e1642db700c2",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "Tunakirkoc/homelab",
+    "sha": "3e85624cb0bff889f9973b6030de9de2d0eb08a6",
+    "category": "M2",
+    "source": "targeted search",
+    "unavailable": true
+   },
+   {
+    "repo": "DorianNiemiecSVRJS/ferron-ingress-poc",
+    "sha": "16786c3ea1892f40c5759802b458456511a2b99d",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "missed",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": true,
+     "disappeared": [
+      "C-0053"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "mithleshdev/gitops-demo",
+    "sha": "f5f38159a4100f67780c9444f7ba2ba4a9d5ba85",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "Karma-Soliman/citybike-k8s-gitops",
+    "sha": "ea6a8dbcf9912a5a34e3577713c1047d073fa263",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "Aaris-Kazi/Synapse-AI",
+    "sha": "fa10b9bf18fdd95c06be28df7eb341643956ac79",
+    "category": "M4",
+    "source": "targeted search",
+    "microwl": "missed",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "alissonmarcs/vde-frei",
+    "sha": "d3ee2ff1ca86f70a2498266dbe27916760746050",
+    "category": "M4",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "solra-org/solra",
+    "sha": "52bea6a6c9d58e3cc221b735857b4ea249f8049e",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "missed",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "AhmedAbdElnasserAhmed/FlowOps-Gitops",
+    "sha": "3a6415b75ff337bd7753fd276de34cf41b4861be",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "meghanareddy02/movie-picture-pipeline",
+    "sha": "b22ec13235494332bdbf19fc5f6049d09abd9019",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "sonhs99/kube-bootstrap",
+    "sha": "cb346c102ba939a613afa602f6efe976f201efc7",
+    "category": "M4",
+    "source": "targeted search",
+    "microwl": "missed",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "thegostev/k8s_yaml_manifests",
+    "sha": "3a3d43b4a3f11457550a3b59e6c06ec7b70cbb84",
+    "category": "M14",
+    "source": "targeted search",
+    "microwl": "not translated",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "uruws/uws",
+    "sha": "539e3494bbad4f7a025751d96a3d2609ccb3589b",
+    "category": "M14",
+    "source": "targeted search",
+    "microwl": "error",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "buddybs/k8s_nas",
+    "sha": "c5ed1b486980408798b699bdc4f0f739d53eaa49",
+    "category": "M14",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "echarin/tfip-miniproject",
+    "sha": "b2b9097b60dd2d85c55a5aa4e2817ade9cd9c1fa",
+    "category": "M14",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "matthew-r-richards/cloud-cd",
+    "sha": "8d398ee7ba6f72c0884cba2c1b7e11c8cb10bb0a",
+    "category": "M14",
+    "source": "targeted search",
+    "microwl": "missed",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "Nxndzz/banking_application",
+    "sha": "0dc6abccf90853157638385b57b863e979d9a781",
+    "category": "M14",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "nimmalabalagit/compose-portal-application",
+    "sha": "6530eb8f4ea46b333e66948f109da80a9885149c",
+    "category": "M11",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "tagNotSpecified"
+     ]
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "disallow-latest-tag"
+     ]
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "intamixx/matnn",
+    "sha": "7e31f62b9dc66d672db7fdd7f079f176ff2ba6b5",
+    "category": "M16",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "cpuLimitsMissing",
+      "cpuRequestsMissing",
+      "memoryLimitsMissing",
+      "memoryRequestsMissing"
+     ]
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0004",
+      "C-0009",
+      "C-0050",
+      "C-0053",
+      "C-0268",
+      "C-0269",
+      "C-0270",
+      "C-0271"
+     ]
+    },
+    "kyverno": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "require-qos-burstable",
+      "require-requests-limits"
+     ]
+    },
+    "gatekeeper": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "K8sContainerLimits",
+      "K8sContainerRequests",
+      "K8sRequiredResources"
+     ]
+    }
+   },
+   {
+    "repo": "Saker233/go-microservices",
+    "sha": "a1dd92ccee93dad3a5f819b70b52e0df799ae60a",
+    "category": "M16",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "cpuLimitsMissing",
+      "cpuRequestsMissing",
+      "memoryLimitsMissing",
+      "memoryRequestsMissing"
+     ]
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0004",
+      "C-0009",
+      "C-0050",
+      "C-0268",
+      "C-0269",
+      "C-0270",
+      "C-0271"
+     ]
+    },
+    "kyverno": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "require-qos-burstable",
+      "require-requests-limits"
+     ]
+    },
+    "gatekeeper": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "K8sContainerLimits",
+      "K8sRequiredResources"
+     ]
+    }
+   },
+   {
+    "repo": "Eldemarkki/devops-with-kubernetes-submissions",
+    "sha": "782de6c808b055c78cf1107c61c8b367b81999e0",
+    "category": "M16",
+    "source": "targeted search",
+    "unavailable": true
+   },
+   {
+    "repo": "GoormPlay/apigateway-service",
+    "sha": "c4794196c9a8d7daa4aed757767b00a694a70205",
+    "category": "M13",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0298"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "YShimy/argocd-capstone-manifests",
+    "sha": "13365291e278a852cc8f7c5eb6fb0d5c178059a1",
+    "category": "M13",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0298"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "lifecheatyou/sessac-hybrid-cloud",
+    "sha": "b7fb8eedd36296e0999debda54d854fc82e2b00a",
+    "category": "M13",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0298"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "ghaith-bl/incident-Arena",
+    "sha": "9c53acc975cae9c7ee1ab6370dd27447d3a2ba5d",
+    "category": "M13",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "nyeinpyaesone-ui/ERP03",
+    "sha": "ccba91fb1b6ff626db18fac95dbd6370040484c3",
+    "category": "M13",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": true,
+     "disappeared": [
+      "C-0015",
+      "C-0053",
+      "C-0186"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "Antonymous1337/03-mysql-list-creation",
+    "sha": "926c02e837a0ee906e884c28e989688e47d7fb5d",
+    "category": "M13",
+    "source": "targeted search",
+    "microwl": "missed",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": true,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "EidAbokor1/EKS-Status-Hub",
+    "sha": "9c34523bcf6787a688e8eecac21fe4ff045951d3",
+    "category": "M13",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0298"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "Sumyabazar1/goatRPC-node-monitoring",
+    "sha": "581b88a4ba4f1ab317d86f95f726e0b400e51268",
+    "category": "M13",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "adil5800/musta",
+    "sha": "a4dd13e60d3e43126c7962827dd9a1bbbef86d4e",
+    "category": "M13",
+    "source": "targeted search",
+    "microwl": "missed",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "medwards2009/michaelswebstuff-iac",
+    "sha": "f53fdc5c2319e14f435c37bbafd3bd7ecdcb51d5",
+    "category": "M13",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0298"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "CNSCP/cns-cli",
+    "sha": "2fb0dd4ad2882e5d1b41bc014121f24a8badf804",
+    "category": "M12",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0293"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "Jovandosg/Encontro-DevOps-Custom",
+    "sha": "2be9c12aea4fae81fc5f8653f06ebca667dce94b",
+    "category": "M11",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "tagNotSpecified"
+     ]
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "disallow-latest-tag"
+     ]
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "JuanRuano1247723/Biblioteca-GKE",
+    "sha": "51550d1f2fd98eb93f0d74b4633350ff2759f20d",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "error",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "KauanDiNubila/kubernetes-microsservicos-alura",
+    "sha": "5ba0add93d3501cd5048448e9a62e3c7b59127aa",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "NamanShrivastava1/Capstone",
+    "sha": "66d2b82181f075a37910d11d1a3a3539d3303b1c",
+    "category": "M12",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0293"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "WrittenByAli/civicpulse",
+    "sha": "93032f5f4d37d7658e68912608080295854573eb",
+    "category": "M11",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "tagNotSpecified"
+     ]
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0075"
+     ]
+    },
+    "kyverno": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "disallow-latest-tag",
+      "imagepullpolicy-always"
+     ]
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "arpita-venkat8/simple-java-app",
+    "sha": "2258021f357aa1e9f7be526a7b7a072c6edec01f",
+    "category": "M12",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0293"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "gmorawski/thor-cluster",
+    "sha": "77819374fccd56ff93bd3952443cf2ae75a14552",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "kamonphank/devsecops-game-pipeline",
+    "sha": "7a9970f48e03114babdb82a7390096a080f4c9c3",
+    "category": "M12",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0293",
+      "C-0296"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "madfam-org/bloom-scroll",
+    "sha": "7f13d58251e91357ef3a1c0764c6726b705f3df9",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "shanthikp246/trellis",
+    "sha": "a9076423f2eb7cb4d94f9139855cb5adebe413cc",
+    "category": "M10",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "stephan-joseph/prism-library",
+    "sha": "87128a0139265ae3636ede61726b647c0a34c500",
+    "category": "M2",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "n-32-coder/kardamom-store",
+    "sha": "9f02d1f036a53e92613bca8503c31cfe3277c26b",
+    "category": "M1",
+    "source": "targeted search",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "matthew2583/CarLog",
+    "sha": "d65591417d310964821575601a0134bedf32f2f4",
+    "category": "M16",
+    "source": "random sample",
+    "microwl": "detected",
+    "polaris": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "cpuLimitsMissing",
+      "cpuRequestsMissing",
+      "livenessProbeMissing",
+      "memoryLimitsMissing",
+      "memoryRequestsMissing"
+     ]
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0004",
+      "C-0009",
+      "C-0050",
+      "C-0056",
+      "C-0207",
+      "C-0268",
+      "C-0269",
+      "C-0270",
+      "C-0271"
+     ]
+    },
+    "kyverno": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "no-secrets",
+      "require-qos-burstable",
+      "require-requests-limits",
+      "restrict-secrets-by-name",
+      "secrets-not-from-env-vars"
+     ]
+    },
+    "gatekeeper": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "K8sContainerLimits",
+      "K8sContainerRequests",
+      "K8sRequiredProbes",
+      "K8sRequiredResources"
+     ]
+    }
+   },
+   {
+    "repo": "tigerfsh/dapr-example",
+    "sha": "8062a7f0c220fdc769d240b7eb013568754668f0",
+    "category": "M16",
+    "source": "random sample",
+    "microwl": "detected",
+    "polaris": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "cpuLimitsMissing",
+      "cpuRequestsMissing",
+      "memoryLimitsMissing",
+      "memoryRequestsMissing"
+     ]
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0004",
+      "C-0009",
+      "C-0050",
+      "C-0268",
+      "C-0269",
+      "C-0270",
+      "C-0271"
+     ]
+    },
+    "kyverno": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "require-qos-burstable",
+      "require-requests-limits"
+     ]
+    },
+    "gatekeeper": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "K8sContainerLimits",
+      "K8sContainerRequests",
+      "K8sRequiredResources"
+     ]
+    }
+   },
+   {
+    "repo": "khizerkhan-2316/k8s-streaming-lab",
+    "sha": "75ebcb752645f6af2fd0bafe4e7342ceb5444d58",
+    "category": "M10",
+    "source": "random sample",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": true,
+     "disappeared": [
+      "tagNotSpecified"
+     ]
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": true,
+     "disappeared": [
+      "disallow-latest-tag"
+     ]
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "Supriyakondagurugula/week12",
+    "sha": "effd51f4e91e8f9c47683478ef51109e0e903ed5",
+    "category": "M12",
+    "source": "random sample",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0293",
+      "C-0296"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": false,
+     "disappeared": []
+    }
+   },
+   {
+    "repo": "yashaadhav83-arch/secops-gitforge",
+    "sha": "94296dbb3b67da658c9d8bc19fe3449be9e2740a",
+    "category": "M16",
+    "source": "random sample",
+    "microwl": "detected",
+    "polaris": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "automountServiceAccountToken",
+      "cpuLimitsMissing",
+      "cpuRequestsMissing",
+      "insecureCapabilities",
+      "linuxHardening",
+      "livenessProbeMissing",
+      "memoryLimitsMissing",
+      "memoryRequestsMissing",
+      "missingNetworkPolicy",
+      "notReadOnlyRootFilesystem",
+      "pullPolicyNotAlways",
+      "readinessProbeMissing",
+      "tagNotSpecified"
+     ]
+    },
+    "kubescape": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "C-0004",
+      "C-0009",
+      "C-0013",
+      "C-0017",
+      "C-0018",
+      "C-0030",
+      "C-0034",
+      "C-0050",
+      "C-0055",
+      "C-0056",
+      "C-0061",
+      "C-0075",
+      "C-0076",
+      "C-0190",
+      "C-0210",
+      "C-0260",
+      "C-0268",
+      "C-0269",
+      "C-0270",
+      "C-0271"
+     ]
+    },
+    "kyverno": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "disallow-latest-tag",
+      "drop-all-capabilities",
+      "imagepullpolicy-always",
+      "require-container-port-names",
+      "require-non-root-groups",
+      "require-pod-probes",
+      "require-qos-burstable",
+      "require-requests-limits",
+      "require-ro-rootfs",
+      "restrict-nodeport"
+     ]
+    },
+    "gatekeeper": {
+     "strict": true,
+     "reported": true,
+     "lenient": true,
+     "disappeared": [
+      "K8sBlockNodePort",
+      "K8sContainerLimits",
+      "K8sContainerRequests",
+      "K8sRequiredProbes",
+      "K8sRequiredResources"
+     ]
+    }
+   },
+   {
+    "repo": "cloudops-squad-2/hackaton-portal-dos-links-gitops",
+    "sha": "fb4474fc66c0d592ea5015423c3cfa649e4a316d",
+    "category": "M2",
+    "source": "random sample",
+    "microwl": "detected",
+    "polaris": {
+     "strict": false,
+     "reported": false,
+     "lenient": true,
+     "disappeared": [
+      "tlsSettingsMissing"
+     ]
+    },
+    "kubescape": {
+     "strict": false,
+     "reported": false,
+     "lenient": true,
+     "disappeared": [
+      "C-0263",
+      "C-0298"
+     ]
+    },
+    "kyverno": {
+     "strict": false,
+     "reported": false,
+     "lenient": true,
+     "disappeared": [
+      "ingress-host-match-tls",
+      "require-ingress-https",
+      "restrict-ingress-classes"
+     ]
+    },
+    "gatekeeper": {
+     "strict": false,
+     "reported": false,
+     "lenient": true,
+     "disappeared": [
+      "K8sHttpsOnly"
+     ]
+    }
+   }
+  ]
+ }
+}

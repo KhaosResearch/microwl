@@ -12,7 +12,9 @@ Downloaded files are only parsed (yaml.safe_load); nothing from the repositories
 
 Entries with "source": "random sample" are the in-scope commits of a random sample of fix commits
 (results/real_fixes_coverage.json); the others come from the targeted searches. Entries with
-"recursive": true take the YAML files of the subdirectories of `dir` as well.
+"recursive": true take the YAML files of the subdirectories of `dir` as well. Entries with "excluded"
+were rejected when the labels of the two raters were reconciled (results/rating/resolution.csv) and
+are skipped.
 
 Usage: python real_fixes.py <download_dir>
 """
@@ -45,12 +47,13 @@ YAML = (".yaml", ".yml")
 #   placeholder     the descriptor has unresolved placeholders (${VAR}, %VAR%, <value>): unparsable YAML,
 #                   or a non-numeric value in a numeric field that makes the ABox inconsistent
 #   bare-pod        the unit has only bare Pods, which the translator does not take as workloads
+#   depends-on      the missing service is named only in depends_on, which the translator does not read
 REVIEW = {"52bea6a6": "residual", "926c02e8": "residual", "a4dd13e6": "residual",
           "1f6724cb": "named-target", "3e85624c": "named-target", "16786c3e": "named-target",
           "fa10b9bf": "service-only", "cb346c10": "service-only",
           "e9a12644": "not-declared", "c782928a": "not-declared",
           "8d398ee7": "placeholder", "539e3494": "placeholder", "51550d1f": "placeholder",
-          "3a3d43b4": "bare-pod"}
+          "3a3d43b4": "bare-pod", "b9b55d21": "depends-on"}
 
 
 def gh(path, raw=False):
@@ -113,10 +116,18 @@ def violations(cfgs, constraint, tmp):
 
 
 def main():
-    cands = json.load(open(ROOT / "results" / "real_fixes_candidates.json"))
+    cands = [c for c in json.load(open(ROOT / "results" / "real_fixes_candidates.json")) if not c.get("excluded")]
     tmp = Path(tempfile.mkdtemp())
     rows = []
+    # repositories deleted after the first run: their files can no longer be downloaded, so the result of
+    # that run is kept (the commits are listed with "deleted" in the candidates)
+    previous = {}
+    if (ROOT / "results" / "real_fixes.json").exists():
+        previous = {r["sha"]: r for r in json.load(open(ROOT / "results" / "real_fixes.json"))["commits"]}
     for c in cands:
+        if c.get("deleted") and c["sha"] in previous:
+            rows.append({**previous[c["sha"]], "kept": c["deleted"]})
+            continue
         cat = c["category"].split("/")[0]
         constraint = TARGET[cat]
         res = dict(repo=c["repo"], sha=c["sha"], category=cat, constraint=constraint, platform=c["platform"],

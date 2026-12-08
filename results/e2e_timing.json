@@ -1,0 +1,93 @@
+{
+ "reps": 3,
+ "rows": [
+  {
+   "descriptors": "TrainTicket, Kubernetes",
+   "elements": 131,
+   "flagged": 23,
+   "mean_s": 1.64,
+   "min_s": 1.61,
+   "max_s": 1.7,
+   "runs": [
+    {
+     "read_translate_s": 0.042,
+     "validate_s": 1.661
+    },
+    {
+     "read_translate_s": 0.041,
+     "validate_s": 1.57
+    },
+    {
+     "read_translate_s": 0.041,
+     "validate_s": 1.577
+    }
+   ]
+  },
+  {
+   "descriptors": "TrainTicket, Compose",
+   "elements": 148,
+   "flagged": 74,
+   "mean_s": 1.9,
+   "min_s": 1.9,
+   "max_s": 1.91,
+   "runs": [
+    {
+     "read_translate_s": 0.007,
+     "validate_s": 1.898
+    },
+    {
+     "read_translate_s": 0.007,
+     "validate_s": 1.893
+    },
+    {
+     "read_translate_s": 0.007,
+     "validate_s": 1.901
+    }
+   ]
+  },
+  {
+   "descriptors": "Social Network, Helm chart",
+   "elements": 54,
+   "flagged": 1,
+   "mean_s": 1.05,
+   "min_s": 1.01,
+   "max_s": 1.12,
+   "runs": [
+    {
+     "read_translate_s": 0.205,
+     "validate_s": 0.91
+    },
+    {
+     "read_translate_s": 0.102,
+     "validate_s": 0.912
+    },
+    {
+     "read_translate_s": 0.1,
+     "validate_s": 0.906
+    }
+   ]
+  },
+  {
+   "descriptors": "Social Network, Compose",
+   "elements": 54,
+   "flagged": 27,
+   "mean_s": 0.9,
+   "min_s": 0.9,
+   "max_s": 0.9,
+   "runs": [
+    {
+     "read_translate_s": 0.008,
+     "validate_s": 0.893
+    },
+    {
+     "read_translate_s": 0.003,
+     "validate_s": 0.896
+    },
+    {
+     "read_translate_s": 0.003,
+     "validate_s": 0.894
+    }
+   ]
+  }
+ ]
+}

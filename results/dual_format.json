@@ -1,0 +1,6996 @@
+{
+ "summary": {
+  "query": "topic:microservices stars:>=100 fork:false archived:false",
+  "repositories": 656,
+  "analyzed": 656,
+  "compose_only": 190,
+  "kubernetes_only": 52,
+  "both": 74,
+  "neither": 340,
+  "kubernetes_by": {
+   "manifest": 57,
+   "helm/kustomize": 69
+  }
+ },
+ "repositories": [
+  {
+   "name": "goldbergyoni/nodebestpractices",
+   "stars": 105805,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nestjs/nest",
+   "stars": 77342,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "integration/docker-compose.yml",
+    "sample/05-sql-typeorm/docker-compose.yml",
+    "sample/06-mongoose/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "DovAmir/awesome-design-patterns",
+   "stars": 50026,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "karanpratapsingh/system-design",
+   "stars": 47278,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Kong/kong",
+   "stars": 44456,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    ".ci/ad-server/docker-compose.yml",
+    ".devcontainer/docker-compose.yml",
+    "scripts/dependency_services/docker-compose-test-services.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/dubbo",
+   "stars": 41563,
+   "branch": "3.3",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "dubbo-test/xds/istio/dual-protocol-policy.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "istio/istio",
+   "stars": 38562,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "manifests/charts/base/Chart.yaml",
+    "manifests/charts/default/Chart.yaml",
+    "manifests/charts/gateway/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "backstage/backstage",
+   "stars": 34996,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.deps.yml",
+    "plugins/auth-backend/examples/docker-compose.oauth2-proxy.yaml"
+   ],
+   "kubernetes": [
+    "contrib/kubernetes/basic_kubernetes_example_with_helm/backstage/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "alibaba/nacos",
+   "stars": 33564,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "zeromicro/go-zero",
+   "stars": 33455,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "core/discov/kubernetes/etcd-statefulset.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "apolloconfig/apollo",
+   "stars": 29817,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "scripts/dev/docker-compose.mysql.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "alibaba/spring-cloud-alibaba",
+   "stars": 29149,
+   "branch": "2025.1.x",
+   "truncated": false,
+   "compose": [
+    "spring-cloud-alibaba-examples/integrated-example/docker-compose/docker-compose-env.yml",
+    "spring-cloud-alibaba-examples/integrated-example/docker-compose/docker-compose-service.yml"
+   ],
+   "kubernetes": [
+    "spring-cloud-alibaba-examples/integrated-example/helm-chart/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "go-kit/kit",
+   "stars": 27393,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose-integration.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dapr/dapr",
+   "stars": 26233,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "charts/dapr/Chart.yaml",
+    "charts/dapr/charts/dapr_config/Chart.yaml",
+    "charts/dapr/charts/dapr_operator/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "go-kratos/kratos",
+   "stars": 26049,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "go-chi/chi",
+   "stars": 23319,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "alibaba/Sentinel",
+   "stars": 23143,
+   "branch": "1.8",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "sentinel-cluster/sentinel-cluster-server-envoy-rls/sample/k8s/envoy-legacy-v2-api.yml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "grpc/grpc-go",
+   "stars": 23136,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "thingsboard/thingsboard",
+   "stars": 22757,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "msa/black-box-tests/src/test/resources/advanced/docker-compose.citus.yml",
+    "msa/black-box-tests/src/test/resources/docker-compose.chirpstack.yml",
+    "msa/black-box-tests/src/test/resources/docker-compose.hybrid-test-extras.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/apisix",
+   "stars": 17405,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    ".devcontainer/docker-compose.yml",
+    "ci/pod/docker-compose.common.yml",
+    "ci/pod/docker-compose.first.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "umijs/qiankun",
+   "stars": 16715,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "shuzheng/zheng",
+   "stars": 16618,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mfornos/awesome-microservices",
+   "stars": 14607,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "GoogleContainerTools/jib",
+   "stars": 14460,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "examples/multi-module/kubernetes.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "sqshq/piggymetrics",
+   "stars": 13962,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.dev.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "single-spa/single-spa",
+   "stars": 13880,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "encoredev/encore",
+   "stars": 12784,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "madd86/awesome-system-design",
+   "stars": 12679,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "grpc/grpc-java",
+   "stars": 12081,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mehdihadeli/awesome-software-architecture",
+   "stars": 11862,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "TykTechnologies/tyk",
+   "stars": 10909,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "ci/smoke-tests/plugin-aliasing/docker-compose.yml",
+    "ci/tests/api-functionality/docker-compose.yml",
+    "ci/tests/error-overrides/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Activiti/Activiti",
+   "stars": 10561,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "falconry/falcon",
+   "stars": 9821,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "karatelabs/karate",
+   "stars": 9024,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apex/up",
+   "stars": 8783,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ThreeMammals/Ocelot",
+   "stars": 8722,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [
+    "manual/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "oatpp/oatpp",
+   "stars": 8666,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "smallnest/rpcx",
+   "stars": 8314,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "cloudwego/kitex",
+   "stars": 8079,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "chaos-mesh/chaos-mesh",
+   "stars": 8011,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "config/crd/kustomization.yaml",
+    "config/default/kustomization.yaml",
+    "config/webhook/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "kubevela/kubevela",
+   "stars": 7934,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "charts/vela-core/Chart.yaml",
+    "config/crd/kustomization.yaml",
+    "pkg/addon/testdata/example-legacy/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "evrone/go-clean-template",
+   "stars": 7733,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose-integration-test.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Haxxnet/Compose-Examples",
+   "stars": 7420,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "0_skeleton/docker-compose.yml",
+    "examples/adguard-home-sync/docker-compose.yml",
+    "examples/adguard-home/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "cloudwego/hertz",
+   "stars": 7414,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dotnetcore/CAP",
+   "stars": 7136,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "samples/Sample.RabbitMQ.MongoDB/docker-compose.yml",
+    "samples/Samples.Redis.SqlServer/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "hyperf/hyperf",
+   "stars": 6918,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Elfocrash/.NET-Backend-Developer-Roadmap",
+   "stars": 6873,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nats-io/nats.go",
+   "stars": 6828,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/camel",
+   "stars": 6437,
+   "branch": "main",
+   "truncated": true,
+   "compose": [],
+   "kubernetes": [
+    "components/camel-oauth/helm/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "micronaut-projects/micronaut-core",
+   "stars": 6436,
+   "branch": "5.3.x",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "moleculerjs/moleculer",
+   "stars": 6382,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/docker-compose.yaml",
+    "examples/docker/docker-compose.yml",
+    "test/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "prakhar1989/docker-curriculum",
+   "stars": 6127,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "goadesign/goa",
+   "stars": 6122,
+   "branch": "v3",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "weaveworks/scope",
+   "stars": 5903,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/docker/docker-compose-probe-v1.yml",
+    "examples/docker/docker-compose-probe-v2.yml"
+   ],
+   "kubernetes": [
+    "examples/cri/deploy.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "easegress-io/easegress",
+   "stars": 5867,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "helm-charts/easegress/Chart.yaml",
+    "helm-charts/ingress-controller/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "kgateway-dev/kgateway",
+   "stars": 5766,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "install/helm/kgateway-crds/Chart.yaml",
+    "install/helm/kgateway/Chart.yaml",
+    "pkg/kgateway/helm/envoy/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "permitio/opal",
+   "stars": 5530,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "app-tests/docker-compose-app-tests.yml",
+    "app-tests/git-leak/docker-compose.yml",
+    "docker/docker-compose-api-policy-source-example.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Mikaelemmmm/go-zero-looklook",
+   "stars": 5231,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose-env.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "DocsHome/microservices",
+   "stars": 5154,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "line/armeria",
+   "stars": 5152,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "athenz/src/test/resources/docker/docker-compose.yml",
+    "examples/xds-playground/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/dubbo-go",
+   "stars": 4990,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "cluster/router/condition/testdata/admin/compose.yaml"
+   ],
+   "kubernetes": [
+    "tools/dubbogo-cli/cmd/testGenCode/template/newApp/chart/app/Chart.yaml",
+    "tools/dubbogo-cli/cmd/testGenCode/template/newApp/chart/nacos_env/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "spring-cloud/spring-cloud-netflix",
+   "stars": 4976,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "spring-cloud/spring-cloud-gateway",
+   "stars": 4925,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "micrometer-metrics/micrometer",
+   "stars": 4910,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "restatedev/restate",
+   "stars": 4792,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "charts/restate-helm/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "zlt2000/microservices-platform",
+   "stars": 4746,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nameko/nameko",
+   "stars": 4739,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "neuland/micro-frontends",
+   "stars": 4687,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "2-composition-universal/docker-compose.yml",
+    "3-data-fetching/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "spec-first/connexion",
+   "stars": 4615,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "goldbergyoni/nodejs-testing-best-practices",
+   "stars": 4415,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "example-application/test/setup/docker-compose.yml",
+    "recipes/db-optimization/docker-compose-mongo.yml",
+    "recipes/db-optimization/docker-compose-mysql.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "camunda/camunda",
+   "stars": 4377,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "db/docker-compose.yml",
+    "monitor/local-env/docker-compose.yml",
+    "optimize/client/docker-compose.yml"
+   ],
+   "kubernetes": [
+    ".ci/preview-environments/charts/c8sm/Chart.yaml",
+    "load-tests/setup/charts/load-test-setup/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "thangchung/go-coffeeshop",
+   "stars": 4360,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose-core.yaml",
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/dubbo-admin",
+   "stars": 4057,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "release/kubernetes/dubbo-samples-shop/dubbo-samples-shop-all.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "kumahq/kuma",
+   "stars": 4024,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "test/dockerfiles/docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "deployments/charts/kuma/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "spacecloud-io/space-cloud",
+   "stars": 3996,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "install-manifests/docker/mongo/docker-compose.yaml",
+    "install-manifests/docker/mysql/docker-compose.yaml",
+    "install-manifests/docker/postgres/docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "install-manifests/helm/mongo/Chart.yaml",
+    "install-manifests/helm/mysql/Chart.yaml",
+    "install-manifests/helm/postgres/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "senecajs/seneca",
+   "stars": 3956,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "kennethreitz/responder",
+   "stars": 3618,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "evolutionary-architecture/evolutionary-architecture-by-example",
+   "stars": 3588,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "LinShunKang/MyPerf4J",
+   "stars": 3567,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "spring-cloud/spring-cloud-kubernetes",
+   "stars": 3535,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "superstreamlabs/memphis",
+   "stars": 3443,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "TarsCloud/TarsGo",
+   "stars": 3374,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/OpentelemetryServer/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Tencent/spring-cloud-tencent",
+   "stars": 3297,
+   "branch": "2025.1",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "openfaas/faasd",
+   "stars": 3282,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml",
+    "pkg/testdata/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "rafaelfgx/Architecture",
+   "stars": 3274,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "microsurging/surging",
+   "stars": 3261,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "src/docker-compose.ci.build.yml",
+    "src/docker-compose.override.yml",
+    "src/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "oam-dev/spec",
+   "stars": 3183,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ml-tooling/opyrator",
+   "stars": 3132,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "eolinker/goku_lite",
+   "stars": 3117,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mjebrahimi/Awesome-Microservices-DotNet",
+   "stars": 3094,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "microsoft/service-fabric",
+   "stars": 3070,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ExpressGateway/express-gateway",
+   "stars": 3025,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "userver-framework/userver",
+   "stars": 3016,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "event-catalog/eventcatalog",
+   "stars": 2997,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "alibaba/sentinel-golang",
+   "stars": 2964,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "jsynowiec/node-typescript-boilerplate",
+   "stars": 2962,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "juicycleff/ultimate-backend",
+   "stars": 2909,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.dev.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "motiv-labs/janus",
+   "stars": 2835,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "assets/docker-compose.yml",
+    "examples/front-proxy-auth/docker-compose.yml",
+    "examples/front-proxy-cassandra/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "janus/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "golevelup/nestjs",
+   "stars": 2754,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "krakend/krakend-ce",
+   "stars": 2712,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "rebus-org/Rebus",
+   "stars": 2676,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "lagom/lagom",
+   "stars": 2628,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "study8677/awesome-architecture",
+   "stars": 2595,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "rootsongjc/awesome-cloud-native",
+   "stars": 2557,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "lovoo/goka",
+   "stars": 2552,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "vietnam-devs/coolstore-microservices",
+   "stars": 2533,
+   "branch": "feature/upgrade-net6",
+   "truncated": false,
+   "compose": [
+    "docker-compose.override.yml",
+    "docker-compose.yml",
+    "src/go/.devcontainer/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "deploys/charts/coolstore-istio/Chart.yaml",
+    "deploys/charts/coolstore/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "BrighterCommand/Brighter",
+   "stars": 2497,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose-aws.yaml",
+    "docker-compose-dynamodb.yaml",
+    "docker-compose-gcp.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "TIBCOSoftware/flogo",
+   "stars": 2484,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "phongnguyend/Practical.CleanArchitecture",
+   "stars": 2463,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "src/IdentityServers/Duende/docker-compose.yml",
+    "src/IdentityServers/OpenIddict/docker-compose.yml",
+    "src/Microservices/docker-compose.volumes.yml"
+   ],
+   "kubernetes": [
+    "src/Microservices/.helm/microservices/Chart.yaml",
+    "src/Microservices/.helm/microservices/charts/auditlog/Chart.yaml",
+    "src/Microservices/.helm/microservices/charts/configuration/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "Kong/kubernetes-ingress-controller",
+   "stars": 2414,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "config/base/kustomization.yaml",
+    "config/certmanager/kustomization.yaml",
+    "config/components/konnect/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "dashersw/cote",
+   "stars": 2388,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "1backend/1backend",
+   "stars": 2356,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml",
+    "docs-source/docs/running-the-server/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "danielfsousa/express-rest-boilerplate",
+   "stars": 2353,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.dev.yml",
+    "docker-compose.prod.yml",
+    "docker-compose.test.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "anthdm/hollywood",
+   "stars": 2351,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "twitter/finatra",
+   "stars": 2269,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "pydio/cells",
+   "stars": 2259,
+   "branch": "v5-dev",
+   "truncated": false,
+   "compose": [
+    "tools/docker/compose/basic/docker-compose.yml",
+    "tools/docker/compose/behind-traefik/docker-compose.yml",
+    "tools/docker/compose/dynamic/cmd/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "tools/kubernetes/cells/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "spring-petclinic/spring-petclinic-microservices",
+   "stars": 2251,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.buildpacks.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "charts/petclinic/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "suyuan32/simple-admin-core",
+   "stars": 2071,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "deploy/docker-compose/all_in_one/mysql/docker-compose-cn.yaml",
+    "deploy/docker-compose/all_in_one/mysql/docker-compose.yaml",
+    "deploy/docker-compose/all_in_one/postgresql/docker-compose-cn.yaml"
+   ],
+   "kubernetes": [
+    "deploy/k8s/backend-ui.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "confluentinc/examples",
+   "stars": 2067,
+   "branch": "8.2.0-post",
+   "truncated": false,
+   "compose": [
+    "ccloud-observability/docker-compose.yml",
+    "ccloud/docs/config/backed-to-destination/docker-compose.yml",
+    "ccloud/docs/config/backed-to-origin/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "spring-cloud/spring-cloud-config",
+   "stars": 2051,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nitrictech/nitric",
+   "stars": 2017,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "liyupi/yu-ai-code-mother",
+   "stars": 2008,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nashtech-garage/yas",
+   "stars": 1991,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.o11y.yml",
+    "docker-compose.search.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "k8s/charts/backend/Chart.yaml",
+    "k8s/charts/backoffice-bff/Chart.yaml",
+    "k8s/charts/backoffice-ui/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "javahongxi/whatsmars",
+   "stars": 1966,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "valeriansaliou/vigil",
+   "stars": 1951,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "smapiot/piral",
+   "stars": 1941,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "asc-lab/dotnetcore-microservices-poc",
+   "stars": 1939,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "wso2/reference-architecture",
+   "stars": 1923,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nocalhost/nocalhost",
+   "stars": 1890,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "deployments/chart/Chart.yaml",
+    "deployments/chart/charts/mariadb/Chart.yaml",
+    "deployments/chart/charts/mariadb/charts/common/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "in28minutes/spring-microservices",
+   "stars": 1865,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "expressots/expressots",
+   "stars": 1844,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "examples/12-docker-compose/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "kubevious/kubevious",
+   "stars": 1792,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Netflix/genie",
+   "stars": 1769,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "genie-demo/src/main/docker/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "vdaas/vald",
+   "stars": 1735,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "charts/operator/benchmark/Chart.yaml",
+    "charts/operator/helm/Chart.yaml",
+    "charts/operator/vald/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "vanus-labs/vanus",
+   "stars": 1697,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "deploy/docker-compose/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "deploy/aws-eks/kustomization.yaml",
+    "deploy/basic/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "murraco/spring-boot-jwt",
+   "stars": 1689,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "storj/drpc",
+   "stars": 1635,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "spring-projects/spring-integration",
+   "stars": 1627,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nacos-group/r-nacos",
+   "stars": 1619,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker/docker-compose/r-nacos-cluster/docker-compose.yaml",
+    "docker/docker-compose/r-nacos-simple/docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "deploy/k8s/helm/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "nats-io/nats.rs",
+   "stars": 1575,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "banzaicloud/pipeline",
+   "stars": 1498,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml",
+    "internal/integratedservices/testconfig/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "charts/pipeline-logs/Chart.yaml",
+    "charts/pipeline/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "AlphaYu/adnc",
+   "stars": 1476,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [
+    "deploy/staging/adnc-consul/docker-compose.yml",
+    "deploy/staging/adnc-loki/docker-compose.yml",
+    "deploy/staging/adnc-mysql/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "SeldonIO/seldon-server",
+   "stars": 1475,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "honzaap/Systemizer",
+   "stars": 1470,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "kontena/kontena",
+   "stars": 1452,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "agent/docker-compose.yml",
+    "cli/spec/fixtures/docker-compose-invalid.yml",
+    "cli/spec/fixtures/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "NirmalSilwal/system-design-resources",
+   "stars": 1444,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "aregm/nff-go",
+   "stars": 1413,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "meysamhadeli/booking-microservices",
+   "stars": 1412,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "deployments/docker-compose/docker-compose.infrastructure.yaml",
+    "deployments/docker-compose/docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "deployments/kubernetes/booking-microservices.yml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "piomin/sample-spring-microservices-new",
+   "stars": 1397,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "thangchung/clean-architecture-dotnet",
+   "stars": 1362,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "MarioCarrion/todo-api-microservice-example",
+   "stars": 1343,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "compose.common.yml",
+    "compose.kafka.yml",
+    "compose.rabbitmq.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "meganokeefe/learn-istio",
+   "stars": 1335,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "kubeshop/tracetest",
+   "stars": 1329,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "agent/example/docker-compose.yaml",
+    "docker-compose.nats.yaml",
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "examples/get-started-cloud-based-managed-tracetest/kubernetes/manifests/app.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "meysamhadeli/awesome-dotnet-tips",
+   "stars": 1312,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "durable-workflow/workflow",
+   "stars": 1306,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    ".devcontainer/docker-compose.yml",
+    "examples/embedded-http/compose.fpm.yaml",
+    "examples/embedded-http/compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Sairyss/system-design-patterns",
+   "stars": 1291,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "rajasegar/awesome-micro-frontends",
+   "stars": 1285,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "stackvana/hook.io",
+   "stars": 1265,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "temporalio/sdk-python",
+   "stars": 1264,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "hamvocke/spring-testing",
+   "stars": 1242,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "grft-dev/graftcode",
+   "stars": 1218,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "microsoft/aspire-samples",
+   "stars": 1208,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "redhat-scholars/istio-tutorial",
+   "stars": 1201,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "customer/kubernetes/Deployment.yml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "EdwinVW/pitstop",
+   "stars": 1168,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "src/docker-compose.local.yml",
+    "src/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "src/k8s/auditlogservice.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "nicholasjackson/building-microservices-youtube",
+   "stars": 1163,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "banq/jdonframework",
+   "stars": 1161,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/apisix-ingress-controller",
+   "stars": 1151,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "test/e2e/testdata/ldap/docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "config/certmanager/kustomization.yaml",
+    "config/crd/kustomization.yaml",
+    "config/default/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "nactio/nact",
+   "stars": 1145,
+   "branch": "next",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "klothoplatform/klotho",
+   "stars": 1143,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mehdihadeli/go-food-delivery-microservices",
+   "stars": 1137,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    ".devcontainer/docker-compose.yaml",
+    "deployments/docker-compose/docker-compose.infrastructure-collector.yaml",
+    "deployments/docker-compose/docker-compose.infrastructure.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "desenvolvedor-io/dev-store",
+   "stars": 1132,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker/docker-compose-local.yml",
+    "docker/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "raycad/go-microservices",
+   "stars": 1123,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dapr/quickstarts",
+   "stars": 1119,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "bindings/db/docker-compose.yml",
+    "tutorials/bindings/docker-compose-single-kafka.yml"
+   ],
+   "kubernetes": [
+    "tutorials/bindings/deploy/node.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "SteeltoeOSS/Steeltoe",
+   "stars": 1096,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "kraken-php/framework",
+   "stars": 1095,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "graphiti-api/graphiti",
+   "stars": 1072,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "spring-cloud/spring-cloud-stream",
+   "stars": 1071,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "binders/rabbit-binder/ci-docker-compose/docker-compose-RABBITMQ.yml",
+    "tools/rabbitmq/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apple/servicetalk",
+   "stars": 1056,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "wso2/product-apim",
+   "stars": 1050,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "all-in-one-apim/modules/integration-v2/tests-common/testcontainers/src/main/resources/platform-gateway/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mehdihadeli/food-delivery-microservices",
+   "stars": 1018,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    ".devcontainer/docker-compose.yaml",
+    "deployments/docker-compose/docker-compose.infrastructure.yaml",
+    "deployments/docker-compose/docker-compose.override.yaml"
+   ],
+   "kubernetes": [
+    "deployments/k8s/kustomize/food-delivery/base/kustomization.yaml",
+    "deployments/k8s/kustomize/food-delivery/catalogs/base/kustomization.yaml",
+    "deployments/k8s/kustomize/food-delivery/catalogs/overlays/dev/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "open-lambda/open-lambda",
+   "stars": 1017,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dapr/docs",
+   "stars": 1015,
+   "branch": "v1.19",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "next-hat/nanocl",
+   "stars": 1006,
+   "branch": "nightly",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml",
+    "tests/compose-cluster.yml",
+    "tests/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "activej/activej",
+   "stars": 998,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "extra/launchers/fs-gui/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Denrox/nestjs-microservices-example",
+   "stars": 995,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.test.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "vmagamedov/grpclib",
+   "stars": 986,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dromara/dante-cloud",
+   "stars": 972,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "vardius/go-api-boilerplate",
+   "stars": 967,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "compose.mongodb.yaml",
+    "compose.mysql.yaml",
+    "compose.observability.yaml"
+   ],
+   "kubernetes": [
+    "deploy/helm/go-api-boilerplate/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "temporalio/sdk-typescript",
+   "stars": 956,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nghialv/promviz",
+   "stars": 955,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "helm/promviz-front/Chart.yaml",
+    "helm/promviz/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "spring-cloud/spring-cloud-release",
+   "stars": 954,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "zalando/problem",
+   "stars": 951,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AOL-archive/micro-server",
+   "stars": 932,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "slanatech/swagger-stats",
+   "stars": 931,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "scripts/elasticsearch/elastic5/docker-compose.yml",
+    "scripts/elasticsearch/elastic6/docker-compose.yml",
+    "scripts/elasticsearch/elastic7/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "payara/Payara",
+   "stars": 922,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "eacdy/spring-cloud-book",
+   "stars": 908,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "rinormaloku/k8s-mastery",
+   "stars": 907,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "resource-manifests/sa-frontend-deployment-green.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "CppMicroServices/CppMicroServices",
+   "stars": 894,
+   "branch": "development",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/apisix-docker",
+   "stars": 874,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "compose/docker-compose-master.yaml",
+    "compose/docker-compose-release.yaml",
+    "example/docker-compose-arm64.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "open-source-labs/Chronos",
+   "stars": 851,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/AWS/AWS-EC2/docker-compose-dev-hot.yml",
+    "examples/AWS/AWS-EC2/docker-compose-test.yml",
+    "examples/AWS/AWS-ECS/docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "examples/kubernetes/launch/backend.yml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "devmentors/Pacco",
+   "stars": 841,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "phodal/mooa",
+   "stars": 839,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "go-kratos/beer-shop",
+   "stars": 827,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "deploy/docker-compose/docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "deploy/kubernetes/cart-db-deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "go-kratos/gateway",
+   "stars": 826,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml",
+    "examples/benchmark/compose/apisix/docker-compose-alpine.yml",
+    "examples/benchmark/compose/apisix/docker-compose-arm64.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "spring-cloud/spring-cloud-consul",
+   "stars": 821,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "eicrud/eicrud",
+   "stars": 807,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "monzo/typhon",
+   "stars": 788,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "opensergo/opensergo-specification",
+   "stars": 788,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "in28minutes/spring-microservices-v3",
+   "stars": 788,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "04.docker/backup/docker-compose-01-ces.yaml",
+    "04.docker/backup/docker-compose-02-naming-server.yaml",
+    "04.docker/backup/docker-compose-03-currency-conversion.yaml"
+   ],
+   "kubernetes": [
+    "05.kubernetes/currency-conversion-service/backup/deployment-01-working.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "sczyh30/vertx-blueprint-microservice",
+   "stars": 784,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nullstack/nullstack",
+   "stars": 780,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "chayxana/Restaurant-App",
+   "stars": 779,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [
+    "src/backend/archive/docker-compose.elk.yml",
+    "src/backend/docker/docker-compose.grafana.yaml",
+    "src/backend/docker/docker-compose.kafka.cluster.yml"
+   ],
+   "kubernetes": [
+    "manifests/infrastructure/crds/cert-manager/kustomization.yaml",
+    "manifests/infrastructure/crds/gateway/kustomization.yaml",
+    "manifests/infrastructure/crds/istio-operator/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "apache/dubbo-js",
+   "stars": 777,
+   "branch": "dubbo3",
+   "truncated": false,
+   "compose": [
+    "example/dubbo-observable-example/docker/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "namecheap/ilc",
+   "stars": 777,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "masastack/MASA.Framework",
+   "stars": 768,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "shortlink-org/shortlink",
+   "stars": 766,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml",
+    "ops/ansible/playbooks/roles/geerlingguy.docker/tasks/docker-compose.yml",
+    "poc/xa/dtm-example/docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "boundaries/bff/ops/bff/Chart.yaml",
+    "boundaries/common/ops/common/Chart.yaml",
+    "boundaries/link/ops/link/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "apache/streampipes",
+   "stars": 765,
+   "branch": "dev",
+   "truncated": false,
+   "compose": [
+    ".devcontainer/docker-compose.yml",
+    "docker-compose.yml",
+    "installer/cli/deploy/standalone/app-container/docker-compose.dev.yml"
+   ],
+   "kubernetes": [
+    "installer/k8s/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "spring-cloud/spring-cloud-commons",
+   "stars": 751,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "in28minutes/learn",
+   "stars": 747,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "VincentJouanne/nest-clean-architecture",
+   "stars": 744,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "resgateio/resgate",
+   "stars": 739,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "suadev/turkish-microservice-architecture-book",
+   "stars": 734,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "fluxninja/aperture",
+   "stars": 731,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "manifests/charts/aperture-agent/Chart.yaml",
+    "manifests/charts/aperture-controller/Chart.yaml",
+    "manifests/charts/istioconfig/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "databufflabs/databuff",
+   "stars": 729,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "deploy/docker/demo/docker-compose.yml",
+    "deploy/docker/docker-compose.legacy.yml",
+    "deploy/docker/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "deploy/k8s/demo/demo-seeder.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "sivaprasadreddy/spring-boot-microservices-series",
+   "stars": 722,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "eventuate-tram/eventuate-tram-examples-customers-and-orders",
+   "stars": 721,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "deployment/kubernetes/application-services/customer-service.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "inadarei/nodebootstrap",
+   "stars": 719,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mxstbr/micro-github",
+   "stars": 718,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "hamed-shirbandi/TaskoMask",
+   "stars": 718,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "src/7-Docker/docker-compose.override.yml",
+    "src/7-Docker/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "caplogic/Mappedbus",
+   "stars": 709,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "rasadov/EcommerceAPI",
+   "stars": 699,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "madslundt/NetCoreMicroservicesSample",
+   "stars": 697,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "Compose/docker-compose.ocelot.yml",
+    "Compose/docker-compose.services.yml",
+    "Compose/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "unlight/solution-architecture",
+   "stars": 697,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "abixen/abixen-platform",
+   "stars": 685,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker/docker-compose.yml",
+    "docker/monitoring/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mmorejon/microservices-docker-go-mongodb",
+   "stars": 682,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "compose.yaml"
+   ],
+   "kubernetes": [
+    "charts/cinema/Chart.yaml",
+    "charts/cinema/charts/bookings/Chart.yaml",
+    "charts/cinema/charts/movies/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "thalo-rs/thalo",
+   "stars": 678,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "otterize/network-mapper",
+   "stars": 674,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "weyoss/redis-smq",
+   "stars": 672,
+   "branch": "next",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "unitedrhino/things",
+   "stars": 671,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "deploy/docker/monitor/docker-compose.yml",
+    "deploy/docker/protocol/docker-compose.yml",
+    "deploy/docker/run-all/docker-compose-min.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "koursaros-ai/nboost",
+   "stars": 671,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "charts/nboost/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "ackintosh/ganesha",
+   "stars": 669,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "shijuvar/go-distributed-sys",
+   "stars": 664,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "keets2012/Auth-service",
+   "stars": 655,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "cristianoliveira/ergo",
+   "stars": 651,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "go-chi/jwtauth",
+   "stars": 648,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "oktadev/java-microservices-examples",
+   "stars": 647,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "jhipster-k8s/docker-compose/docker-compose.yml",
+    "jhipster/docker-compose/docker-compose.yml",
+    "reactive-jhipster/docker-compose/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "jhipster-k8s/k8s/kustomization.yml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "caoym/phpboot",
+   "stars": 647,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "pnxtech/hydra",
+   "stars": 647,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "shijuvar/gokit",
+   "stars": 646,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/docker/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "scalar-labs/scalardb",
+   "stars": 644,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "weiguangli-io/rydr",
+   "stars": 638,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "andrearaponi/dito",
+   "stars": 637,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "deployments/docker/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "deployments/kubernetes/basic-deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "istio-ecosystem/admiral",
+   "stars": 637,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "install/admiral/base/kustomization.yaml",
+    "install/admiral/overlays/demosinglecluster/kustomization.yaml",
+    "install/admiralremote/base/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "scalecube/scalecube-services",
+   "stars": 636,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dotnet-websharper/core",
+   "stars": 636,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mohamed-taman/Springy-Store-Microservices",
+   "stars": 636,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose-kafka.yml",
+    "docker-compose-partitions.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "arun-gupta/microservices",
+   "stars": 634,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "bolshakov/stoplight",
+   "stars": 631,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dfinity/examples",
+   "stars": 612,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "liyupi/yu-rpc",
+   "stars": 606,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Accenture/reactive-interaction-gateway",
+   "stars": 603,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/kinesis-localstack/docker-compose.yml",
+    "integration_tests/kafka_tests/docker-compose.yml",
+    "monitoring/metrics/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "deployment/reactive-interaction-gateway-helm-v2/Chart.yaml",
+    "deployment/reactive-interaction-gateway/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "hyperledger-firefly/firefly",
+   "stars": 603,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "annabergite/abg-cloud",
+   "stars": 600,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "JavatoDev-com/internet-banking-concept-microservices",
+   "stars": 590,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose/docker-compose-support-apps.yml",
+    "docker-compose/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "yoyofx/yoyogo",
+   "stars": 582,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "examples/simpleweb/scripts/k8s-deploy.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "megaease/easeagent",
+   "stars": 581,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/dubbo-go-pixiu",
+   "stars": 578,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "controllers/config/crd/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "temporalio/sdk-dotnet",
+   "stars": 577,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ThomasVitale/cloud-native-spring-in-action",
+   "stars": 576,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "Chapter06/06-end/polar-deployment/docker/docker-compose.yml",
+    "Chapter07/07-begin/polar-deployment/docker/docker-compose.yml",
+    "Chapter07/07-end/polar-deployment/docker/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "Chapter14/14-end/catalog-service/k8s/kustomization.yml",
+    "Chapter14/14-end/config-service/k8s/kustomization.yml",
+    "Chapter14/14-end/dispatcher-service/k8s/kustomization.yml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "spring-cloud/spring-cloud-zookeeper",
+   "stars": 574,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "meysamhadeli/shop-golang-microservices",
+   "stars": 574,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "saalikmubeen/microservices-architectured-app",
+   "stars": 569,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "infra/k8s/auth-deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "TarsCloud/TarsCpp",
+   "stars": 568,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "stevejgordon/CorrelationId",
+   "stars": 568,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "brikis98/infrastructure-as-code-talk",
+   "stars": 568,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "jolie/jolie",
+   "stars": 557,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "fullstackhero/dotnet-microservices-boilerplate",
+   "stars": 556,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "fluentpos/docker-compose.infrastructure.yml",
+    "fluentpos/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "codergogoi/nodejs_microservice",
+   "stars": 551,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "OmarElgabry/microservices-spring-boot",
+   "stars": 550,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "amrkhaledccd/my-moments",
+   "stars": 548,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "quick-perf/quickperf",
+   "stars": 542,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "piomin/sample-spring-microservices-kubernetes",
+   "stars": 538,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "admin-service/k8s/deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "MitocGroup/deep-framework",
+   "stars": 532,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "caelum/apostila-microservices-com-spring-cloud",
+   "stars": 528,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ThembisileNGQ/Akkatecture",
+   "stars": 524,
+   "branch": "dev",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "megaease/easemesh",
+   "stars": 517,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "operator/config/certmanager/kustomization.yaml",
+    "operator/config/crd/kustomization.yaml",
+    "operator/config/default/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "hql7/wl-micro-frontends",
+   "stars": 516,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ZoneTree/ZoneTree",
+   "stars": 513,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "benchmarks/profile-store/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "madmous/madClones",
+   "stars": 506,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [
+    "server/deployments/docker-compose/docker-compose.yml",
+    "server/trello-microservice/docker-compose.yml",
+    "server/users-microservice/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "server/deployments/kubernetes/.archives/complete-deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "mehdihadeli/awesome-go-education",
+   "stars": 503,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "asc-lab/micronaut-microservices-poc",
+   "stars": 497,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "learning-zone/spring-boot-basics",
+   "stars": 497,
+   "branch": "spring",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dvsusan/susanSayJava",
+   "stars": 490,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "evangelosvlachos96-dotcom/booking-microservices",
+   "stars": 488,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "deployments/docker-compose/docker-compose.infrastructure.yaml",
+    "deployments/docker-compose/docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "deployments/kubernetes/booking-microservices.yml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "citrusframework/citrus",
+   "stars": 487,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "connectors/citrus-testcontainers/src/test/resources/org/citrusframework/testcontainers/integration/compose/compose.yaml",
+    "connectors/citrus-testcontainers/src/test/resources/org/citrusframework/testcontainers/yaml/compose.citrus.it.yaml"
+   ],
+   "kubernetes": [
+    "connectors/citrus-kubernetes/src/test/resources/org/citrusframework/kubernetes/integration/pod.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "apache/camel-examples",
+   "stars": 487,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "ai-tools-spiffe-opa/compose.yaml",
+    "resume-api/resume-api-aws2-kinesis/compose.yaml",
+    "resume-api/resume-api-cassandraql/compose.yaml"
+   ],
+   "kubernetes": [
+    "cassandra-kubernetes/src/main/resources/jkube/cassandra-service.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "jskits/fronts",
+   "stars": 486,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Avanade/Liquid-Application-Framework",
+   "stars": 482,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mehmetozkaya/Design-Microservices-Architecture-with-Patterns-Principles",
+   "stars": 481,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "stackvana/microcule",
+   "stars": 480,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "oracle/coherence",
+   "stars": 473,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "TencentFemas/femas",
+   "stars": 473,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "femas-helm/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "PoweredLocal/vrata",
+   "stars": 473,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mishudark/eventhus",
+   "stars": 471,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/bank/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "BackendStack21/restana",
+   "stars": 469,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "RisingStack/trace-nodejs",
+   "stars": 467,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "minos-framework/minos-python",
+   "stars": 467,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "packages/core/minos-microservice-aggregate/tests/docker-compose.yml",
+    "packages/core/minos-microservice-common/tests/docker-compose.yml",
+    "packages/core/minos-microservice-networks/tests/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apssouza22/java-microservice",
+   "stars": 463,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "microsoft/azure-spring-apps-training",
+   "stars": 458,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "spring-cloud/spring-cloud-bus",
+   "stars": 448,
+   "branch": "5.0.x",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "temporalio/sdk-java",
+   "stars": 448,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker/github/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "boostercloud/booster",
+   "stars": 447,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "yarpc/yarpc-go",
+   "stars": 446,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "spring-cloud/spring-cloud-task",
+   "stars": 445,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "charlessolar/Aggregates.NET",
+   "stars": 445,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dapr/samples",
+   "stars": 444,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "hello-docker-compose/docker-compose.yml",
+    "pubsub-raw-payload/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "twitter-sentiment-processor/demos/demo3/demochart/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "naltatis/micro-frontends-in-action-code",
+   "stars": 439,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "sdslabs/gasper",
+   "stars": 439,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "yangchuansheng/prometheus-handbook",
+   "stars": 437,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "backstage/community-plugins",
+   "stars": 433,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "workspaces/announcements/docker-compose.yml",
+    "workspaces/jenkins/compose.yaml",
+    "workspaces/rbac/plugins/rbac-backend/docker-compose.keycloak.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "SaiUpadhyayula/spring-boot-3-microservices-course",
+   "stars": 427,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "k8s/manifests/applications/api-gateway.yml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "minghsu0107/go-random-chat",
+   "stars": 426,
+   "branch": "kafka",
+   "truncated": false,
+   "compose": [
+    "deployments/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nicholasjackson/fake-service",
+   "stars": 424,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "examples/docker-compose-consul-grpc/docker-compose.yml",
+    "examples/docker-compose-consul/docker-compose.yml",
+    "examples/docker-compose-datadog/docker-compose-consul.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "CloudI/CloudI",
+   "stars": 424,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "namastack/namastack-outbox",
+   "stars": 424,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "namastack-outbox-examples/namastack-outbox-example-java-orders/compose.yaml",
+    "namastack-outbox-examples/namastack-outbox-example-kafka-java/docker-compose.yml",
+    "namastack-outbox-examples/namastack-outbox-example-kafka/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AntonioFalcaoJr/EventualShop",
+   "stars": 422,
+   "branch": "release",
+   "truncated": false,
+   "compose": [
+    "docker-compose.Development.Infrastructure.yaml",
+    "docker-compose.Staging.Infrastructure.yaml",
+    "docker-compose.Staging.Services.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "retroryan/istio-workshop",
+   "stars": 419,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "envoy-front-proxy/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "kubernetes-v2/guestbook-ui-deployment-v2.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "TarsCloud/TarsJava",
+   "stars": 417,
+   "branch": "v1.7.x",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "hardyscc/nestjs-cqrs-starter",
+   "stars": 416,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "specmatic/specmatic",
+   "stars": 405,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "conformance-tests/src/test/resources/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "jeddict/jeddict-modeler",
+   "stars": 403,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "littlehorse-enterprises/littlehorse",
+   "stars": 402,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/docker-compose/docker-compose.yml",
+    "examples/docker-compose/three-servers/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Clever/microplane",
+   "stars": 399,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "opentracing-contrib/java-spring-cloud",
+   "stars": 399,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "gudaoxuri/dew",
+   "stars": 398,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "devops/it/src/it/helloworld-backend/expected/Deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "hb-chen/micro-starter",
+   "stars": 397,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "manifests/charts/micro/Chart.yaml",
+    "manifests/charts/service/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "quarkusio/quarkus-super-heroes",
+   "stars": 396,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "deploy/helm/knative/Chart.yaml",
+    "deploy/helm/kubernetes/Chart.yaml",
+    "deploy/helm/minikube/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "convertigo/convertigo",
+   "stars": 396,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [
+    "engine/test/admin-instance/compose.yaml",
+    "engine/test/redis-sentinel/compose.yaml",
+    "engine/test/request-session/compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "devicehive/devicehive-java-server",
+   "stars": 394,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "lamoda/gonkey",
+   "stars": 392,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/with-db-example/docker-compose.yaml",
+    "integration/compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "hoangtien2k3/ecommerce-microservices",
+   "stars": 392,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "k8s/backend/auth-service.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "Allenxuxu/microservices",
+   "stars": 390,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nogibjj/rust-mlops-template",
+   "stars": 390,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    ".devcontainer/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "phodal/aofe.code",
+   "stars": 386,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "chapter10/nginx-microfrontends/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "BackendWorks/nestjs-microservices",
+   "stars": 384,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "pawelkaczor/ddd-leaven-akka-v2",
+   "stars": 379,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "devdcores/BookStoreApp-Distributed-Application",
+   "stars": 378,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "eigr/spawn",
+   "stars": 377,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "devops/docker/docker-compose.yaml",
+    "devops/observability/otel/compose.yaml"
+   ],
+   "kubernetes": [
+    "k8s/componentes/spire-spiffe/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "spring-cloud-samples/spring-cloud-gateway-sample",
+   "stars": 377,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "merken/Prise",
+   "stars": 376,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nuaazs/VAF_2",
+   "stars": 376,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "DevrexLabs/memstate",
+   "stars": 374,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "tinrab/spidey",
+   "stars": 369,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "orbitalapi/orbital",
+   "stars": 364,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [
+    "auth-server/docker-compose.yml",
+    "docker-compose.yml",
+    "monitoring/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "infra/helm/vyne-helm/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "apache/camel-spring-boot-examples",
+   "stars": 362,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "fhir-auth-tx/containers/docker-compose.yml",
+    "kafka-oauth/containers/keycloak/compose.yml",
+    "observability-services/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ing-bank/baker",
+   "stars": 361,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/baker-example/src/main/resources/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "pawelkaczor/akka-ddd",
+   "stars": 359,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "koupleless/koupleless",
+   "stars": 358,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Azure-Samples/container-apps-store-api-microservice",
+   "stars": 357,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "powerman/go-monolith-example",
+   "stars": 356,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Chinchilla-Software-Com/CQRS",
+   "stars": 354,
+   "branch": "trunk",
+   "truncated": true,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ujjavaldesai07/spring-boot-react-ecommerce-app",
+   "stars": 352,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/syncope",
+   "stars": 349,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker/src/main/resources/docker-compose/docker-compose-all.yml",
+    "docker/src/main/resources/docker-compose/docker-compose-ha.yml",
+    "docker/src/main/resources/docker-compose/docker-compose-mariadb.yml"
+   ],
+   "kubernetes": [
+    "docker/src/main/resources/kubernetes/postgres/Chart.yaml",
+    "docker/src/main/resources/kubernetes/syncope/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "gruelbox/transaction-outbox",
+   "stars": 348,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "innoq/SCS",
+   "stars": 348,
+   "branch": "gh-pages",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Nachimak28/awesome-list-of-awesomes",
+   "stars": 347,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "codingforentrepreneurs/Try-Django-3.2",
+   "stars": 345,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "zalando/riptide",
+   "stars": 341,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "RuedigerMoeller/kontraktor",
+   "stars": 340,
+   "branch": "java14",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "jingsewu/open-wes",
+   "stars": 337,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.prod.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "christopherread/Obvs",
+   "stars": 337,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "Examples/docker-compose.yml",
+    "Obvs.AmazonSqs.Tests/LocalStack/docker-compose.yml",
+    "Obvs.AzureSB.Tests/Emulator/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "NHadi/Pos",
+   "stars": 333,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "src/docker-compose.override.yml",
+    "src/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Nasruddin/spring-boot-based-microservices",
+   "stars": 333,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker/docker-compose-base.yml",
+    "docker/docker-compose-infra.yml",
+    "docker/docker-compose-observability.yml"
+   ],
+   "kubernetes": [
+    "kubernetes/infrastructure/fluent-bit/fluent-bit.yml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "jquatier/eureka-js-client",
+   "stars": 331,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AdamBien/docklands",
+   "stars": 330,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "kibana-elasticsearch/docker-compose.yml",
+    "payara-firehose/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "lucidarch/lucid",
+   "stars": 329,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "sderosiaux/every-single-day-i-tldr",
+   "stars": 329,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "MAIF/otoroshi",
+   "stars": 327,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "demos/relay/docker-compose.yml",
+    "demos/tunnel/docker-compose.yml",
+    "otoroshi/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "kubernetes/helm/otoroshi/Chart.yaml",
+    "kubernetes/kustomize/base/kustomization.yaml",
+    "kubernetes/kustomize/components/cluster-deployments/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "stormcat24/protodep",
+   "stars": 323,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "geoserver/geoserver-cloud",
+   "stars": 323,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "compose/compose.yml",
+    "docs/src/deploy/docker-compose/dev/datadir/compose.yml",
+    "docs/src/deploy/docker-compose/dev/pgconfig/compose.yml"
+   ],
+   "kubernetes": [
+    "docs/src/deploy/kubernetes/helm/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "aws-samples/designing-cloud-native-microservices-on-aws",
+   "stars": 323,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nanoapi-io/napi",
+   "stars": 322,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "hongliuliao/ehttp",
+   "stars": 322,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "humank/ddd-practitioners-ref",
+   "stars": 322,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AlariCode/nestjs-rmq",
+   "stars": 319,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "e2e/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "microconfig/microconfig",
+   "stars": 319,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "charlessolar/eShopOnContainersDDD",
+   "stars": 318,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.override.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "wso2/product-microgateway",
+   "stars": 318,
+   "branch": "cc-main",
+   "truncated": false,
+   "compose": [
+    "resources/docker-compose/apim/docker-compose.yaml",
+    "resources/docker-compose/docker-compose.yaml",
+    "samples/interceptors/ballerina/docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "resources/k8s-artifacts/apim/apim-deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "idugalic/digital-restaurant",
+   "stars": 318,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "drestaurant-apps/drestaurant-microservices/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "venkataravuri/e-commerce-microservices-sample",
+   "stars": 317,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "infra/k8s/apps/base/cart/kustomization.yaml",
+    "infra/k8s/apps/base/kustomization.yaml",
+    "infra/k8s/apps/base/products/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "anton-liauchuk/java-interview",
+   "stars": 317,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "agelenler/food-ordering-system",
+   "stars": 317,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "linnykoleh/awesome-system-design",
+   "stars": 310,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nilportugues/laravel5-jsonapi",
+   "stars": 309,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "TPIsoftwareOSPO/digiRunner-Open-Source",
+   "stars": 308,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "deploys/docker-compose/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "deploys/helm/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "ThreeDotsLabs/monolith-microservice-shop",
+   "stars": 307,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ebosas/microservices",
+   "stars": 307,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose-dev.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/dubbo-python",
+   "stars": 306,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "samples/compose.yaml",
+    "tests/integration/compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Abdizriel/nodejs-microservice-starter",
+   "stars": 306,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "alibaba/cloud-native-app-initializer",
+   "stars": 306,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/camel-quarkus",
+   "stars": 305,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "machinebox/remoto",
+   "stars": 303,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "micrometer-metrics/tracing",
+   "stars": 302,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dapr/java-sdk",
+   "stars": 301,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/src/main/java/io/dapr/examples/bindings/http/docker-compose-single-kafka.yml",
+    "examples/src/main/java/io/dapr/examples/querystate/docker-compose-single-mongo.yml",
+    "examples/src/main/java/io/dapr/examples/state/docker-compose-single-mongo.yml"
+   ],
+   "kubernetes": [
+    "spring-boot-examples/pubsub/kubernetes/consumer-app.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "moleculerjs/moleculer-web",
+   "stars": 301,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "meysamhadeli/booking-microservices-nestjs",
+   "stars": 301,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "deployments/docker-compose/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "thangchung/practical-dapr",
+   "stars": 299,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    ".devcontainer/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "helm/zipkin/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "ydamni/cloud-is-free",
+   "stars": 299,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "sourcefuse/loopback4-microservice-catalog",
+   "stars": 298,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "sandbox/docker-compose.yml",
+    "sandbox/nestjs-auth-ms-example/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "TechPrimers/learning-path-spring-boot-microservices",
+   "stars": 297,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "viettranx/micro-clean-architecture-service-demo",
+   "stars": 297,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "kumuluz/kumuluzee",
+   "stars": 295,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "wso2/product-integrator-mi",
+   "stars": 294,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "keelab/keelith",
+   "stars": 294,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "meysamhadeli/booking-microservices-expressjs",
+   "stars": 293,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "deployments/kubernetes/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "spring-cloud/spring-cloud-vault",
+   "stars": 292,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "liuhll/silky",
+   "stars": 292,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docs/docker-compose.yml",
+    "framework/test/docker-compose/docker-compose.yml",
+    "framework/test/docker-compose/infrastr/docker-compose.apollo.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Baroshem/microservice-template",
+   "stars": 291,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "leemonade/leemons",
+   "stars": 290,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "bhope/hedge",
+   "stars": 289,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "BEagle1984/silverback",
+   "stars": 285,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "phamquiluan/RCAEval",
+   "stars": 285,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "python-microservices/pyms",
+   "stars": 282,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Warewolf-ESB/Warewolf",
+   "stars": 281,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "techgaun/awesome-programming-presentations",
+   "stars": 281,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "alugili/ModernArchitectureShop",
+   "stars": 279,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "begmaroman/go-micro-boilerplate",
+   "stars": 279,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "k8s/nats.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "sy-vendor/Gobi",
+   "stars": 276,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mpiorowski/sgsg",
+   "stars": 276,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "amasen02/freshcart-backend",
+   "stars": 274,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "deploy/docker/docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "deploy/helm/basket/Chart.yaml",
+    "deploy/helm/catalog/Chart.yaml",
+    "deploy/helm/customersupport/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "d1mnewz/interviews",
+   "stars": 271,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AleksK1NG/Go-gRPC-RabbitMQ-microservice",
+   "stars": 271,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.local.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nameko/nameko-examples",
+   "stars": 270,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "k8s/charts/gateway/Chart.yaml",
+    "k8s/charts/orders/Chart.yaml",
+    "k8s/charts/products/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "oracle/oracle-db-appdev-monitoring",
+   "stars": 268,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose/compose.yaml"
+   ],
+   "kubernetes": [
+    "kubernetes/metrics-exporter-deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "uid4oe/grpc-web-demo",
+   "stars": 268,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "tinrab/meower",
+   "stars": 265,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "piomin/sample-spring-microservices-advanced",
+   "stars": 263,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "account-service/docker-compose.yml",
+    "customer-service/docker-compose.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "stacksimplify/aws-fargate-ecs-masterclass",
+   "stars": 260,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "didier-durand/microservices-on-cloud-kubernetes",
+   "stars": 258,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "charlessolar/TodoMVC-DDD-CQRS-EventSourcing",
+   "stars": 257,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.override.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dashersw/cote-workshop",
+   "stars": 257,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "webmakaka/Microservices-with-Node-JS-and-React",
+   "stars": 257,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "04_Orchestrating_Collections_of_Services_with_Kubernetes/k8s/client-depl.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "kartik1502/Spring-Boot-Microservices-Banking-Application",
+   "stars": 253,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ivanpaulovich/dotnet-new-caju",
+   "stars": 253,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AleksK1NG/Go-CQRS-Kafka-gRPC-Microservices",
+   "stars": 251,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.local.yaml",
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "sivaprasadreddy/generator-springboot",
+   "stars": 247,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "generators/server/templates/app/docker/docker-compose-app.yml",
+    "generators/server/templates/app/docker/docker-compose-elk.yml",
+    "generators/server/templates/app/docker/docker-compose-monitoring.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ngduc/node-rem",
+   "stars": 247,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "module-federation/aegis-host",
+   "stars": 243,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "sajya/server",
+   "stars": 242,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "odrotbohm/sos",
+   "stars": 242,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "aspnetrun/run-aspnet-identityserver4",
+   "stars": 240,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "JonasTebben/awesome-micronaut",
+   "stars": 238,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "tsukhu/nxplorerjs-microservice-starter",
+   "stars": 238,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "helm/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "avito-tech/netramesh",
+   "stars": 238,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "examples/kube/nginx-app/app.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "Taymindis/nginx-link-function",
+   "stars": 234,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Raiffeisen-DGTL/ViennaNET",
+   "stars": 230,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "gudaoxuri/Microservices-Architecture",
+   "stars": 228,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "spring-cloud/spring-cloud-build",
+   "stars": 227,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "jhipster/jhipster-online",
+   "stars": 226,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "sivaprasadreddy/spring-boot-microservices-course",
+   "stars": 226,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "typv/nest-turbo-starter",
+   "stars": 224,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose-kong.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "azist/azos",
+   "stars": 220,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "kgoralski/microservice-production-readiness-checklist",
+   "stars": 218,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "yehohanan7/flux",
+   "stars": 216,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "zeromicro/zero-contrib",
+   "stars": 216,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "openebs/dynamic-localpv-provisioner",
+   "stars": 214,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "deploy/helm/charts/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "socadk/design-practice-repository",
+   "stars": 210,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "3n21c0/hello-auth-grpc",
+   "stars": 210,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mostafacs/ecommerce-microservices-spring-reactive-webflux",
+   "stars": 209,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "temporalio/sdk-ruby",
+   "stars": 209,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "smallrye/smallrye-config",
+   "stars": 209,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "examples/configmap/.kubernetes/configmap-app.yml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "obsidiandynamics/goharvest",
+   "stars": 208,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "xmlking/micro-starter-kit",
+   "stars": 208,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "config/base/envoy/kustomization.yaml",
+    "config/base/etcd-operator/kustomization.yaml",
+    "config/base/etcd/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "andrewwebber/cqrs",
+   "stars": 208,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "EdwinVW/dapr-workshop",
+   "stars": 208,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Azure-Samples/mcp-agent-langchainjs",
+   "stars": 207,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "rpcxio/rpcx-gateway",
+   "stars": 206,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "kalaspuff/tomodachi",
+   "stars": 205,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/docker_example/http_service/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "goadesign/examples",
+   "stars": 204,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Blucezhang/micro-server-own",
+   "stars": 202,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "daxnet/apworks-core",
+   "stars": 202,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "scripts/int-env/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "uid4oe/microservices-go-grpc",
+   "stars": 201,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "we-dcode/kubetunnel",
+   "stars": 200,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "charts/kubetunnel-operator/Chart.yaml",
+    "pkg/operator/config/crd/kustomization.yaml",
+    "pkg/operator/config/default/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "apache/dubbo-kubernetes",
+   "stars": 200,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "manifests/charts/base/Chart.yaml",
+    "manifests/charts/dubbod/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "xiancloud/xian",
+   "stars": 198,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Dasync/Dasync",
+   "stars": 197,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/AspNetCoreDocker/docker-compose.override.yml",
+    "examples/AspNetCoreDocker/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "thangchung/northwind-dotnet",
+   "stars": 196,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "TreeGateway/tree-gateway",
+   "stars": 194,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "tlandeka/authentication-microservice-with-domain-driven-design",
+   "stars": 192,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose-ci.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Double-Jin/jin-microservices",
+   "stars": 191,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ivanpaulovich/event-sourcing-jambo",
+   "stars": 190,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "setup/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "streamthoughts/azkarra-streams",
+   "stars": 190,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "azkarra-quickstart/azkarra-quickstart-java/src/main/resources/archetype-resources/docker-compose.yml",
+    "azkarra-quickstart/azkarra-quickstart-kotlin/src/main/resources/archetype-resources/docker-compose.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mabuonomo/example-nestjs-microservices-grpc",
+   "stars": 189,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/camel-spring-boot",
+   "stars": 188,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AleksK1NG/Go-Kafka-gRPC-MongoDB-microservice",
+   "stars": 187,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.local.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "jkaninda/goma-gateway",
+   "stars": 187,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "examples/compose.yaml"
+   ],
+   "kubernetes": [
+    "examples/k8s-basic-deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "rpcxio/basalt",
+   "stars": 185,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "kreta/Kreta",
+   "stars": 184,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "etc/deploy/config/steps/composer.yml",
+    "etc/docker/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "shijuvar/gokit-examples",
+   "stars": 184,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nutcas3/lets-bet",
+   "stars": 184,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "open-edge-platform/edge-ai-libraries",
+   "stars": 183,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "libraries/adaptive-token-compressor/deployment/compress-server/docker-compose.yaml",
+    "libraries/edge-control-libraries/rt-data-agent/stack/docker-compose.yml",
+    "libraries/star/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "microservices/dlstreamer-pipeline-server/helm/Chart.yaml",
+    "microservices/metrics-manager/helm/metrics-manager/Chart.yaml",
+    "microservices/model-download/chart/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "gemini-projects/gemini",
+   "stars": 183,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "danmt/microservices-basics",
+   "stars": 182,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "thangchung/magazine-website",
+   "stars": 179,
+   "branch": "dotnetcore",
+   "truncated": false,
+   "compose": [
+    "deploy/docker-compose-consul-only.yml",
+    "deploy/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "pace/bricks",
+   "stars": 178,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    ".devcontainer/docker-compose.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "LearningByExample/reactive-ms-example",
+   "stars": 178,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "tsawler/go-microservices",
+   "stars": 177,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "k8s/authentication.yml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "joaopauloaramuni/projeto-de-software",
+   "stars": 176,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Elders/Cronus",
+   "stars": 175,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "pemrouz/fero",
+   "stars": 175,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "avoidwork/tenso",
+   "stars": 174,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "modernice/goes",
+   "stars": 173,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "examples/todo/.docker/compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "microbus-io/fabric",
+   "stars": 173,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "code-architect/Microservices-with-Lumen",
+   "stars": 172,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "python-microservices/microservices-scaffold",
+   "stars": 170,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "service.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "saturnism/docker-kubernetes-by-example-java",
+   "stars": 169,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/docker-compose/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "examples-bootiful-gcp/kubernetes/guestbook-deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "MaskingTechnology/jitar",
+   "stars": 169,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "JarrodMalkovic/auction-website",
+   "stars": 168,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "k8s/auth-depl.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "bondy-io/bondy-connect",
+   "stars": 168,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [
+    "examples/mailpit/docker-compose.yml",
+    "jepsen/docker/docker-compose.yml",
+    "monitoring/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Splitet/SplitetFramework",
+   "stars": 167,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "emon-lib/docker-compose.yml",
+    "emon/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "creditkarma/thrift-typescript",
+   "stars": 164,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "zhu327/doge",
+   "stars": 163,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Aptomi/k8s-app-engine",
+   "stars": 163,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "charts/aptomi-labels-demo/Chart.yaml",
+    "charts/aptomi/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "devopsfaith/api2html",
+   "stars": 162,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/airavata",
+   "stars": 162,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "dev-tools/compose/compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nelsonwenner/stream-live-system",
+   "stars": 159,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "micro-live-chat/docker-compose.prod.yml",
+    "micro-live-chat/docker-compose.yml",
+    "micro-live-manager/docker-compose.prod.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "itmuch/spring-cloud-dubbo-together",
+   "stars": 159,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "sanyathisside/System-Design",
+   "stars": 158,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "piomin/course-spring-microservices",
+   "stars": 158,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "api-gateway/docker-compose.yml",
+    "intro-to-spring-boot/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "vany0114/microservices-dotnetcore-docker-sf-k8s",
+   "stars": 158,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.override.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "deploy/k8s/gke/invoice/invoice-deployment-with-proxy.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "sitkoru/Sitko.Core",
+   "stars": 157,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "apps/gRPC/compose.yml",
+    "docker-compose.yml",
+    "tests/Sitko.Core.Auth.Tests/Valkey/compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Rapter1990/SpringBootMicroservices",
+   "stars": 157,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "moleculerjs/moleculer-db",
+   "stars": 156,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Armando1514/Event-Driven-Microservices-Advanced",
+   "stars": 155,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "infrastructure/k8s/application-deployment-local.yml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "srfrog/go-relax",
+   "stars": 153,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "tkssharma/12-factor-app-microservices",
+   "stars": 153,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "base-nestjs-template #01/docker-compose.override.debug.yml",
+    "base-nestjs-template #01/docker-compose.yml",
+    "nest-graphql #06/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "moleculer-go/moleculer",
+   "stars": 152,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nvawntien/astracode",
+   "stars": 152,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.prod.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "meysamhadeli/booking-microservices-java-spring-boot",
+   "stars": 151,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "deployments/docker-compose/docker-compose.infrastructure.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "awsrun/aws-serverless",
+   "stars": 151,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Devinterview-io/microservices-interview-questions",
+   "stars": 149,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "swarmion/swarmion",
+   "stars": 148,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "francescou/docker-continuous-deployment",
+   "stars": 147,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "cuongnh28/spring-microservices-blueprint",
+   "stars": 144,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ycrash/yc-360-script",
+   "stars": 144,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "compose.mysql.yaml",
+    "compose.pg.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Clivern/Hippo",
+   "stars": 144,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "artembilan/microservices-patterns-spring-integration",
+   "stars": 143,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Jochen-z/php-microservice-demo",
+   "stars": 142,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nplszfl/OmniTradeERP",
+   "stars": 142,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.audit.yml",
+    "docker-compose.full.yml",
+    "docker-compose.lite.yml"
+   ],
+   "kubernetes": [
+    "k8s/ai-services.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "Avanade/Beef",
+   "stars": 141,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.myHr.override.yml",
+    "docker-compose.myHr.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "grab/engineering-blog",
+   "stars": 140,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "devmentors/FeedR",
+   "stars": 139,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "VonHumbolt/CineVisionMicroserviceProject",
+   "stars": 138,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "antklim/go-microservices",
+   "stars": 138,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "skyaktech/tlq",
+   "stars": 138,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "suadev/dotnet-istanbul-microservices-demo",
+   "stars": 138,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "osstotalsoft/nbb",
+   "stars": 136,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "samples/MicroServices/kubernetes.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "demoiselle/framework",
+   "stars": 134,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "fraktalio/order-demo",
+   "stars": 134,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    ".k8s/base/kustomization.yml",
+    ".k8s/overlays/observability/kustomization.yml",
+    ".k8s/overlays/standard/kustomization.yml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "ionutbalosin/ecommerce-app",
+   "stars": 134,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose-debezium.yml",
+    "docker-compose-kafka.yml",
+    "docker-compose-postgres.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "lucadibello/in-house-greenhouse",
+   "stars": 134,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "greenhouse-iot/docker-compose.yml",
+    "greenhouse-server/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "aserg-ufmg/micro-livraria",
+   "stars": 134,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "thisisagile/easy",
+   "stars": 133,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "devalexandre/microservice-style-guide",
+   "stars": 133,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Bharath-code/git-scope",
+   "stars": 133,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "otto-de/edison-microservice",
+   "stars": 133,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Norwik/Helmet",
+   "stars": 132,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "tkssharma/nestjs-microservices",
+   "stars": 132,
+   "branch": "develop",
+   "truncated": false,
+   "compose": [
+    "docker-compose.override.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "hootsuite/healthchecks",
+   "stars": 131,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "congcoi123/tenio",
+   "stars": 131,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "cloudblue/django-cqrs",
+   "stars": 130,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "examples/demo_project/docker-compose.yml",
+    "integration_tests/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "JeffDeCola/my-cheat-sheets",
+   "stars": 129,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "pellse/assembler",
+   "stars": 129,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "jmeisele/ml-ops",
+   "stars": 127,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "getlarge/ticketing",
+   "stars": 127,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "infra/k8s/apps/auth-depl.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "venkatapgummadi/agentflow",
+   "stars": 127,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "liyupi/yuapi-backend-public",
+   "stars": 127,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ithaka/apiron",
+   "stars": 126,
+   "branch": "dev",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "sfast/zeronode",
+   "stars": 125,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Knotx/knotx",
+   "stars": 125,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "netcorebcn/quiz",
+   "stars": 124,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.debug.yml",
+    "docker-compose.infra.yml",
+    "docker-compose.override.yml"
+   ],
+   "kubernetes": [
+    "deploy/quiz/Chart.yaml",
+    "k8s/jenkins/quiz-ci/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "syngit-org/syngit",
+   "stars": 124,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "charts/syngit/Chart.yaml",
+    "config/certmanager/kustomization.yaml",
+    "config/crd/kustomization.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "dyb881/nest-serve",
+   "stars": 124,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Protocol-Lattice/thunder",
+   "stars": 123,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "k8s/app-deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "buptmiao/microservice-app",
+   "stars": 123,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker/docker-compose.yml",
+    "monitor/docker-compose.yml",
+    "tracer/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "claygod/microservice",
+   "stars": 123,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "SebastienMelki/sebuf",
+   "stars": 122,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nirum-lang/nirum",
+   "stars": 122,
+   "branch": "0.5-maintenance",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "sunilsoni/interviewnotes",
+   "stars": 122,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "solidglue/Recommender_System_Inference_Services",
+   "stars": 122,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "liheyuan/hands-on-microservices",
+   "stars": 121,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ShankyTiwari/Microservices-in-Nodejs",
+   "stars": 121,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "thangchung/GrpcJsonTranscoder",
+   "stars": 120,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose-tests.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AleksK1NG/Go-NATS-Streaming-gRPC-PostgreSQL",
+   "stars": 120,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.local.yaml",
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "hellosatish/microservice-patterns",
+   "stars": 120,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "piomin/sample-spring-security-microservices",
+   "stars": 120,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "saml/docker-compose.yml"
+   ],
+   "kubernetes": [
+    "ssl/secure-caller-bundle/k8s/deployment.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "andreschaffer/microservices-testing-examples",
+   "stars": 119,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "pact-tools/pact-broker/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "rabbitevents/rabbitevents",
+   "stars": 119,
+   "branch": "10.x",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "inscapist/terraform-k3s-private-cloud",
+   "stars": 119,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "user_data/master/cloud-provider-aws/aws-cloud-controller-manager-daemonset.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "Azure/aca-dotnet-workshop",
+   "stars": 119,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "lupypurgatory/microservices-interview-questions",
+   "stars": 118,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Venkatesh-Bharath/java-fullstack-interview-kit",
+   "stars": 118,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "kawser2133/clean-structured-project",
+   "stars": 118,
+   "branch": "development",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "datawire/kubernaut",
+   "stars": 116,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "single-spa/single-spa.js.org",
+   "stars": 115,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "thangchung/coffeeshop-on-nomad",
+   "stars": 115,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose-o11y.yaml",
+    "docker-compose.yaml",
+    "experiments/grpc-dns/docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "seuros/breaker_machines",
+   "stars": 113,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "nilportugues/symfony-jsonapi",
+   "stars": 113,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "iCreateWorks/esigning",
+   "stars": 113,
+   "branch": "release/main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "link-loom/loom-sdk",
+   "stars": 113,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "itsmebhavin/nestjs-microservice-example",
+   "stars": 112,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "tinrab/kubernetes-go-grpc-tutorial",
+   "stars": 112,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "api.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "aspnetrun/run-aspnet-grpc",
+   "stars": 112,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Fl1X-eashrak/finatra-activator-http-seed",
+   "stars": 111,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Andrew-LuZeJun/finatra-activator-thrift-seed",
+   "stars": 111,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "kalintsenkov/BettingSystem",
+   "stars": 110,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "src/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "bzdgn/spring-boot-restful-web-service-example",
+   "stars": 110,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "akkoro/assemblylift",
+   "stars": 110,
+   "branch": "mainline",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "justinamiller/Microservices-Architecture-Guidelines",
+   "stars": 109,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "greyblake/awesome-programming-books",
+   "stars": 109,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "hammock-project/hammock",
+   "stars": 109,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "dmhao/hgw",
+   "stars": 108,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "BoRuDar/configuration",
+   "stars": 108,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ashleydavis/nodejs-microservices-example",
+   "stars": 108,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "scripts/kubernetes/db.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "Jorexdev/java-prep",
+   "stars": 107,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AsenaJs/Asena",
+   "stars": 107,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "yh-zero/go-zero-admin",
+   "stars": 107,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "compose.yaml",
+    "go-zero-admin/docker-compose.yml",
+    "go-zero-admin/docker/tenant-stack/docker-compose.tenant.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "orsinium-labs/walnats",
+   "stars": 107,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ashishjuyal/banking",
+   "stars": 106,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "resources/docker/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "GoogleContainerTools/container-debug-support",
+   "stars": 106,
+   "branch": "duct-tape",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "go/test/k8s-test-go118.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "msbaek/memo",
+   "stars": 106,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "maxzerbini/dingo",
+   "stars": 106,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ut-osa/nightcore",
+   "stars": 106,
+   "branch": "asplos-release",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AhsanSheraz/pyresilience",
+   "stars": 106,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "ThoreauZZ/spring-cloud-example",
+   "stars": 105,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose-v3.yml",
+    "docker-compose.yml",
+    "eureka-cluster-swarm/docker-compose-base.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "piomin/sample-istio-services",
+   "stars": 105,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "caller-service/k8s/deployment-versions.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "suadev/microservices-change-data-capture-with-debezium",
+   "stars": 105,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "chesterheng/microservices-node-react",
+   "stars": 105,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "section-04/blog/infra/k8s/client-depl.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "fdonnet/ubik_accounting",
+   "stars": 104,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [
+    "deploy/accounting-structure-api/accounting-structure-api-deploy.yaml"
+   ],
+   "how": "manifest"
+  },
+  {
+   "name": "microsphere-projects/microsphere-java",
+   "stars": 104,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "Everoot/System-Design",
+   "stars": 103,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mehmetkirkoca/social-media-manager",
+   "stars": 103,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "p-fedyukovich/nestjs-google-pubsub-microservice",
+   "stars": 103,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "msfidelis/CintoDeUtilidadesDocker",
+   "stars": 103,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "CrontabContainer/docker-compose.yml",
+    "ELK Server/docker-compose.yml",
+    "Gitlab/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "creditkarma/thrift-parser",
+   "stars": 103,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "walkline/ToCloud9",
+   "stars": 102,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [
+    "chart/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "eventide-project/eventide-postgres",
+   "stars": 102,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "SunneV/OpenRegex",
+   "stars": 102,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "deploy/docker-compose.dev.yml",
+    "deploy/docker-compose.yml",
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "WendellAdriel/spring-microservices",
+   "stars": 102,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "mehmetozkaya/CloudNative",
+   "stars": 102,
+   "branch": "main",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [
+    "orchestrators/lecture154/helm/productservice/Chart.yaml"
+   ],
+   "how": "helm/kustomize"
+  },
+  {
+   "name": "danielprinz/micronaut-udemy",
+   "stars": 101,
+   "branch": "main",
+   "truncated": false,
+   "compose": [
+    "mn-pricing/kafka/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "flat3/lodata",
+   "stars": 101,
+   "branch": "5.x",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "wework/grabbit",
+   "stars": 100,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.yml",
+    "examples/vacation_app/docker-compose.yml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AleksK1NG/Go-CQRS-EventSourcing-Microservice",
+   "stars": 100,
+   "branch": "master",
+   "truncated": false,
+   "compose": [
+    "docker-compose.local.yaml",
+    "docker-compose.yaml"
+   ],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "apache/juneau",
+   "stars": 100,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  },
+  {
+   "name": "AdamBien/porcupine",
+   "stars": 100,
+   "branch": "master",
+   "truncated": false,
+   "compose": [],
+   "kubernetes": [],
+   "how": null
+  }
+ ]
+}

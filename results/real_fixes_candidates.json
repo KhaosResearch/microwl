@@ -27,7 +27,8 @@
   "message": "Fix targetPort to use correct port number",
   "rationale": "postgres Service used named targetPort postgres-port that no container port defines (containerPort 5432 unnamed); commit sets targetPort 5432",
   "tutorial": false,
-  "source": "targeted search"
+  "source": "targeted search",
+  "excluded": "no fault: the parent already declares containerPort 5432 with name postgres-port (second rater; results/rating/resolution.csv)"
  },
  {
   "repo": "hoang-trong-tan/gitops-w9-152",
@@ -87,7 +88,8 @@
   "message": "Fix targetPort in Bluemap service configuration",
   "rationale": "bluemap Service targetPort referenced named port http but the container port 8100 is named web; commit sets targetPort web",
   "tutorial": false,
-  "source": "targeted search"
+  "source": "targeted search",
+  "deleted": "repository deleted after the MicrOWL run; its earlier result is kept"
  },
  {
   "repo": "DorianNiemiecSVRJS/ferron-ingress-poc",
@@ -138,7 +140,7 @@
   "repo": "Aaris-Kazi/Synapse-AI",
   "sha": "fa10b9bf18fdd95c06be28df7eb341643956ac79",
   "parent": "3a4545ac10e0b3dd4436cf6eb8190078489a19f0",
-  "category": "M3",
+  "category": "M4",
   "platform": "kubernetes",
   "files": [
    "deployment.yml"
@@ -147,13 +149,14 @@
   "message": "FIX :: nodeport fix",
   "rationale": "NodePort Service declared nodePort 80888, outside 30000-32767; commit sets 30088",
   "tutorial": false,
-  "source": "targeted search"
+  "source": "targeted search",
+  "first_category": "M3"
  },
  {
   "repo": "alissonmarcs/vde-frei",
   "sha": "d3ee2ff1ca86f70a2498266dbe27916760746050",
   "parent": "fcb838c9bf58381be45d6f8d7f787b2b237b3efc",
-  "category": "M3",
+  "category": "M4",
   "platform": "kubernetes",
   "files": [
    "manifests/deployment.yaml"
@@ -162,7 +165,8 @@
   "message": "Fix nodePort value in deployment.yaml",
   "rationale": "Service nodePort 308888 is outside 30000-32767; commit sets 30888",
   "tutorial": true,
-  "source": "targeted search"
+  "source": "targeted search",
+  "first_category": "M3"
  },
  {
   "repo": "solra-org/solra",
@@ -214,7 +218,7 @@
   "repo": "sonhs99/kube-bootstrap",
   "sha": "cb346c102ba939a613afa602f6efe976f201efc7",
   "parent": "990e095f5516d0b1e25d09bb990e0d712cb8d457",
-  "category": "M3",
+  "category": "M4",
   "platform": "kubernetes",
   "files": [
    "argocd/infrastructure/external/proxmox.yaml"
@@ -223,7 +227,8 @@
   "message": "fix: nodeport",
   "rationale": "proxmox NodePort Service declared nodePort 34321, outside 30000-32767; commit sets 32222",
   "tutorial": false,
-  "source": "targeted search"
+  "source": "targeted search",
+  "first_category": "M3"
  },
  {
   "repo": "thegostev/k8s_yaml_manifests",
@@ -485,7 +490,8 @@
   "message": "Add resource limits",
   "rationale": "todo-app Deployment (and other workloads) had no resources; commit adds limits.memory: 128Mi",
   "tutorial": true,
-  "source": "targeted search"
+  "source": "targeted search",
+  "deleted": "repository deleted after the MicrOWL run; its earlier result is kept"
  },
  {
   "repo": "GoormPlay/apigateway-service",
@@ -949,7 +955,8 @@
   "message": "",
   "rationale": "Maps the published port to 3000, the port the runner stage actually listens on (was 8080), and names the api service in env.",
   "tutorial": null,
-  "source": "random sample"
+  "source": "random sample",
+  "excluded": "out of scope: Compose declares no container ports, so the changed published port violates no constraint (second rater; results/rating/resolution.csv)"
  },
  {
   "repo": "tigerfsh/dapr-example",
@@ -977,7 +984,8 @@
   "message": "",
   "rationale": "Maps the published port to container port 80 (nginx in the built image) instead of 5173; passes VITE_API_URL as build arg.",
   "tutorial": null,
-  "source": "random sample"
+  "source": "random sample",
+  "excluded": "out of scope: Compose declares no container ports, so the changed published port violates no constraint (second rater; results/rating/resolution.csv)"
  },
  {
   "repo": "khizerkhan-2316/k8s-streaming-lab",
@@ -992,5 +1000,79 @@
   "tutorial": null,
   "source": "random sample",
   "recursive": true
+ },
+ {
+  "repo": "Supriyakondagurugula/week12",
+  "sha": "effd51f4e91e8f9c47683478ef51109e0e903ed5",
+  "parent": "2bab099628003f37590bce85ad0c75132d6040d4",
+  "category": "M12",
+  "platform": "kubernetes",
+  "files": [
+   "deployment.yaml",
+   "service.yaml"
+  ],
+  "dir": ".",
+  "message": "",
+  "rationale": "The Service selects app=seleniumtestdemoapp1 but the pod template is labelled seleniumtestdemoapp; the commit fixes the label.",
+  "tutorial": null,
+  "source": "random sample"
+ },
+ {
+  "repo": "yashaadhav83-arch/secops-gitforge",
+  "sha": "94296dbb3b67da658c9d8bc19fe3449be9e2740a",
+  "parent": "52af87cc2f4c2bd4998ab853fbe3f5b59a4cb9a6",
+  "category": "M16",
+  "platform": "kubernetes",
+  "files": [
+   "deployment.yaml"
+  ],
+  "dir": "k8s",
+  "message": "",
+  "rationale": "The container declares no resources; the hardening commit adds a memory limit.",
+  "tutorial": null,
+  "source": "random sample"
+ },
+ {
+  "repo": "ronakmaheshwari/finsight-ai",
+  "sha": "b9b55d21ac7434a00f71c2dfe5dfce2acdca781a",
+  "parent": "a0dc88e5e1078f3601d15d592fabea3c1c26ecc7",
+  "category": "M10",
+  "platform": "compose",
+  "files": [
+   "docker-compose.yml"
+  ],
+  "dir": ".",
+  "message": "",
+  "rationale": "depends_on names the service migrate, which the file comments out; the commit removes the reference.",
+  "tutorial": null,
+  "source": "random sample"
+ },
+ {
+  "repo": "cloudops-squad-2/hackaton-portal-dos-links-gitops",
+  "sha": "fb4474fc66c0d592ea5015423c3cfa649e4a316d",
+  "parent": "c8dca3042407ae12694d831c5e02b6968969106d",
+  "category": "M2",
+  "platform": "kubernetes",
+  "files": [],
+  "dir": "k8s/frontend",
+  "message": "",
+  "rationale": "The Service targets port 80 but the container declares only 3000 (the probes use 80 too); the commit declares containerPort 80.",
+  "tutorial": null,
+  "source": "random sample"
+ },
+ {
+  "repo": "RakeshGummala07/DevMind",
+  "sha": "5faea84bf9a5d17fe526ad0dc0b6c8a5dd527cae",
+  "parent": "14a06a81152be6e19262ceac6e7590c7133f33e9",
+  "category": "M8",
+  "platform": "compose",
+  "files": [
+   "docker-compose.yml"
+  ],
+  "dir": ".",
+  "message": "",
+  "rationale": "minio and api-gateway both publish host port 9000; the commit remaps minio.",
+  "tutorial": null,
+  "source": "random sample"
  }
 ]

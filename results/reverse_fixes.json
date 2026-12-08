@@ -1,0 +1,3226 @@
+{
+ "summary": {
+  "kubernetes": {
+   "n": 44,
+   "unavailable": 3,
+   "lenient": {
+    "microwl": 2,
+    "kubeconform": 7,
+    "kube-linter": 8,
+    "kube-score": 9,
+    "checkov": 5,
+    "polaris": 5,
+    "kubescape": 7,
+    "kyverno": 7,
+    "gatekeeper": 6
+   },
+   "any_tool": 21,
+   "by_label": {
+    "microwl": {
+     "schema/syntax": 1,
+     "env-value": 1
+    },
+    "kubeconform": {
+     "image": 1,
+     "schema/syntax": 6
+    },
+    "kube-linter": {
+     "other": 2,
+     "schema/syntax": 4,
+     "env-value": 1,
+     "image": 1
+    },
+    "kube-score": {
+     "other": 1,
+     "env-value": 2,
+     "schema/syntax": 3,
+     "image": 2,
+     "security": 1
+    },
+    "checkov": {
+     "env-value": 2,
+     "image": 2,
+     "other": 1
+    },
+    "polaris": {
+     "env-value": 2,
+     "image": 2,
+     "security": 1
+    },
+    "kubescape": {
+     "env-value": 2,
+     "image": 1,
+     "other": 1,
+     "schema/syntax": 2,
+     "security": 1
+    },
+    "kyverno": {
+     "env-value": 4,
+     "image": 2,
+     "security": 1
+    },
+    "gatekeeper": {
+     "schema/syntax": 2,
+     "env-value": 2,
+     "other": 1,
+     "image": 1
+    }
+   }
+  },
+  "compose": {
+   "n": 43,
+   "unavailable": 1,
+   "lenient": {
+    "microwl": 3
+   },
+   "any_tool": null,
+   "by_label": {
+    "microwl": {
+     "env-value": 2,
+     "networking-other": 1
+    }
+   }
+  }
+ },
+ "commits": [
+  {
+   "repo": "sujal-dev2030/student-grading-project",
+   "sha": "1d1d81509b6ca40c1cdf321eed04df62e7d34460",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "ankdeshm/tpu-v7x-video-diffusion-serving",
+   "sha": "3f958931856e873e07eeacecb4e4ba938a05856a",
+   "platform": "kubernetes",
+   "label": "labels-other",
+   "unavailable": true
+  },
+  {
+   "repo": "pranavv05/verax",
+   "sha": "809c502b43e64f9fc105bf0f1b4e7f0deafa0e5e",
+   "platform": "compose",
+   "label": "env-value",
+   "unavailable": true
+  },
+  {
+   "repo": "manudiv16/scheduled-db",
+   "sha": "5fc475f27315a52a8d116284f62c3cd983a00b72",
+   "platform": "kubernetes",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "no-anti-affinity|scheduled-db"
+    ]
+   },
+   "kube-score": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "statefulset-has-host-podantiaffinity|StatefulSet/apps/v1/default/scheduled-db"
+    ]
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "habibullahslimanzai-glitch/docker-kubernetes-demo-",
+   "sha": "f5b6442d0aa07d2d05394d124314617be611a8e7",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "slama-mohamed/Country-service",
+   "sha": "5076647beb1d0df5a88d6cb9d3087480ef448232",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "MathPerv/MyMLServiceProject",
+   "sha": "821754f3274bd908b5c6727a6c775f94c664bcd9",
+   "platform": "kubernetes",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "container-resources|Deployment/apps/v1//postgres"
+    ]
+   },
+   "checkov": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "CKV_K8S_11|Deployment.default.postgres"
+    ]
+   },
+   "polaris": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "cpuLimitsMissing|Deployment/postgres/postgres"
+    ]
+   },
+   "kubescape": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "C-0009|Deployment/postgres",
+     "C-0050|Deployment/postgres",
+     "C-0270|Deployment/postgres"
+    ]
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "EduPhietro/Finance.io",
+   "sha": "e2b5c5f43138f8e064f317f5fb13424943a113f3",
+   "platform": "compose",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "passplease-organization/Bilibili-Reranger",
+   "sha": "984649b0c4a42dbee2f660a2a6785133a872029c",
+   "platform": "compose",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": "'list' object has no attribute 'get'"
+   }
+  },
+  {
+   "repo": "eniolastyle/ibnbaydoah",
+   "sha": "6d3b80eefe772b556b2d123c630683fe754b0c5f",
+   "platform": "compose",
+   "label": "ports-other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "tbalazs3/media-server",
+   "sha": "143565b6e9a029f6b493e3e1e9974834b2f807d9",
+   "platform": "kubernetes",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "Deployment|problem validating schema. Check JSON formatting: jsonschema"
+    ]
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "cpuLimitsMissing|Deployment/qbittorrent/qbittorent",
+     "cpuRequestsMissing|Deployment/qbittorrent/qbittorent",
+     "insecureCapabilities|Deployment/qbittorrent/qbittorent",
+     "linuxHardening|Deployment/qbittorrent/qbittorent",
+     "livenessProbeMissing|Deployment/qbittorrent/qbittorent",
+     "memoryLimitsMissing|Deployment/qbittorrent/qbittorent",
+     "memoryRequestsMissing|Deployment/qbittorrent/qbittorent",
+     "notReadOnlyRootFilesystem|Deployment/qbittorrent/qbittorent",
+     "privilegeEscalationAllowed|Deployment/qbittorrent/qbittorent",
+     "pullPolicyNotAlways|Deployment/qbittorrent/qbittorent",
+     "readinessProbeMissing|Deployment/qbittorrent/qbittorent",
+     "runAsRootAllowed|Deployment/qbittorrent/qbittorent",
+     "tagNotSpecified|Deployment/qbittorrent/qbittorent"
+    ]
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "Shavari-kd/plagiarism-detection-system",
+   "sha": "f47098b158651f3f43266cc83b65c94dc96705f6",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "Service|problem validating schema. Check JSON formatting: jsonschema"
+    ]
+   },
+   "kube-linter": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "dangling-service|"
+    ]
+   },
+   "kube-score": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "service-targets-pod|Service/v1//"
+    ]
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "K8sRequiredAnnotations|Service/None"
+    ]
+   }
+  },
+  {
+   "repo": "HuseinJ/authentication-server-ui",
+   "sha": "d6226147eb7420277a7a013f34adea1cebd1b114",
+   "platform": "compose",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "oussamaes1/k8s-dashboard",
+   "sha": "60d903f87d1620c908e93d09b885c2835ff2ebad",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "swathi56G/exam",
+   "sha": "77ceb06d99678eb736a2b82ab5459fd91ee5ff01",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "Service|problem validating schema. Check JSON formatting: jsonschema"
+    ]
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "Fruup/funk-finder",
+   "sha": "c0d22d0d656699bf3afd90371f28644b5acd9306",
+   "platform": "compose",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "siddhijedhe06/threat-intelligence-platform",
+   "sha": "c302af14430bc890728d09caaac1a1caacccec42",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "Deployment|error unmarshalling resource: error converting YAML to JSON:"
+    ]
+   },
+   "kube-linter": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "duplicate-env-var|alert-service",
+     "duplicate-env-var|api-gateway"
+    ]
+   },
+   "kube-score": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "environment-variable-key-duplication|Deployment/apps/v1/threat-platform/alert-service",
+     "environment-variable-key-duplication|Deployment/apps/v1/threat-platform/api-gateway"
+    ]
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "caballerogod/lab14-cicd",
+   "sha": "ccf380b39e5d727ffa8c52ac1c354c5b0c6a514b",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": true,
+    "disappeared": [
+     "S12|Service/lab14-app"
+    ],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "Deployment|problem validating schema. Check JSON formatting: jsonschema"
+    ]
+   },
+   "kube-linter": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "dangling-service|lab14-app"
+    ]
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "eshanhasitha/Luvora",
+   "sha": "b90a4420c6e06230b5f61120a58d4689bc914738",
+   "platform": "kubernetes",
+   "label": "env-value",
+   "microwl": {
+    "lenient": true,
+    "disappeared": [
+     "S10|Deployment/frontend"
+    ],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "latest-tag|auth-service",
+     "latest-tag|cart-service",
+     "latest-tag|delivery-service",
+     "latest-tag|frontend",
+     "latest-tag|inventory-service",
+     "latest-tag|notification-service",
+     "latest-tag|order-service",
+     "latest-tag|payment-service",
+     "latest-tag|product-service",
+     "latest-tag|review-service",
+     "no-read-only-root-fs|frontend",
+     "run-as-non-root|frontend"
+    ]
+   },
+   "kube-score": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "container-ephemeral-storage-request-and-limit|Deployment/apps/v1/luvora/frontend",
+     "container-image-pull-policy|Deployment/apps/v1/luvora/frontend",
+     "container-image-tag|Deployment/apps/v1/luvora/auth-service",
+     "container-image-tag|Deployment/apps/v1/luvora/cart-service",
+     "container-image-tag|Deployment/apps/v1/luvora/delivery-service",
+     "container-image-tag|Deployment/apps/v1/luvora/frontend",
+     "container-image-tag|Deployment/apps/v1/luvora/inventory-service",
+     "container-image-tag|Deployment/apps/v1/luvora/notification-service",
+     "container-image-tag|Deployment/apps/v1/luvora/order-service",
+     "container-image-tag|Deployment/apps/v1/luvora/payment-service",
+     "container-image-tag|Deployment/apps/v1/luvora/product-service",
+     "container-image-tag|Deployment/apps/v1/luvora/review-service",
+     "container-security-context-readonlyrootfilesystem|Deployment/apps/v1/luvora/frontend",
+     "container-security-context-user-group-id|Deployment/apps/v1/luvora/frontend",
+     "deployment-replicas|Deployment/apps/v1/luvora/frontend",
+     "pod-networkpolicy|Deployment/apps/v1/luvora/frontend",
+     "pod-probes-identical|Deployment/apps/v1/luvora/frontend"
+    ]
+   },
+   "checkov": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "CKV_K8S_14|Deployment.luvora.auth-service",
+     "CKV_K8S_14|Deployment.luvora.cart-service",
+     "CKV_K8S_14|Deployment.luvora.delivery-service",
+     "CKV_K8S_14|Deployment.luvora.frontend",
+     "CKV_K8S_14|Deployment.luvora.inventory-service",
+     "CKV_K8S_14|Deployment.luvora.notification-service",
+     "CKV_K8S_14|Deployment.luvora.order-service",
+     "CKV_K8S_14|Deployment.luvora.payment-service",
+     "CKV_K8S_14|Deployment.luvora.product-service",
+     "CKV_K8S_14|Deployment.luvora.review-service",
+     "CKV_K8S_15|Deployment.luvora.frontend",
+     "CKV_K8S_20|Deployment.luvora.frontend",
+     "CKV_K8S_22|Deployment.luvora.frontend",
+     "CKV_K8S_23|Deployment.luvora.frontend",
+     "CKV_K8S_28|Deployment.luvora.frontend",
+     "CKV_K8S_29|Deployment.luvora.frontend",
+     "CKV_K8S_30|Deployment.luvora.frontend",
+     "CKV_K8S_31|Deployment.luvora.frontend",
+     "CKV_K8S_35|Deployment.luvora.frontend",
+     "CKV_K8S_37|Deployment.luvora.frontend",
+     "CKV_K8S_38|Deployment.luvora.frontend",
+     "CKV_K8S_40|Deployment.luvora.frontend",
+     "CKV_K8S_43|Deployment.luvora.frontend"
+    ]
+   },
+   "polaris": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "automountServiceAccountToken|Deployment/frontend",
+     "deploymentMissingReplicas|Deployment/frontend",
+     "insecureCapabilities|Deployment/frontend/frontend",
+     "linuxHardening|Deployment/frontend/frontend",
+     "metadataAndInstanceMismatched|Deployment/frontend",
+     "missingNetworkPolicy|Deployment/frontend",
+     "missingPodDisruptionBudget|Deployment/frontend",
+     "notReadOnlyRootFilesystem|Deployment/frontend/frontend",
+     "priorityClassNotSet|Deployment/frontend",
+     "privilegeEscalationAllowed|Deployment/frontend/frontend",
+     "pullPolicyNotAlways|Deployment/frontend/frontend",
+     "runAsRootAllowed|Deployment/frontend/frontend",
+     "tagNotSpecified|Deployment/auth-service/auth-service",
+     "tagNotSpecified|Deployment/cart-service/cart-service",
+     "tagNotSpecified|Deployment/delivery-service/delivery-service",
+     "tagNotSpecified|Deployment/frontend/frontend",
+     "tagNotSpecified|Deployment/inventory-service/inventory-service",
+     "tagNotSpecified|Deployment/notification-service/notification-service",
+     "tagNotSpecified|Deployment/order-service/order-service",
+     "tagNotSpecified|Deployment/payment-service/payment-service",
+     "tagNotSpecified|Deployment/product-service/product-service",
+     "tagNotSpecified|Deployment/review-service/review-service",
+     "topologySpreadConstraint|Deployment/frontend"
+    ]
+   },
+   "kubescape": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "C-0013|Deployment/frontend",
+     "C-0016|Deployment/frontend",
+     "C-0017|Deployment/frontend",
+     "C-0034|Deployment/frontend",
+     "C-0055|Deployment/frontend",
+     "C-0075|Deployment/auth-service",
+     "C-0075|Deployment/cart-service",
+     "C-0075|Deployment/delivery-service",
+     "C-0075|Deployment/frontend",
+     "C-0075|Deployment/inventory-service",
+     "C-0075|Deployment/notification-service",
+     "C-0075|Deployment/order-service",
+     "C-0075|Deployment/payment-service",
+     "C-0075|Deployment/product-service",
+     "C-0075|Deployment/review-service",
+     "C-0076|Deployment/frontend",
+     "C-0077|Deployment/frontend",
+     "C-0190|Deployment/frontend",
+     "C-0207|Deployment/frontend",
+     "C-0210|Deployment/frontend",
+     "C-0211|Deployment/frontend",
+     "C-0236|Deployment/frontend",
+     "C-0237|Deployment/frontend"
+    ]
+   },
+   "kyverno": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "allowed-image-repos|Deployment/frontend",
+     "deployment-has-multiple-replicas|Deployment/frontend",
+     "disallow-latest-tag|Deployment/auth-service",
+     "disallow-latest-tag|Deployment/cart-service",
+     "disallow-latest-tag|Deployment/delivery-service",
+     "disallow-latest-tag|Deployment/frontend",
+     "disallow-latest-tag|Deployment/inventory-service",
+     "disallow-latest-tag|Deployment/notification-service",
+     "disallow-latest-tag|Deployment/order-service",
+     "disallow-latest-tag|Deployment/payment-service",
+     "disallow-latest-tag|Deployment/product-service",
+     "disallow-latest-tag|Deployment/review-service",
+     "drop-all-capabilities|Deployment/frontend",
+     "drop-cap-net-raw|Deployment/frontend",
+     "forbid-cpu-limits|Deployment/frontend",
+     "imagepullpolicy-always|Deployment/auth-service",
+     "imagepullpolicy-always|Deployment/cart-service",
+     "imagepullpolicy-always|Deployment/delivery-service",
+     "imagepullpolicy-always|Deployment/frontend",
+     "imagepullpolicy-always|Deployment/inventory-service",
+     "imagepullpolicy-always|Deployment/notification-service",
+     "imagepullpolicy-always|Deployment/order-service",
+     "imagepullpolicy-always|Deployment/payment-service",
+     "imagepullpolicy-always|Deployment/product-service",
+     "imagepullpolicy-always|Deployment/review-service",
+     "memory-requests-equal-limits|Deployment/frontend",
+     "metadata-match-regex|Deployment/frontend",
+     "no-secrets|Deployment/frontend",
+     "require-annotations|Deployment/frontend",
+     "require-container-port-names|Deployment/frontend",
+     "require-image-checksum|Deployment/frontend",
+     "require-labels|Deployment/frontend",
+     "require-non-root-groups|Deployment/frontend",
+     "require-pod-priorityclassname|Deployment/frontend",
+     "require-qos-guaranteed|Deployment/frontend",
+     "require-ro-rootfs|Deployment/frontend",
+     "restrict-image-registries|Deployment/frontend",
+     "restrict-networkpolicy-empty-podselector|NetworkPolicy/default-deny-ingress",
+     "restrict-secrets-by-name|Deployment/frontend",
+     "restrict-service-port-range|Service/frontend",
+     "secrets-not-from-env-vars|Deployment/frontend",
+     "validate-userid-groupid-fsgroup|Deployment/frontend"
+    ]
+   },
+   "gatekeeper": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "K8sContainerEphemeralStorageLimit|Deployment/frontend",
+     "K8sContainerRatios|Deployment/frontend",
+     "K8sReplicaLimits|Deployment/frontend",
+     "K8sRequiredAnnotations|Service/frontend"
+    ]
+   }
+  },
+  {
+   "repo": "emranisking/school-admission-system",
+   "sha": "375ca44f78859b3a10952dc2bd07329e95d1fbc7",
+   "platform": "compose",
+   "label": "ports-other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "Galo-stack/reto-solca-cloud",
+   "sha": "5f6ff9128633e680ba66ca138186558a868324aa",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "maciejdrywa/prestashop-website",
+   "sha": "292dc1debe0b4caa909444ecd07c222e1a744e05",
+   "platform": "compose",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "liberusoftware/project-cms-laravel-filament",
+   "sha": "210de3b3ca3127bde784a6fad70bc7bb05509865",
+   "platform": "kubernetes",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "K8sRequiredAnnotations|Service/cms-mysql"
+    ]
+   }
+  },
+  {
+   "repo": "azrilpramudia/libre-Go",
+   "sha": "6d3a0ecae70e0dc7c48d79ac669cac83398d7210",
+   "platform": "compose",
+   "label": "ports-other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "SKN24-3RD-1TEAM/4th_project",
+   "sha": "b4855081c32b494b60fe4dd66bc404a41bc67af1",
+   "platform": "compose",
+   "label": "volumes-paths",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "Gwennyie/Docker",
+   "sha": "31230fdab2c9a89f017bb1abc9cf2a65d0e8479e",
+   "platform": "compose",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "Zuendelmeister-Dev/otio",
+   "sha": "5577a8f1c3afa1a36c7e21c01b66eff3c84f6d61",
+   "platform": "kubernetes",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "Anderson-Oloroso/karenflix-backend",
+   "sha": "a0ce3a4e89b152c870f81059c31daf62ca43d2d4",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "Portabase/agent",
+   "sha": "0d82f2808109e9842f33fdb65746d9df13442df1",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "guigolab/rnaget-beacon-demo",
+   "sha": "264dd00cf576ba56c5bb0102b1ae2a634cb48b4e",
+   "platform": "compose",
+   "label": "ports-other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "skit-devops-2026/devops-24ESKCS079",
+   "sha": "8ebc96e89adcb992adbd7be591d88d369639968e",
+   "platform": "kubernetes",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "latest-tag|medcare"
+    ]
+   },
+   "kube-score": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "container-image-tag|Deployment/apps/v1//medcare"
+    ]
+   },
+   "checkov": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "CKV_K8S_14|Deployment.default.medcare"
+    ]
+   },
+   "polaris": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "tagNotSpecified|Deployment/medcare/medcare"
+    ]
+   },
+   "kubescape": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "C-0075|Deployment/medcare"
+    ]
+   },
+   "kyverno": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "disallow-latest-tag|Deployment/medcare",
+     "imagepullpolicy-always|Deployment/medcare"
+    ]
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "levanan-1911/oculide-v1",
+   "sha": "d50d82f2b9d22273d4de3ecd996d2069ab81c26c",
+   "platform": "compose",
+   "label": "volumes-paths",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "vsstrateg/Internet-shop",
+   "sha": "56514cff8cbecd1ab2fdacfa06368278151a4486",
+   "platform": "compose",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": "'list' object has no attribute 'keys'"
+   }
+  },
+  {
+   "repo": "Stock-Inc/audio-saas-backend",
+   "sha": "8663ff4875f31fe0f8e89d28f2540cd5a15e4405",
+   "platform": "compose",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "ZOKHIDKHANJAROV/Credit-scoring-mlops",
+   "sha": "2da762eb486f209389cefe878a509c50e9ddec17",
+   "platform": "kubernetes",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "SivaSakthi08/Brain_Task_App",
+   "sha": "ab3571424842544024fad08ab3516dec492604c7",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "vijaykkashyap1711a/ecommerce",
+   "sha": "8b9ab8c121b53806ab9c2ecbd7d121badd6e0c5c",
+   "platform": "kubernetes",
+   "label": "ports-other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "coderv1304/PrometheusAI",
+   "sha": "b9e9aa862959c7131e7e248739f710b7ff12d0d0",
+   "platform": "kubernetes",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "timok19/giacom-order-api",
+   "sha": "40d4043f3a3d7c33f367889f0b9cc8778c080f22",
+   "platform": "compose",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "holmstain/holm-open-translate",
+   "sha": "d2f23af1cf02e1d149a1a68cb52bba54a6cfd016",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "e-hossam96/product-reviews-analysis",
+   "sha": "5b847a255ed592a4bbe25356b2473e5bb3ec481e",
+   "platform": "compose",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "baloghlan/idtech-lab",
+   "sha": "8b64e0ec024101836c2e941e613d47ec60ce53a6",
+   "platform": "kubernetes",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "no-read-only-root-fs|idtech-scheduled-job",
+     "run-as-non-root|idtech-scheduled-job"
+    ]
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "CKV_K8S_15|CronJob.idtech-backend.idtech-scheduled-job",
+     "CKV_K8S_20|CronJob.idtech-backend.idtech-scheduled-job",
+     "CKV_K8S_22|CronJob.idtech-backend.idtech-scheduled-job",
+     "CKV_K8S_23|CronJob.idtech-backend.idtech-scheduled-job",
+     "CKV_K8S_28|CronJob.idtech-backend.idtech-scheduled-job",
+     "CKV_K8S_29|CronJob.idtech-backend.idtech-scheduled-job",
+     "CKV_K8S_30|CronJob.idtech-backend.idtech-scheduled-job",
+     "CKV_K8S_31|CronJob.idtech-backend.idtech-scheduled-job",
+     "CKV_K8S_37|CronJob.idtech-backend.idtech-scheduled-job",
+     "CKV_K8S_38|CronJob.idtech-backend.idtech-scheduled-job",
+     "CKV_K8S_40|CronJob.idtech-backend.idtech-scheduled-job",
+     "CKV_K8S_43|CronJob.idtech-backend.idtech-scheduled-job"
+    ]
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "C-0013|CronJob/idtech-scheduled-job",
+     "C-0016|CronJob/idtech-scheduled-job",
+     "C-0017|CronJob/idtech-scheduled-job",
+     "C-0018|CronJob/idtech-scheduled-job",
+     "C-0030|CronJob/idtech-scheduled-job",
+     "C-0034|CronJob/idtech-scheduled-job",
+     "C-0055|CronJob/idtech-scheduled-job",
+     "C-0056|CronJob/idtech-scheduled-job",
+     "C-0076|CronJob/idtech-scheduled-job",
+     "C-0077|CronJob/idtech-scheduled-job",
+     "C-0190|CronJob/idtech-scheduled-job",
+     "C-0210|CronJob/idtech-scheduled-job",
+     "C-0211|CronJob/idtech-scheduled-job",
+     "C-0236|CronJob/idtech-scheduled-job",
+     "C-0237|CronJob/idtech-scheduled-job",
+     "C-0260|CronJob/idtech-scheduled-job"
+    ]
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "komal0106/bmi-system",
+   "sha": "6cb4c1cd1a0fbbdc4d7212354c7f3e3dee3eb03d",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "subzone/my-it-crew",
+   "sha": "17ac2746b11640e5b29174489ec2a8169c422cda",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "C-0012|Deployment/orchestrator",
+     "C-0259|Deployment/orchestrator"
+    ]
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "jataware/beaker-biomedical",
+   "sha": "da9750b93da4336de5908cb6c915eac37b710453",
+   "platform": "compose",
+   "label": "volumes-paths",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "shuu01/homeassistant",
+   "sha": "847a3cdff4af52e18d66aae53c21bdc3ba64ec60",
+   "platform": "compose",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "harasees-singh/agent-runtime",
+   "sha": "4014e5d617fcf6d5a0decb5fe671d4ad4210a511",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "synanton/platform",
+   "sha": "fcecd3de6cbb894fb98757940dfa38e879b4ccce",
+   "platform": "kubernetes",
+   "label": "security",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "container-image-pull-policy|Deployment/apps/v1/synanton/ui"
+    ]
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "pullPolicyNotAlways|Deployment/ui/ui"
+    ]
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "Newbie0505/weather-dashboard-gitops",
+   "sha": "78bae0b5161d1e307ec688c66b0bcffa6de27d5f",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "deepthiduddupudi31/products-kubernetes",
+   "sha": "b155080a9a60295030c7f13fd28a3ee3191b7170",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "Jr382/EPAM-github-actions",
+   "sha": "32e617ac26c2fcd7eb2197960e39927553457b2f",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "buithaison17/it209-session12-miniproject",
+   "sha": "1f7bcb2d216bf13ac35c48e7ee28718140ff636a",
+   "platform": "compose",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "i222641-byte/SCD_A1",
+   "sha": "e097897818a9921fbcb7a693aa7139d01dd34fcc",
+   "platform": "kubernetes",
+   "label": "volumes-paths",
+   "unavailable": true
+  },
+  {
+   "repo": "kubecost/mcp-kubecost",
+   "sha": "aaf0bd133afc6b264cb66c5861440075389e8953",
+   "platform": "kubernetes",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "require-container-port-names|Deployment/mcp-kubecost"
+    ]
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "amiramahmoud77/Distributed-Event-Driven-Task-Notification-Engine",
+   "sha": "c3be49fabd78cf888f354af438afa8f2c66b4e72",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": true,
+    "disappeared": [
+     "S16|matching"
+    ],
+    "error": null
+   }
+  },
+  {
+   "repo": "VictoriqueMoe/umineko_quote_finder",
+   "sha": "81e34d2819a4bb735bdc99e895b242d180c0cb37",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "mik-st/mik-homelab",
+   "sha": "f7b8888226c76f5ae7924916b9a604e6c3414b6e",
+   "platform": "kubernetes",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "adishM98/auth-vpn",
+   "sha": "13cc14a50d018dd5bed3a643b598060609331662",
+   "platform": "kubernetes",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "pbures/3d3t-ai-ml-learning",
+   "sha": "15302478632173f4c9e5e8e64344275fae99425d",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "dangling-service|3t3d-arena-svc"
+    ]
+   },
+   "kube-score": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "service-targets-pod|Service/v1/3t3d/3t3d-arena-svc"
+    ]
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "C-0293|Service/3t3d-arena-svc"
+    ]
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "Cynthia-Valente-Microsservicos/gateway-service",
+   "sha": "4c218edb9bf0bfb4835f4ffbacbb4586980e260a",
+   "platform": "kubernetes",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "NeuraMemoryAI/NeuraMemory-AI",
+   "sha": "1c5fe78d4cd43711419b745588d603a83d9249e1",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": true,
+    "disappeared": [
+     "S16|crawl4ai"
+    ],
+    "error": null
+   }
+  },
+  {
+   "repo": "studyphoenix/frontend",
+   "sha": "a7b3591a9f917213edd71d0a4c82b93d35e919ad",
+   "platform": "compose",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "kexa-io/kxn",
+   "sha": "7bb42c4552fe5380315a91032f2732bafe5e773d",
+   "platform": "kubernetes",
+   "label": "security",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "C-0013|Deployment/kxn-watch"
+    ]
+   },
+   "kyverno": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "require-non-root-groups|Deployment/kxn-watch"
+    ]
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "yuvashrir24mis0287/simple-java-app",
+   "sha": "6b22f37a42c18f43d3034e7d3ff99ec967dea951",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "|error unmarshalling resource: error unmarshaling JSON: while"
+    ]
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "Ziad-Sallam/Weather-Stations-Monitoring",
+   "sha": "db418fdde454eeed6c5e8719f359c928c95f3b4d",
+   "platform": "kubernetes",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "deployment-replicas|Deployment/apps/v1//kafka",
+     "deployment-replicas|Deployment/apps/v1//zookeeper",
+     "pod-probes|Deployment/apps/v1//kafka",
+     "pod-probes|Deployment/apps/v1//zookeeper"
+    ]
+   },
+   "checkov": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "CKV_K8S_21|Service.default.kafka",
+     "CKV_K8S_21|Service.default.zookeeper"
+    ]
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "restrict-service-port-range|Service/kafka",
+     "restrict-service-port-range|Service/zookeeper"
+    ]
+   },
+   "gatekeeper": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "K8sRequiredAnnotations|Service/kafka",
+     "K8sRequiredAnnotations|Service/zookeeper"
+    ]
+   }
+  },
+  {
+   "repo": "clivemisiko/Cytonn_Weekly",
+   "sha": "e9a12644df8c24fd4b61eefd294099112b649f6f",
+   "platform": "compose",
+   "label": "ports-other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "vanshhthakral/gitops-argocd-demo",
+   "sha": "d9b9fda66ca67cda7997339e093e2d97e3106706",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "Cynthia-Valente-Microsservicos/order-service",
+   "sha": "440f4e66d6dbe130215fb22262ffd62ce6433522",
+   "platform": "kubernetes",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "AliceG32/devops-hw1",
+   "sha": "7132acf73ea10e08edbcd683334ec85739c8da2d",
+   "platform": "compose",
+   "label": "ports-other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "Leelakrishna463/astral-wing",
+   "sha": "6cc500b98f21e0a54948096ab116f6feecd6874b",
+   "platform": "compose",
+   "label": "volumes-paths",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "Saad12345-alt/tasklane",
+   "sha": "9a9bc83df241755c494b259a813c4996fdc03719",
+   "platform": "compose",
+   "label": "ports-other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "Rishu011/movie-picture-pipeline",
+   "sha": "74e4ae513393866ed34a428b7c22a4d9920495ba",
+   "platform": "kubernetes",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "m4dison/career-navigator-ci",
+   "sha": "d08655779e2ef4cd23b02f07d756f47b366f0f20",
+   "platform": "kubernetes",
+   "label": "security",
+   "unavailable": true
+  },
+  {
+   "repo": "ibuki-hum4/BlueArchiveAPI",
+   "sha": "e136022d7857c3c5fbe64c61dda0b69f067ca2b4",
+   "platform": "kubernetes",
+   "label": "volumes-paths",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "leochales/projet_piscine_G2",
+   "sha": "c782928aa56f772ca00711ee07fbc29dd05af03e",
+   "platform": "compose",
+   "label": "ports-other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "Fran-Requena/biblioteca",
+   "sha": "f3d146d7c7da8bc9069d20bb9359bd03953cfa82",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "Umair9211/cloud-monitoring-dashboard",
+   "sha": "cbf12df5eb8765d35f5484deec0f354ce35ba4ee",
+   "platform": "compose",
+   "label": "volumes-paths",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "gdlopes/pdp-backend",
+   "sha": "a98e5f6a07ebd0db7eacc057eaac798f580d90db",
+   "platform": "kubernetes",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "akshay-sakharwade/three-tier-k8s-devsecops-gitops-observability-self-healing",
+   "sha": "249058a2a13b04d1bbc31c4a62f66e771083baf4",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "Namespace|problem validating schema. Check JSON formatting: jsonschema"
+    ]
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "K8sRequiredLabels|Namespace/None"
+    ]
+   }
+  },
+  {
+   "repo": "maanyarao/node-cicd-app",
+   "sha": "88a122d37f85f4b2bbf59fb9aac47e29ab11d7bd",
+   "platform": "kubernetes",
+   "label": "schema/syntax",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "daihao007/Lumalife",
+   "sha": "2776a38948e2d74c8374aae6bfad598876cd0366",
+   "platform": "kubernetes",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "allowed-image-repos|Deployment/identity-service",
+     "allowed-image-repos|Deployment/merchant-service",
+     "allowed-image-repos|Deployment/order-service",
+     "deployment-has-multiple-replicas|Deployment/identity-service",
+     "deployment-has-multiple-replicas|Deployment/merchant-service",
+     "deployment-has-multiple-replicas|Deployment/order-service",
+     "drop-all-capabilities|Deployment/identity-service",
+     "drop-all-capabilities|Deployment/merchant-service",
+     "drop-all-capabilities|Deployment/order-service",
+     "drop-cap-net-raw|Deployment/identity-service",
+     "drop-cap-net-raw|Deployment/merchant-service",
+     "drop-cap-net-raw|Deployment/order-service",
+     "metadata-match-regex|Deployment/identity-service",
+     "metadata-match-regex|Deployment/merchant-service",
+     "metadata-match-regex|Deployment/order-service",
+     "require-annotations|Deployment/identity-service",
+     "require-annotations|Deployment/merchant-service",
+     "require-annotations|Deployment/order-service",
+     "require-image-checksum|Deployment/identity-service",
+     "require-image-checksum|Deployment/merchant-service",
+     "require-image-checksum|Deployment/order-service",
+     "require-labels|Deployment/identity-service",
+     "require-labels|Deployment/merchant-service",
+     "require-labels|Deployment/order-service",
+     "require-non-root-groups|Deployment/identity-service",
+     "require-non-root-groups|Deployment/merchant-service",
+     "require-non-root-groups|Deployment/order-service",
+     "require-pod-priorityclassname|Deployment/identity-service",
+     "require-pod-priorityclassname|Deployment/merchant-service",
+     "require-pod-priorityclassname|Deployment/order-service",
+     "require-qos-burstable|Deployment/identity-service",
+     "require-qos-burstable|Deployment/merchant-service",
+     "require-qos-burstable|Deployment/order-service",
+     "require-qos-guaranteed|Deployment/identity-service",
+     "require-qos-guaranteed|Deployment/merchant-service",
+     "require-qos-guaranteed|Deployment/order-service",
+     "require-requests-limits|Deployment/identity-service",
+     "require-requests-limits|Deployment/merchant-service",
+     "require-requests-limits|Deployment/order-service",
+     "require-ro-rootfs|Deployment/identity-service",
+     "require-ro-rootfs|Deployment/merchant-service",
+     "require-ro-rootfs|Deployment/order-service",
+     "restrict-image-registries|Deployment/identity-service",
+     "restrict-image-registries|Deployment/merchant-service",
+     "restrict-image-registries|Deployment/order-service",
+     "restrict-service-port-range|Service/identity-service",
+     "restrict-service-port-range|Service/merchant-service",
+     "restrict-service-port-range|Service/order-service",
+     "validate-userid-groupid-fsgroup|Deployment/identity-service",
+     "validate-userid-groupid-fsgroup|Deployment/merchant-service",
+     "validate-userid-groupid-fsgroup|Deployment/order-service"
+    ]
+   },
+   "gatekeeper": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "K8sContainerEphemeralStorageLimit|Deployment/identity-service",
+     "K8sContainerEphemeralStorageLimit|Deployment/merchant-service",
+     "K8sContainerEphemeralStorageLimit|Deployment/order-service",
+     "K8sContainerLimits|Deployment/identity-service",
+     "K8sContainerLimits|Deployment/merchant-service",
+     "K8sContainerLimits|Deployment/order-service",
+     "K8sContainerRatios|Deployment/identity-service",
+     "K8sContainerRatios|Deployment/merchant-service",
+     "K8sContainerRatios|Deployment/order-service",
+     "K8sContainerRequests|Deployment/identity-service",
+     "K8sContainerRequests|Deployment/merchant-service",
+     "K8sContainerRequests|Deployment/order-service",
+     "K8sReplicaLimits|Deployment/identity-service",
+     "K8sReplicaLimits|Deployment/merchant-service",
+     "K8sReplicaLimits|Deployment/order-service",
+     "K8sRequiredAnnotations|Service/identity-service",
+     "K8sRequiredAnnotations|Service/merchant-service",
+     "K8sRequiredAnnotations|Service/order-service",
+     "K8sRequiredProbes|Deployment/identity-service",
+     "K8sRequiredProbes|Deployment/merchant-service",
+     "K8sRequiredProbes|Deployment/order-service",
+     "K8sRequiredResources|Deployment/identity-service",
+     "K8sRequiredResources|Deployment/merchant-service",
+     "K8sRequiredResources|Deployment/order-service"
+    ]
+   }
+  },
+  {
+   "repo": "DevBackend-SENAC-PA26-5-51/estoque",
+   "sha": "503ff3d23431df21ddbdd38aa2543f5f3986666a",
+   "platform": "compose",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "ramsharmas0109/sre-bootcamp",
+   "sha": "0ed4c38ab07fc58c9287f49372dd63879f34bdc4",
+   "platform": "compose",
+   "label": "networking-other",
+   "microwl": {
+    "lenient": true,
+    "disappeared": [
+     "S16|db"
+    ],
+    "error": null
+   }
+  },
+  {
+   "repo": "MindsIgnited/structures",
+   "sha": "b03b760a255d7f3708b7526b68b6c03bb37137aa",
+   "platform": "compose",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "venoprotective/BaseForge",
+   "sha": "1388538d908fd57186abbcc978a8e9ac8c46db00",
+   "platform": "compose",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "PrawinKumar22/PrawinKumar22",
+   "sha": "8ebb3cd8d6eea4cd0ffc3f6e7d7523b903694955",
+   "platform": "kubernetes",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "ghofraneidriss/Esprit-PI-4SAE6-2026-mind-care",
+   "sha": "2845b14ac2e1eab857238796b156a20059adab18",
+   "platform": "kubernetes",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": true,
+    "reported": true,
+    "disappeared": [
+     "forbid-cpu-limits|Deployment/incident-service",
+     "forbid-cpu-limits|Deployment/localization-service",
+     "forbid-cpu-limits|Deployment/medical-report-service",
+     "forbid-cpu-limits|Deployment/movement-service",
+     "forbid-cpu-limits|Deployment/ordonnance-et-medicaments",
+     "forbid-cpu-limits|Deployment/souvenir-service",
+     "forbid-cpu-limits|Deployment/traitement-et-consultation",
+     "forbid-cpu-limits|Deployment/volunteer",
+     "memory-requests-equal-limits|Deployment/incident-service",
+     "memory-requests-equal-limits|Deployment/localization-service",
+     "memory-requests-equal-limits|Deployment/medical-report-service",
+     "memory-requests-equal-limits|Deployment/movement-service",
+     "memory-requests-equal-limits|Deployment/ordonnance-et-medicaments",
+     "memory-requests-equal-limits|Deployment/souvenir-service",
+     "memory-requests-equal-limits|Deployment/traitement-et-consultation",
+     "memory-requests-equal-limits|Deployment/volunteer"
+    ]
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "steph-vie/Prompt_manager",
+   "sha": "05157624a4daaf012ada4680970154ca41278663",
+   "platform": "compose",
+   "label": "other",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "saritMalkiel/Inquiries-task",
+   "sha": "fb3e25fe6dc4374768c532b82233e3b69e3d1dc5",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  },
+  {
+   "repo": "viteacreator/first_cloud_app",
+   "sha": "0ff06f0e0b375721d470b30aaefca890938aef60",
+   "platform": "kubernetes",
+   "label": "image",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   },
+   "kubeconform": {
+    "lenient": false,
+    "reported": false,
+    "disappeared": []
+   },
+   "kube-linter": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kube-score": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "checkov": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "polaris": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kubescape": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "kyverno": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   },
+   "gatekeeper": {
+    "lenient": false,
+    "reported": true,
+    "disappeared": []
+   }
+  },
+  {
+   "repo": "jacksonhmt/customer-registration-api",
+   "sha": "e05700d1dc42864c5c4f1257014a50e66b55a727",
+   "platform": "compose",
+   "label": "env-value",
+   "microwl": {
+    "lenient": false,
+    "disappeared": [],
+    "error": null
+   }
+  }
+ ]
+}

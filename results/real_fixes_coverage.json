@@ -4,12 +4,14 @@
   "sha": "fb4474fc66c0d592ea5015423c3cfa649e4a316d",
   "platform": "kubernetes",
   "query": "fix k8s manifest",
-  "label": "ports-other",
+  "label": "M2",
   "secondary": [
    "networking-other",
    "env-value"
   ],
-  "rationale": "Changes the frontend containerPort from 3000 to 80 and splits the Ingress; the Service side is not shown so it is not counted as M2."
+  "rationale": "Changes the frontend containerPort from 3000 to 80 and splits the Ingress; the Service side is not shown so it is not counted as M2.",
+  "first_label": "ports-other",
+  "resolution": "results/rating/resolution.csv"
  },
  {
   "repo": "sujal-dev2030/student-grading-project",
@@ -72,22 +74,26 @@
   "sha": "94296dbb3b67da658c9d8bc19fe3449be9e2740a",
   "platform": "kubernetes",
   "query": "fix deployment.yaml",
-  "label": "security",
+  "label": "M16",
   "secondary": [
    "image"
   ],
-  "rationale": "Hardens the Deployment with pod securityContext and namespace PSA labels; pins image tag."
+  "rationale": "Hardens the Deployment with pod securityContext and namespace PSA labels; pins image tag.",
+  "first_label": "security",
+  "resolution": "results/rating/resolution.csv"
  },
  {
   "repo": "Supriyakondagurugula/week12",
   "sha": "effd51f4e91e8f9c47683478ef51109e0e903ed5",
   "platform": "kubernetes",
   "query": "fix kubernetes deployment",
-  "label": "labels-other",
+  "label": "M12",
   "secondary": [
    "image"
   ],
-  "rationale": "Aligns Deployment template labels with its own selector and corrects the image name."
+  "rationale": "Aligns Deployment template labels with its own selector and corrects the image name.",
+  "first_label": "labels-other",
+  "resolution": "results/rating/resolution.csv"
  },
  {
   "repo": "MathPerv/MyMLServiceProject",
@@ -194,9 +200,11 @@
   "sha": "b9b55d21ac7434a00f71c2dfe5dfce2acdca781a",
   "platform": "compose",
   "query": "fix compose file",
-  "label": "other",
+  "label": "M10",
   "secondary": [],
-  "rationale": "Disables depends_on conditions on a migrate service that blocked startup."
+  "rationale": "Disables depends_on conditions on a migrate service that blocked startup.",
+  "first_label": "other",
+  "resolution": "results/rating/resolution.csv"
  },
  {
   "repo": "siddhijedhe06/threat-intelligence-platform",
@@ -553,15 +561,17 @@
  {
   "repo": "RakeshGummala07/DevMind",
   "sha": "5faea84bf9a5d17fe526ad0dc0b6c8a5dd527cae",
-  "platform": "kubernetes",
+  "platform": "compose",
   "query": "fix k8s manifest",
-  "label": "env-value",
+  "label": "M8",
   "secondary": [
    "image",
    "ports-other",
    "volumes-paths"
   ],
-  "rationale": "Replaces unresolved ${} placeholders in ConfigMap/Secret, fixes image registry names and adds Kafka PVC."
+  "rationale": "Replaces unresolved ${} placeholders in ConfigMap/Secret, fixes image registry names and adds Kafka PVC.",
+  "first_label": "env-value",
+  "resolution": "results/rating/resolution.csv"
  },
  {
   "repo": "deepthiduddupudi31/products-kubernetes",
@@ -735,11 +745,13 @@
   "sha": "e9a12644df8c24fd4b61eefd294099112b649f6f",
   "platform": "compose",
   "query": "fix docker-compose",
-  "label": "M2",
+  "label": "ports-other",
   "secondary": [
    "env-value"
   ],
-  "rationale": "Maps the published port to 3000, the port the runner stage actually listens on (was 8080), and names the api service in env."
+  "rationale": "Maps the published port to 3000, the port the runner stage actually listens on (was 8080), and names the api service in env.",
+  "first_label": "M2",
+  "resolution": "results/rating/resolution.csv"
  },
  {
   "repo": "vanshhthakral/gitops-argocd-demo",
@@ -844,11 +856,13 @@
   "sha": "c782928aa56f772ca00711ee07fbc29dd05af03e",
   "platform": "compose",
   "query": "fix docker-compose",
-  "label": "M2",
+  "label": "ports-other",
   "secondary": [
    "env-value"
   ],
-  "rationale": "Maps the published port to container port 80 (nginx in the built image) instead of 5173; passes VITE_API_URL as build arg."
+  "rationale": "Maps the published port to container port 80 (nginx in the built image) instead of 5173; passes VITE_API_URL as build arg.",
+  "first_label": "M2",
+  "resolution": "results/rating/resolution.csv"
  },
  {
   "repo": "Fran-Requena/biblioteca",
